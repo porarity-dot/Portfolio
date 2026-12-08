@@ -267,7 +267,7 @@ const OPS=[
 const PH={1:4,2:20,3:1,5:2,6:1,11:2,12:2,13:3,14:1};
 const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
 const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
-const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้างอาคาร',1],[6,'4.88','ล้านบาท งบโซลาร์ที่ได้รับอนุมัติ 2 โครงการ',1],[5,'16.5','ล้านบาท งานติดตั้งเครื่องจักร',2],[11,'50 kW','โซลาร์คาร์พอร์ต กำลังดำเนินการ',2]];
+const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้างอาคาร RSP BCG',1],[2,'9.96','ล้านบาท งานออกแบบอาคาร RSP BCG',1],[7,'100%','ระบบปรับอากาศและผนังกระจกห้องแล็บ GiSTAR ใช้งานได้',1]];
 const thumbs=(nn,max)=>{const c=PH[nn]||0;if(!c)return '';const k=Math.min(c,max);return `<div class="th">${Array.from({length:k},(_,i)=>`<button type="button" data-g="${nn}" data-i="${i+1}" aria-label="ดูรูปที่ ${i+1}"><img src="${img(nn,i+1)}" alt="" loading="lazy">${i===k-1&&c>k?`<span>+${c-k}</span>`:''}</button>`).join('')}</div>`};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const baht=b=>b>=1e6?(b/1e6).toLocaleString('th-TH',{maximumFractionDigits:2})+' ล้านบาท':b?b.toLocaleString('th-TH')+' บาท':'';
@@ -279,7 +279,7 @@ let F='all';
 const bar=document.getElementById('bar');
 bar.innerHTML=keys.map(k=>`<button type="button" data-k="${k}" style="flex:${cnt(k)};background:${cats[k].c}" aria-label="${cats[k].t} ${cnt(k)} โครงการ"></button>`).join('');
 document.getElementById('legend').innerHTML=keys.map(k=>`<span><i style="background:${cats[k].c}"></i>${cats[k].t} ${cnt(k)}</span>`).join('');
-document.getElementById('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];return `<div class="row"><button type="button" class="m" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img class="scn" src="${img(n,cv)}" alt="" loading="lazy"><span class="c">${cats[p.k].t}</span><span class="ai">ดูรูป ${PH[n]}</span><span class="fg"><b>${big}</b><small>${sub}</small></span></button><div><span class="k">${p.team} · ${p.dur}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><div class="r">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(n,5)}</div></div>`}).join('');
+document.getElementById('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];const ph=PH[n];return `<div class="row">${ph?`<button type="button" class="m" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img class="scn" src="${img(n,cv)}" alt="" loading="lazy">`:`<div class="m" style="cursor:default">`}<span class="c">${cats[p.k].t}</span>${ph?`<span class="ai">ดูรูป ${ph}</span>`:''}<span class="fg"><b>${big}</b><small>${sub}</small></span>${ph?'</button>':'</div>'}<div><span class="k">${p.team} · ${p.dur}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><div class="r">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(n,5)}</div></div>`}).join('');
 document.getElementById('opsg').innerHTML=OPS.map((o,i)=>`<div>${PH[14+i]?`<button type="button" class="oc" data-g="${14+i}" data-i="1" aria-label="ดูรูป"><img src="${img(14+i,1)}" alt="" loading="lazy"></button>`:''}<span class="k">${o[1]}</span><h3>${esc(o[0])}</h3><p class="rl">${esc(o[2])}</p><p>${esc(o[3])}</p></div>`).join('');
 const chips=document.getElementById('chips');
 const render=()=>{
