@@ -57,6 +57,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--mute);outline-offse
 .legend span{display:flex;align-items:center;gap:8px}
 .legend i{width:10px;height:10px;border-radius:50%;display:block}
 .zone{background:var(--zone)}
+.eb{display:flex;align-items:baseline;gap:12px;font-size:14px;color:var(--mute);margin-bottom:14px;letter-spacing:.02em}
+.eb b{font-weight:500;color:var(--ink)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.three a{display:flex;flex-direction:column;gap:10px;color:var(--ink);text-decoration:none;border-top:1px solid var(--ink);padding:18px 0 4px}
+.three .no{font-size:14px;color:var(--mute)}
+.three h3{font-size:clamp(22px,2.4vw,30px);margin:0;letter-spacing:-.02em}
+.three b{font-size:clamp(48px,6vw,88px);line-height:1;font-weight:500;letter-spacing:-.04em}
+.three b small{font-size:16px;font-weight:400;letter-spacing:0;color:var(--mute);margin-left:8px}
+.three p{color:var(--mute);font-size:16px;margin:0;max-width:30ch}
+.three .go{margin-top:auto;font-size:15px}
+.three a:hover .go{text-decoration:underline}
+.opgrp{margin-top:56px}
+.opgrp>h3{font-size:15px;font-weight:500;color:var(--mute);margin:0}
+.opgrp .opsg{margin-top:20px}
 .out{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
 .out li{margin:2px 0}
 .row .out{font-size:16px}
@@ -131,7 +145,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--mute);outline-offse
 footer{padding-block:40px;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:900px){.opsg{grid-template-columns:1fr 1fr}.it{grid-template-columns:44px minmax(0,1fr) 90px}.it .d{grid-column:2/4}.cols{grid-template-columns:1fr;gap:32px}}
-@media(max-width:760px){.hero,.about,.contact .wrap,.row{grid-template-columns:1fr}.hero{min-height:0}.ph{min-height:0;aspect-ratio:4/5;order:-1}.ph img{position:static}.row:nth-child(even) .m{order:0}.figs{grid-template-columns:1fr;gap:16px}.figs div{display:flex;align-items:baseline;gap:16px}.figs span{margin:0}}
+@media(max-width:760px){.hero,.about,.contact .wrap,.row{grid-template-columns:1fr}.hero{min-height:0}.ph{min-height:0;aspect-ratio:4/5;order:-1}.ph img{position:static}.row:nth-child(even) .m{order:0}.figs{grid-template-columns:1fr;gap:16px}.three{grid-template-columns:1fr;gap:8px}.three a{padding-bottom:20px}.figs div{display:flex;align-items:baseline;gap:16px}.figs span{margin:0}}
 @media(max-width:600px){.lb{padding:56px 8px}.opsg{grid-template-columns:1fr}nav .lk{display:none}.it{grid-template-columns:32px minmax(0,1fr)}.it .who{grid-column:2;text-align:left}.it .who b{display:inline;margin-right:6px}.it .d{grid-column:2}}
 @media(prefers-reduced-motion:reduce){.row .m .scn{transition:none}.pill,.bar button{transition:none}.hero .t>*,.ph img{animation:none}}
 </style>
@@ -140,8 +154,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <nav><div class="wrap">
   <a class="brand" href="#top">จิระวัฒน์ เกษจรัล</a>
   <a class="lk" href="#featured">ผลงานเด่น</a>
-  <a class="lk" href="#work">ผลงานทั้งหมด</a>
-  <a class="lk" href="#ops">งานประจำ</a>
+  <a class="lk" href="#work">งานโปรเจค</a>
+  <a class="lk" href="#ops">งาน Operation</a>
   <a class="lk" href="#skills">ความเชี่ยวชาญ</a>
   <a class="pill sm" href="#contact">ติดต่อ</a>
 </div></nav>
@@ -151,7 +165,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h1>จิระวัฒน์ เกษจรัล</h1>
     <div class="role">วิศวกรออกแบบและควบคุมงาน ระบบไฟฟ้า พลังงาน และโซลาร์เซลล์</div>
     <div class="lic"><b>สามัญวิศวกร ไฟฟ้ากำลัง</b> · ใบอนุญาต กว. เลขที่ สฟก.7340</div>
-    <div><a class="pill w arrow" href="#work">ดูผลงาน </a></div>
+    <div><a class="pill w arrow" href="#three">ดูผลงาน </a></div>
   </div>
   <figure class="ph"><img src="photo.jpg" alt="จิระวัฒน์ เกษจรัล หน้าตู้ ATS" width="800" height="1000"></figure>
 </header>
@@ -161,7 +175,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2>ออกแบบ ตรวจประเมิน และควบคุมงาน ตั้งแต่ต้นจนส่งมอบ</h2>
     <p class="lead">สำรวจพื้นที่ คำนวณราคา BOQ ร่าง TOR ควบคุมงานติดตั้ง ตรวจรับ และดูแลระบบหลังส่งมอบ ปัจจุบันทำงานที่อุทยานวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเชียงใหม่ (STeP) ทีม IQI</p>
   </div>
-  <div class="figs" id="figs"></div>
+  <div class="three" id="three"></div>
   <div class="tally">
     <div class="bar" id="bar" role="group" aria-label="จำนวนโครงการแยกตามประเภทงาน"></div>
     <div class="legend" id="legend"></div>
@@ -169,13 +183,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </div></section>
 
 <section class="sec zone" id="featured"><div class="wrap">
+  <div class="eb"><b>01</b> ผลงานเด่น</div>
   <h2>ผลงานเด่น</h2>
   <p class="lead">โครงการที่ดูแลตั้งแต่ต้นจนจบ</p>
   <div id="feat"></div>
 </div></section>
 
 <section class="sec" id="work"><div class="wrap">
-  <h2>โครงการทั้งหมด</h2>
+  <div class="eb"><b>02</b> งานโปรเจค</div>
+  <h2>งานโปรเจค</h2>
   <p class="lead">ปีงบประมาณ 2569 (1 ต.ค. 2568 ถึง 30 ก.ย. 2569) พร้อมงบประมาณ ระยะเวลา และผลลัพธ์ที่ส่งมอบ เลือกประเภทงานเพื่อกรอง</p>
   <div class="chips" id="chips" role="group" aria-label="กรองตามประเภทงาน"></div>
   <div class="list" id="list"></div>
@@ -183,9 +199,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </div></section>
 
 <section class="sec zone" id="ops"><div class="wrap">
-  <h2>ระบบที่ดูแลประจำ</h2>
-  <p class="lead">งาน Operations ที่รับผิดชอบต่อเนื่อง ให้ระบบอาคารทำงานได้ทุกวัน</p>
-  <div class="opsg" id="opsg"></div>
+  <div class="eb"><b>03</b> งาน Operation</div>
+  <h2>งาน Operation</h2>
+  <p class="lead">ระบบอาคารที่รับผิดชอบดูแลต่อเนื่อง ตรวจสอบรายวันและบำรุงรักษารายปี ให้ทุกระบบพร้อมใช้งาน</p>
+  <div id="opsg"></div>
 </div></section>
 
 <section class="sec" id="skills"><div class="wrap">
@@ -267,20 +284,25 @@ const OPS=[
 const PH={1:4,2:20,3:1,5:2,6:1,11:2,12:2,13:3,14:1};
 const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
 const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
-const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้างอาคาร',1],[6,'4.88','ล้านบาท งบโซลาร์ที่ได้รับอนุมัติ 2 โครงการ',1],[5,'16.5','ล้านบาท งานติดตั้งเครื่องจักร',2],[11,'50 kW','โซลาร์คาร์พอร์ต กำลังดำเนินการ',2]];
+const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้างอาคาร RSP BCG',1],[2,'9.96','ล้านบาท งานออกแบบอาคาร RSP BCG',1],[7,'100%','ระบบปรับอากาศและผนังกระจกห้องแล็บ GiSTAR ใช้งานได้',1]];
 const thumbs=(nn,max)=>{const c=PH[nn]||0;if(!c)return '';const k=Math.min(c,max);return `<div class="th">${Array.from({length:k},(_,i)=>`<button type="button" data-g="${nn}" data-i="${i+1}" aria-label="ดูรูปที่ ${i+1}"><img src="${img(nn,i+1)}" alt="" loading="lazy">${i===k-1&&c>k?`<span>+${c-k}</span>`:''}</button>`).join('')}</div>`};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const baht=b=>b>=1e6?(b/1e6).toLocaleString('th-TH',{maximumFractionDigits:2})+' ล้านบาท':b?b.toLocaleString('th-TH')+' บาท':'';
 const total=P.reduce((a,p)=>a+p.b,0);
-document.getElementById('figs').innerHTML=[[P.length,'โครงการในปีงบ 2569'],[(total/1e6).toLocaleString('th-TH',{maximumFractionDigits:0}),'ล้านบาท มูลค่ารวมของโครงการที่ร่วมงาน'],[OPS.length,'ระบบที่ดูแลประจำ ทั้งรายวันและรายปี']].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+document.getElementById('three').innerHTML=[
+ ['01','featured','ผลงานเด่น',FEAT.length,'โครงการ','โครงการใหญ่ที่ดูแลตั้งแต่ออกแบบจนส่งมอบ พร้อมรูปหน้างาน'],
+ ['02','work','งานโปรเจค',P.length,'โครงการ',`ปีงบ 2569 มูลค่ารวม ${(total/1e6).toLocaleString('th-TH',{maximumFractionDigits:0})} ล้านบาท แยกตามประเภทงาน`],
+ ['03','ops','งาน Operation',OPS.length,'ระบบ','ระบบอาคารที่ดูแลประจำ ทั้งรายวันและรายปี']
+].map(([no,id,t,n,u,d])=>`<a href="#${id}"><span class="no">${no}</span><h3>${t}</h3><b class="num">${n}<small>${u}</small></b><p>${d}</p><span class="go">ดูทั้งหมด →</span></a>`).join('');
 const keys=Object.keys(cats);
 const cnt=k=>P.filter(p=>p.k===k).length;
 let F='all';
 const bar=document.getElementById('bar');
 bar.innerHTML=keys.map(k=>`<button type="button" data-k="${k}" style="flex:${cnt(k)};background:${cats[k].c}" aria-label="${cats[k].t} ${cnt(k)} โครงการ"></button>`).join('');
 document.getElementById('legend').innerHTML=keys.map(k=>`<span><i style="background:${cats[k].c}"></i>${cats[k].t} ${cnt(k)}</span>`).join('');
-document.getElementById('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];return `<div class="row"><button type="button" class="m" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img class="scn" src="${img(n,cv)}" alt="" loading="lazy"><span class="c">${cats[p.k].t}</span><span class="ai">ดูรูป ${PH[n]}</span><span class="fg"><b>${big}</b><small>${sub}</small></span></button><div><span class="k">${p.team} · ${p.dur}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><div class="r">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(n,5)}</div></div>`}).join('');
-document.getElementById('opsg').innerHTML=OPS.map((o,i)=>`<div>${PH[14+i]?`<button type="button" class="oc" data-g="${14+i}" data-i="1" aria-label="ดูรูป"><img src="${img(14+i,1)}" alt="" loading="lazy"></button>`:''}<span class="k">${o[1]}</span><h3>${esc(o[0])}</h3><p class="rl">${esc(o[2])}</p><p>${esc(o[3])}</p></div>`).join('');
+document.getElementById('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];const ph=PH[n];return `<div class="row">${ph?`<button type="button" class="m" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img class="scn" src="${img(n,cv)}" alt="" loading="lazy">`:`<div class="m" style="cursor:default">`}<span class="c">${cats[p.k].t}</span>${ph?`<span class="ai">ดูรูป ${ph}</span>`:''}<span class="fg"><b>${big}</b><small>${sub}</small></span>${ph?'</button>':'</div>'}<div><span class="k">${p.team} · ${p.dur}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><div class="r">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(n,5)}</div></div>`}).join('');
+const opCard=i=>{const o=OPS[i];return `<div>${PH[14+i]?`<button type="button" class="oc" data-g="${14+i}" data-i="1" aria-label="ดูรูป ${esc(o[0])}"><img src="${img(14+i,1)}" alt="" loading="lazy"></button>`:''}<span class="k">${o[1]}</span><h3>${esc(o[0])}</h3><p class="rl">${esc(o[2])}</p><p>${esc(o[3])}</p></div>`};
+document.getElementById('opsg').innerHTML=[['รายวัน','ตรวจสอบรายวัน'],['รายปี','บำรุงรักษารายปี']].map(([f,h])=>{const ix=OPS.map((o,i)=>o[1]===f?i:-1).filter(i=>i>=0);return ix.length?`<div class="opgrp"><h3>${h} · ${ix.length} ระบบ</h3><div class="opsg">${ix.map(opCard).join('')}</div></div>`:''}).join('');
 const chips=document.getElementById('chips');
 const render=()=>{
   chips.innerHTML=[['all','ทั้งหมด',P.length]].concat(keys.map(k=>[k,cats[k].t,cnt(k)])).map(c=>`<button type="button" data-k="${c[0]}" class="${F===c[0]?'on':''}" aria-pressed="${F===c[0]}">${c[1]} <span class="num">${c[2]}</span></button>`).join('');
