@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน จิระวัฒน์ เกษจรัล</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a polished personal site, quiet confidence, monochrome like a product launch page
+   IDEA   a modern website-builder showcase: black and white, huge type, full-bleed photo, alternating rows
+   PICTURE RZ's own photo in front of the ATS panel, full height in a black hero
+   COLOUR white, near-black #111, warm greys #f2f2ef and #8a8a85; no hue at all
+   TYPE   Inter Tight + Noto Sans Thai, big tight headlines, light body
+   LAYOUT black hero split text/photo to the screen edge; then airy white sections with alternating media rows */
+:root{color-scheme:light;--bg:#ffffff;--ink:#111111;--mute:#6b6b66;--rule:#e3e3df;--zone:#f2f2ef;--pv:#1a1a1a;--pvd:#2b2b2b;--sun:#c9c9c4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Inter Tight","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;line-height:1.12;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,84px)}
+h2{font-size:clamp(32px,4.6vw,60px);margin-bottom:16px}
+h3{font-size:22px;font-weight:600}
+p{margin:0 0 12px;max-width:62ch}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(64px,9vw,140px)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:46ch}
+.num{font-variant-numeric:tabular-nums}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;min-height:64px}
+.brand{font-weight:600;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+nav a.lk:hover{color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 24px;border-radius:999px;background:var(--ink);color:#fff!important;text-decoration:none;font-weight:500;font-size:16px;border:1.5px solid var(--ink);transition:background .2s,color .2s}
+.pill:hover{background:#fff;color:var(--ink)!important}
+.pill.w{background:#fff;color:var(--ink)!important;border-color:#fff}
+.pill.w:hover{background:transparent;color:#fff!important}
+.pill.sm{min-height:40px;padding:6px 18px;font-size:15px}
+.arrow::after{content:"→"}
+a:focus-visible,button:focus-visible{outline:2px solid var(--mute);outline-offset:3px}
+.hero{background:#111;color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(88svh,820px)}
+.hero .t{padding:clamp(48px,7vw,110px) clamp(16px,5vw,72px) clamp(40px,5vw,72px) max(4vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:20px}
+.hero .role{font-size:clamp(19px,1.8vw,24px);color:#cfcfca;max-width:30ch;line-height:1.45}
+.lic{font-size:15px;color:#9a9a95}
+.lic b{color:#fff;font-weight:500}
+.ph{margin:0;position:relative;min-height:420px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.figs div{border-top:1px solid var(--ink);padding-top:18px}
+.figs b{display:block;font-size:clamp(48px,6vw,88px);line-height:1;font-weight:500;letter-spacing:-.04em}
+.figs span{display:block;margin-top:10px;color:var(--mute);font-size:16px;max-width:22ch}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 80px;align-items:end;margin-bottom:64px}
+.tally{margin-top:56px}
+.bar{display:flex;height:14px;border-radius:999px;overflow:hidden;gap:3px}
+.bar button{border:0;padding:0;cursor:pointer;font-size:0;transition:opacity .2s}
+.bar button:hover{opacity:.75}
+.legend{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:16px;font-size:15px;color:var(--mute)}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:10px;height:10px;border-radius:50%;display:block}
+.zone{background:var(--zone)}
+.eb{display:flex;align-items:baseline;gap:12px;font-size:14px;color:var(--mute);margin-bottom:14px;letter-spacing:.02em}
+.eb b{font-weight:500;color:var(--ink)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.three a{display:flex;flex-direction:column;gap:10px;color:var(--ink);text-decoration:none;border-top:1px solid var(--ink);padding:18px 0 4px}
+.three .no{font-size:14px;color:var(--mute)}
+.three h3{font-size:clamp(22px,2.4vw,30px);margin:0;letter-spacing:-.02em}
+.three b{font-size:clamp(48px,6vw,88px);line-height:1;font-weight:500;letter-spacing:-.04em}
+.three b small{font-size:16px;font-weight:400;letter-spacing:0;color:var(--mute);margin-left:8px}
+.three p{color:var(--mute);font-size:16px;margin:0;max-width:30ch}
+.three .go{margin-top:auto;font-size:15px}
+.three a:hover .go{text-decoration:underline}
+.opgrp{margin-top:56px}
+.opgrp>h3{font-size:15px;font-weight:500;color:var(--mute);margin:0}
+.opgrp .opsg{margin-top:20px}
+.out{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.out li{margin:2px 0}
+.row .out{font-size:16px}
+.opsg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 48px;margin-top:48px}
+.opsg>div{border-top:1px solid var(--ink);padding-top:18px}
+.opsg .k{font-size:14px;color:var(--mute)}
+.opsg h3{font-size:20px;margin:6px 0 8px}
+.opsg .rl{font-weight:500;font-size:15px;margin-bottom:4px}
+.opsg p{color:var(--mute);font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center;padding-block:clamp(32px,4vw,56px)}
+.row:nth-child(even) .m{order:2}
+.row .m{background:#111;color:#fff;border-radius:6px;overflow:hidden;aspect-ratio:5/4;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,40px)}
+.row .m .c{font-size:14px;color:#9a9a95}
+.row .m b{display:block;font-size:clamp(64px,9vw,136px);line-height:.95;font-weight:500;letter-spacing:-.04em}
+.row .m small{display:block;margin-top:14px;font-size:clamp(17px,1.6vw,21px);color:#cfcfca}
+.row .m{border:0;text-align:left;font:inherit;cursor:zoom-in;width:100%}
+.row .m .scn{position:absolute;inset:0;width:100%;height:100%;z-index:0;object-fit:cover;transition:transform .6s}
+.row .m:hover .scn{transform:scale(1.03)}
+.row .m .fg{position:relative;z-index:2;display:block}
+.th{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.th button{position:relative;width:72px;height:54px;padding:0;border:0;border-radius:4px;overflow:hidden;cursor:zoom-in;background:var(--zone)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th span{position:absolute;inset:0;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.oc{display:block;width:100%;aspect-ratio:16/10;padding:0;border:0;border-radius:4px;overflow:hidden;margin-bottom:14px;cursor:zoom-in}
+.oc img{width:100%;height:100%;object-fit:cover;display:block}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.94);display:flex;align-items:center;justify-content:center;padding:56px 64px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+.lb img{max-width:100%;max-height:calc(100svh - 140px);object-fit:contain;display:block}
+.lb figcaption{color:#cfcfca;font-size:15px;text-align:center}
+.lbb{position:absolute;width:48px;height:48px;border-radius:999px;border:1px solid #444;background:#111;color:#fff;font-size:20px;cursor:pointer}
+#lbp{left:12px;top:50%;transform:translateY(-50%)}#lbn{right:12px;top:50%;transform:translateY(-50%)}#lbx{right:12px;top:12px}
+.row .m::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%);z-index:1}
+.row .m>span,.row .m>div{position:relative;z-index:2}
+.row .m .c{color:#fff}
+.row .m .ai{position:absolute;right:14px;top:12px;z-index:2;font-size:12px;color:#fff;opacity:.85;background:rgba(0,0,0,.35);padding:2px 10px;border-radius:999px}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.06)}to{transform:none}}
+.hero .t>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .t>*:nth-child(2){animation-delay:.08s}.hero .t>*:nth-child(3){animation-delay:.16s}.hero .t>*:nth-child(4){animation-delay:.24s}
+.ph img{animation:zoom 1.6s cubic-bezier(.2,.7,.2,1) both}
+.row .k{font-size:14px;color:var(--mute);margin-bottom:14px;display:block}
+.row h3{font-size:clamp(26px,2.8vw,38px);margin-bottom:14px}
+.row .r{font-weight:500;margin-bottom:8px}
+.row p{color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 28px}
+.chips button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--rule);background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.list{border-top:1px solid var(--ink)}
+.it{display:grid;grid-template-columns:64px minmax(0,1.1fr) minmax(0,1.3fr) 130px;gap:20px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:start}
+.it .n{font-size:15px;color:var(--mute);padding-top:3px}
+.it h3{font-size:20px;margin-bottom:6px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:14px;color:var(--mute)}
+.tag i{width:8px;height:8px;border-radius:50%}
+.it .rl{font-weight:500;font-size:15px;margin-bottom:4px}
+.it .d{font-size:15px;color:var(--mute)}
+.it .who{font-size:14px;text-align:right;color:var(--mute)}
+.it .who b{display:block;color:var(--ink);font-weight:500;white-space:nowrap}
+.note{font-size:14px;color:var(--mute);margin-top:20px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:48px}
+.cols div{border-top:1px solid var(--ink);padding-top:20px}
+.cols ul{margin:12px 0 0;padding:0;list-style:none;color:var(--mute);font-size:16px}
+.cols li{padding:7px 0;border-bottom:1px solid var(--rule)}
+.contact{background:#111;color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px 96px;align-items:end}
+.contact .lead{color:#b5b5b0}
+.ways{list-style:none;padding:0;margin:0 0 28px}
+.ways li{display:grid;grid-template-columns:90px 1fr;gap:16px;border-top:1px solid #333;padding:16px 0}
+.ways li:last-child{border-bottom:1px solid #333}
+.ways span{color:#9a9a95;font-size:15px}
+.ways b{font-weight:500;overflow-wrap:anywhere}
+footer{padding-block:40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:900px){.opsg{grid-template-columns:1fr 1fr}.it{grid-template-columns:44px minmax(0,1fr) 90px}.it .d{grid-column:2/4}.cols{grid-template-columns:1fr;gap:32px}}
+@media(max-width:760px){.hero,.about,.contact .wrap,.row{grid-template-columns:1fr}.hero{min-height:0}.ph{min-height:0;aspect-ratio:4/5;order:-1}.ph img{position:static}.row:nth-child(even) .m{order:0}.figs{grid-template-columns:1fr;gap:16px}.three{grid-template-columns:1fr;gap:8px}.three a{padding-bottom:20px}.figs div{display:flex;align-items:baseline;gap:16px}.figs span{margin:0}}
+@media(max-width:600px){.lb{padding:56px 8px}.opsg{grid-template-columns:1fr}nav .lk{display:none}.it{grid-template-columns:32px minmax(0,1fr)}.it .who{grid-column:2;text-align:left}.it .who b{display:inline;margin-right:6px}.it .d{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.row .m .scn{transition:none}.pill,.bar button{transition:none}.hero .t>*,.ph img{animation:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">จิระวัฒน์ เกษจรัล</a>
+  <a class="lk" href="#featured">ผลงานเด่น</a>
+  <a class="lk" href="#work">งานโปรเจค</a>
+  <a class="lk" href="#ops">งาน Operation</a>
+  <a class="lk" href="#skills">ความเชี่ยวชาญ</a>
+  <a class="pill sm" href="#contact">ติดต่อ</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="t">
+    <h1>จิระวัฒน์ เกษจรัล</h1>
+    <div class="role">วิศวกรออกแบบและควบคุมงาน ระบบไฟฟ้า พลังงาน และโซลาร์เซลล์</div>
+    <div class="lic"><b>สามัญวิศวกร ไฟฟ้ากำลัง</b> · ใบอนุญาต กว. เลขที่ สฟก.7340</div>
+    <div><a class="pill w arrow" href="#three">ดูผลงาน </a></div>
+  </div>
+  <figure class="ph"><img src="photo.jpg" alt="จิระวัฒน์ เกษจรัล" width="800" height="1000"></figure>
+</header>
+
+<section class="sec"><div class="wrap">
+  <div class="about">
+    <h2>ออกแบบ ตรวจประเมิน และควบคุมงาน ตั้งแต่ต้นจนส่งมอบ</h2>
+    <p class="lead">สำรวจพื้นที่ คำนวณราคา BOQ ร่าง TOR ควบคุมงานติดตั้ง ตรวจรับ และดูแลระบบหลังส่งมอบ ปัจจุบันทำงานที่อุทยานวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเชียงใหม่ (STeP) ทีม IQI</p>
+  </div>
+  <div class="three" id="three"></div>
+  <div class="tally">
+    <div class="bar" id="bar" role="group" aria-label="จำนวนโครงการแยกตามประเภทงาน"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div></section>
+
+<section class="sec zone" id="featured"><div class="wrap">
+  <div class="eb"><b>01</b> ผลงานเด่น</div>
+  <h2>ผลงานเด่น</h2>
+  <p class="lead">โครงการที่ดูแลตั้งแต่ต้นจนจบ</p>
+  <div id="feat"></div>
+</div></section>
+
+<section class="sec" id="work"><div class="wrap">
+  <div class="eb"><b>02</b> งานโปรเจค</div>
+  <h2>งานโปรเจค</h2>
+  <p class="lead">ปีงบประมาณ 2569 (1 ต.ค. 2568 ถึง 30 ก.ย. 2569) พร้อมงบประมาณ ระยะเวลา และผลลัพธ์ที่ส่งมอบ เลือกประเภทงานเพื่อกรอง</p>
+  <div class="chips" id="chips" role="group" aria-label="กรองตามประเภทงาน"></div>
+  <div class="list" id="list"></div>
+  <p class="note">ข้อมูลจากเอกสารสรุปผลงานปีงบประมาณ 2569 งบประมาณคือมูลค่าโครงการทั้งหมด ไม่ใช่ค่าจ้างส่วนบุคคล</p>
+</div></section>
+
+<section class="sec zone" id="ops"><div class="wrap">
+  <div class="eb"><b>03</b> งาน Operation</div>
+  <h2>งาน Operation</h2>
+  <p class="lead">ระบบอาคารที่รับผิดชอบดูแลต่อเนื่อง ตรวจสอบรายวันและบำรุงรักษารายปี ให้ทุกระบบพร้อมใช้งาน</p>
+  <div id="opsg"></div>
+</div></section>
+
+<section class="sec" id="skills"><div class="wrap">
+  <h2>ความเชี่ยวชาญ</h2>
+  <div class="cols">
+    <div><h3>พลังงานและโซลาร์</h3><ul>
+      <li>ออกแบบและประเมินระบบโซลาร์รูฟท็อปและโซลาร์คาร์พอร์ต</li>
+      <li>วิเคราะห์ค่าไฟและความคุ้มค่าการลงทุน</li>
+      <li>ตรวจประเมินการใช้พลังงานโรงงานและคาร์บอนฟุตพริ้นท์องค์กร (CFO)</li>
+      <li>ระบบสถานีอัดประจุรถยนต์ไฟฟ้า (EV Charger)</li></ul></div>
+    <div><h3>วิศวกรรมอาคาร</h3><ul>
+      <li>สามัญวิศวกรไฟฟ้ากำลัง ใบอนุญาตเลขที่ สฟก.7340</li>
+      <li>ออกแบบและควบคุมงานระบบไฟฟ้า หม้อแปลง ตู้ MDB</li>
+      <li>ปรับปรุงห้องปฏิบัติการตามมาตรฐานความปลอดภัย</li>
+      <li>ควบคุมงานก่อสร้าง ตรวจงวดงาน และกรรมการตรวจรับ</li>
+      <li>ร่าง TOR และคำนวณราคากลาง BOQ</li></ul></div>
+    <div><h3>เครื่องมือ</h3><ul>
+      <li>AutoCAD</li><li>Revit และ Dynamo</li><li>Autodesk Construction Cloud</li><li>Excel</li><li>GoodWe SEMS+</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <h2>มาคุยเรื่องโครงการของคุณ</h2>
+    <p class="lead">รับงานออกแบบโซลาร์เซลล์ เขียนแบบ CAD/BIM รายงานความคุ้มค่า และที่ปรึกษางานระบบไฟฟ้าอาคาร ส่งบิลค่าไฟย้อนหลังและรูปหน้างานมาได้เลย</p>
+  </div>
+  <div>
+    <ul class="ways">
+      <li><span>อีเมล</span><b>hello@example.com</b></li>
+      <li><span>LINE</span><b>@example</b></li>
+      <li><span>โทร</span><b class="num">080-000-0000</b></li>
+    </ul>
+    <p class="note" style="color:#9a9a95">ฉบับร่าง: ข้อมูลติดต่อเป็นตัวอย่าง รอข้อมูลจริง</p>
+  </div>
+</div></section>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="รูปผลงาน">
+  <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+  <button type="button" class="lbb" id="lbp" aria-label="รูปก่อนหน้า">←</button>
+  <button type="button" class="lbb" id="lbn" aria-label="รูปถัดไป">→</button>
+  <button type="button" class="lbb" id="lbx" aria-label="ปิด">✕</button>
+</div>
+
+<footer><div class="wrap"><span>© <span id="yr" class="num"></span> จิระวัฒน์ เกษจรัล</span><span>สามัญวิศวกร ไฟฟ้ากำลัง สฟก.7340</span></div></footer>
+
+<script>
+{
+const cats={
+  en:{t:'พลังงานและโซลาร์',c:'#111111'},
+  ev:{t:'ไฟฟ้าและ EV',c:'#4a4a46'},
+  bld:{t:'อาคารและก่อสร้าง',c:'#7d7d78'},
+  mfg:{t:'โรงงานและเครื่องจักร',c:'#a9a9a4'},
+  it:{t:'ดิจิทัลและ IT',c:'#d0d0cb'}
+};
+// [cat, title, team, duration, budget(baht or 0), roles, outputs[], ongoing]
+const P=[
+ ['mfg','จ้างเหมาผลิตรากฟันเทียม','Techspin','3 ปี',23000000,'ผู้ประสานงาน และแก้ไขปัญหาด้านเอกสาร',['แก้ไขปัญหาเครื่อง Blistering','แก้ไขปัญหาการขอ อย.']],
+ ['bld','งานออกแบบอาคาร RSP BCG','IQI','6 เดือน',9960000,'วิศวกรตรวจสอบการออกแบบ กรรมการตรวจรับงานออกแบบ',['แบบงานไฟฟ้าอาคาร BCG ฉบับสมบูรณ์','BOQ ฉบับสมบูรณ์','รายการประกอบแบบฉบับสมบูรณ์']],
+ ['it','Nextate Safety Application','IQI','1 ปี',800000,'หัวหน้าโครงการ ผู้ประสานงาน บริหารและพัฒนาระบบ',['Software ระบบจัดการการทำงานของยาม','ระบบตรวจคนเข้าออกที่ Reception','ระบบบันทึกป้ายทะเบียนรถเข้าออกอาคาร RSP']],
+ ['en','FoodFabr Improvement','FoodFabr','6 เดือน',0,'ตรวจประเมินการใช้พลังงาน จัดระบบงานตามมาตรฐาน ISO ประเมินคาร์บอนฟุตพริ้นท์องค์กร',['รายงานวิเคราะห์การใช้ไฟฟ้าในโรงงานด้วย Power BI','อัปเดตแผน PM เครื่องจักรและระบบประกอบอาคาร','รายงานวิเคราะห์สาเหตุ Breakdown ของเครื่องจักร','ประเมิน CFO เบื้องต้น']],
+ ['mfg','ติดตั้งเครื่องจักร Extruder และ Ultrasonic Cleaner','FoodFabr','3 เดือน',16500000,'ออกแบบและควบคุมงานติดตั้งเครื่องจักร',['แบบติดตั้งเครื่องจักร CAD และ PDF','รายการคำนวณโหลดไฟฟ้าและอุปกรณ์ป้องกัน','เครื่องจักรใช้งานได้ 100%','รายการอะไหล่ อายุการใช้งาน และต้นทุนการใช้งาน']],
+ ['en','ข้อเสนอโครงการโซลาร์เซลล์ อบต.แก่งคอย','อบต.แก่งคอย','2 เดือน',4884000,'ผู้ประสานงาน วิศวกรออกแบบ เขียนข้อเสนอโครงการ',['คำนวณขนาดระบบโซลาร์จากแบบระบบไฟฟ้าของ อบต.','Proposal ขอทุน 2 โครงการ: อาคารสำนักงาน อบต. และการประปาส่วนภูมิภาค','ได้รับอนุมัติงบประมาณ 1,800,000 และ 3,084,000 บาท']],
+ ['bld','ปรับปรุงห้องปฏิบัติการทดลอง GiSTAR','IASA','3 เดือน',600000,'ผู้ประสานงาน วิศวกรออกแบบ ผู้ควบคุมงาน กรรมการตรวจรับ',['รายงานสำรวจพื้นที่และระบบประกอบอาคาร ไทยและอังกฤษ','แบบติดตั้งระบบปรับอากาศและผนังกระจก CAD และ PDF','ระบบปรับอากาศและผนังกระจกใช้งานได้ 100%','จัดหาวัสดุฟอกอากาศครบถ้วน']],
+ ['bld','ปรับปรุงอาคาร CIMO','LES','3 เดือน',250000,'วิศวกรออกแบบ ผู้ควบคุมงาน',['ระบบ Auto-Recloser ของ Main Circuit Breaker ใช้งานได้ 100%','แบบติดตั้งระบบระบายอากาศและผนังกระจก CAD และ PDF','ซ่อมรางระบายน้ำฝนของอาคาร']],
+ ['it','บริหารทีม IT','IQI','ต่อเนื่อง',0,'วางแผน ควบคุมดูแล และบริหารทีมเทคโนโลยีสารสนเทศ',['แผนงานทีมบน MS Teams','วิเคราะห์ระบบเอกสาร ISO และ Workflow ของทีม IT','บริหารสัญญา AIS และตรวจทานรายได้ครบถ้วน']],
+ ['bld','พิธีวางศิลาฤกษ์','IQI','3 เดือน',13000,'ผู้ประสานงาน จัดทำป้ายชื่อแขก VIP และป้ายบอกทาง',['จัดซื้อจัดจ้างป้ายบอกทาง']],
+ ['en','Solar Cell Carpark 50 kW','IQI','1 ปี',1600000,'ผู้จัดการโครงการ วิศวกรออกแบบ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1],
+ ['ev','ขยายสถานีชาร์จ EV 2 ชุด','IQI','1 ปี',150000,'ผู้จัดการโครงการ วิศวกรออกแบบ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1],
+ ['bld','ก่อสร้างอาคาร RSP BCG','IQI','4 ปี',491000000,'วิศวกรตรวจสอบการทำงานและแก้ไขแบบ ประสานงานผู้รับเหมา ผู้ควบคุมงาน และกรรมการ',['สรุปการใช้วัสดุอุปกรณ์ไฟฟ้า','สรุปการแก้ไขจุดขัดแย้งในแบบก่อสร้าง'],1]
+].map((r,i)=>({n:i+1,k:r[0],t:r[1],team:r[2],dur:r[3],b:r[4],r:r[5],o:r[6],on:!!r[7]}));
+const OPS=[
+ ['ระบบผลิตไฟฟ้าโซลาร์เซลล์','รายวัน','ตรวจสอบ วิเคราะห์ และแก้ไขความผิดปกติ','รายงานผลผลิตด้วย Power BI ระบบทำงานต่อเนื่อง'],
+ ['สถานีชาร์จ EV','รายวัน','ตรวจสอบ วิเคราะห์ และแก้ไขความผิดปกติ','รายงานด้วย Power BI ให้บริการได้ 24 ชั่วโมง'],
+ ['PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB','รายปี','หัวหน้าโครงการ วางแผนและควบคุมการบำรุงรักษา','รายงาน PM ตรวจสอบแล้วโดยการไฟฟ้าส่วนภูมิภาค'],
+ ['PM ระบบ CCTV ภายในอาคาร','รายปี','หัวหน้าโครงการ บำรุงรักษาเชิงป้องกันทุกจุด','รายงาน PM CCTV ประจำปี'],
+ ['แอปรักษาความปลอดภัยอาคาร','รายวัน','ผู้ประสานงาน บริหารและพัฒนาระบบ','เก็บข้อมูลการทำงานของยามต่อเนื่อง วิเคราะห์ย้อนหลังได้'],
+ ['บริการอินเทอร์เน็ต AIS','รายปี','ประสานงานสัญญาการให้บริการ','รายได้ค่าเช่าพื้นที่ Rampsite ครบถ้วน']
+];
+const PH={1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
+const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
+const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
+const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้างอาคาร RSP BCG',1],[2,'9.96','ล้านบาท งานออกแบบอาคาร RSP BCG',1],[7,'100%','ระบบปรับอากาศและผนังกระจกห้องแล็บ GiSTAR ใช้งานได้',1]];
+const thumbs=(nn,max)=>{const c=PH[nn]||0;if(!c)return '';const k=Math.min(c,max);return `<div class="th">${Array.from({length:k},(_,i)=>`<button type="button" data-g="${nn}" data-i="${i+1}" aria-label="ดูรูปที่ ${i+1}"><img src="${img(nn,i+1)}" alt="" loading="lazy">${i===k-1&&c>k?`<span>+${c-k}</span>`:''}</button>`).join('')}</div>`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const baht=b=>b>=1e6?(b/1e6).toLocaleString('th-TH',{maximumFractionDigits:2})+' ล้านบาท':b?b.toLocaleString('th-TH')+' บาท':'';
+const total=P.reduce((a,p)=>a+p.b,0);
+document.getElementById('three').innerHTML=[
+ ['01','featured','ผลงานเด่น',FEAT.length,'โครงการ','โครงการใหญ่ที่ดูแลตั้งแต่ออกแบบจนส่งมอบ พร้อมรูปหน้างาน'],
+ ['02','work','งานโปรเจค',P.length,'โครงการ',`ปีงบ 2569 มูลค่ารวม ${(total/1e6).toLocaleString('th-TH',{maximumFractionDigits:0})} ล้านบาท แยกตามประเภทงาน`],
+ ['03','ops','งาน Operation',OPS.length,'ระบบ','ระบบอาคารที่ดูแลประจำ ทั้งรายวันและรายปี']
+].map(([no,id,t,n,u,d])=>`<a href="#${id}"><span class="no">${no}</span><h3>${t}</h3><b class="num">${n}<small>${u}</small></b><p>${d}</p><span class="go">ดูทั้งหมด →</span></a>`).join('');
+const keys=Object.keys(cats);
+const cnt=k=>P.filter(p=>p.k===k).length;
+let F='all';
+const bar=document.getElementById('bar');
+bar.innerHTML=keys.map(k=>`<button type="button" data-k="${k}" style="flex:${cnt(k)};background:${cats[k].c}" aria-label="${cats[k].t} ${cnt(k)} โครงการ"></button>`).join('');
+document.getElementById('legend').innerHTML=keys.map(k=>`<span><i style="background:${cats[k].c}"></i>${cats[k].t} ${cnt(k)}</span>`).join('');
+document.getElementById('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];const ph=PH[n];return `<div class="row">${ph?`<button type="button" class="m" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img class="scn" src="${img(n,cv)}" alt="" loading="lazy">`:`<div class="m" style="cursor:default">`}<span class="c">${cats[p.k].t}</span>${ph?`<span class="ai">ดูรูป ${ph}</span>`:''}<span class="fg"><b>${big}</b><small>${sub}</small></span>${ph?'</button>':'</div>'}<div><span class="k">${p.team} · ${p.dur}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><div class="r">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(n,5)}</div></div>`}).join('');
+const opCard=i=>{const o=OPS[i];return `<div>${PH[14+i]?`<button type="button" class="oc" data-g="${14+i}" data-i="1" aria-label="ดูรูป ${esc(o[0])}"><img src="${img(14+i,1)}" alt="" loading="lazy"></button>`:''}<span class="k">${o[1]}</span><h3>${esc(o[0])}</h3><p class="rl">${esc(o[2])}</p><p>${esc(o[3])}</p></div>`};
+document.getElementById('opsg').innerHTML=[['รายวัน','ตรวจสอบรายวัน'],['รายปี','บำรุงรักษารายปี']].map(([f,h])=>{const ix=OPS.map((o,i)=>o[1]===f?i:-1).filter(i=>i>=0);return ix.length?`<div class="opgrp"><h3>${h} · ${ix.length} ระบบ</h3><div class="opsg">${ix.map(opCard).join('')}</div></div>`:''}).join('');
+const chips=document.getElementById('chips');
+const render=()=>{
+  chips.innerHTML=[['all','ทั้งหมด',P.length]].concat(keys.map(k=>[k,cats[k].t,cnt(k)])).map(c=>`<button type="button" data-k="${c[0]}" class="${F===c[0]?'on':''}" aria-pressed="${F===c[0]}">${c[1]} <span class="num">${c[2]}</span></button>`).join('');
+  bar.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===F));
+  document.getElementById('list').innerHTML=P.filter(p=>F==='all'||p.k===F).map(p=>`<div class="it"><div class="n">${String(p.n).padStart(2,'0')}</div><div><h3>${esc(p.t)}</h3><span class="tag"><i style="background:${cats[p.k].c}"></i>${cats[p.k].t}${p.on?' · กำลังดำเนินการ':''}</span></div><div class="d"><div class="rl">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(p.n,6)}</div><div class="who"><b>${baht(p.b)||'&nbsp;'}</b>${esc(p.team)} · ${esc(p.dur)}</div></div>`).join('');
+};
+const pick=k=>{F=(F===k&&k!=='all')?'all':k;render()};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.k)});
+bar.addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick(b.dataset.k);document.getElementById('work').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+render();
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbimg'),lbc=document.getElementById('lbcap');let G=0,I=1;
+const show=()=>{lbi.src=img(G,I);const t=G<=13?P[G-1].t:OPS[G-14][0];lbc.textContent=`${t} · ${I} / ${PH[G]}`};
+const open=(g,i)=>{G=g;I=i;show();lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbx').focus()};
+const close=()=>{lb.hidden=true;document.body.style.overflow=''};
+const step=d=>{I=(I-1+d+PH[G])%PH[G]+1;show()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b){open(+b.dataset.g,+b.dataset.i)}});
+document.getElementById('lbx').addEventListener('click',close);
+document.getElementById('lbp').addEventListener('click',()=>step(-1));
+document.getElementById('lbn').addEventListener('click',()=>step(1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+}
+</script>
+</body>
+</html>
