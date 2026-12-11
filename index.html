@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ผลงาน จิระวัฒน์ (ธีมมืด)</title>
-<meta name="claude:search" content="หน้าเว็บพอร์ตโฟลิโอส่วนตัวของวิศวกรไฟฟ้า ธีมมืดสีดำกับส้ม แสดงผลงานเด่น งานโปรเจคกรองตามประเภท งาน Operation และความเชี่ยวชาญ คล้ายเทมเพลตเว็บพอร์ตโฟลิโอนักออกแบบแบบ dark mode ที่มีการ์ดผลงาน ตัวกรองแบบปุ่ม และวงแหวนสถิติ">
+<title>สรุปผลงานปีงบประมาณ 2569 · จิระวัฒน์ เกษจรัล</title>
+<meta name="claude:search" content="เว็บนำเสนอผลงานปีงบประมาณ 2569 ของวิศวกรไฟฟ้า ธีมมืดสีดำกับส้ม: บทบาทหน้าที่ Rotation ที่โรงงาน Timeline ทั้งปี เป้าหมายและผลลัพธ์">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE  a confident personal portfolio, dark and warm, like a designer's showcase site
@@ -12,7 +12,7 @@
    PICTURE RZ's photo in an arch over a dark disc with an orange glow; real site photos on every project card
    COLOUR near-black #1b1b1b ground, card #262626, accent orange #fd6f00, white text, grey #9c9c9c; same in both themes
    TYPE   Lato + IBM Plex Sans Thai; big bold orange role line, centred white section titles
-   LAYOUT nav, split hero with stats box, about + rings, featured rows, filterable card grid, service-style ops cards, skills, contact, footer */
+   LAYOUT FY2569 review: hero, 01 roles, 02 rotation (factory flow + KPIs), 03 gantt timeline, 04 goals/results (KPIs, featured rows, grid, ops), footer */
 :root{color-scheme:dark;--bg:#1b1b1b;--bg2:#161616;--card:#262626;--card2:#2e2e2e;--ink:#fff;--mute:#9c9c9c;--line:#3a3a3a;--or:#fd6f00;--or2:#ff8a2b}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;scroll-behavior:smooth}
@@ -153,97 +153,148 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 @media(max-width:760px){.hero .wrap,.about,.fr{grid-template-columns:1fr}.port{order:-1;width:min(100%,340px);margin-top:40px}.fr:nth-child(even) .fm{order:0}.fm{min-height:260px}.ways{grid-template-columns:1fr}.arch{max-width:420px;margin:0 auto}}
 @media(max-width:600px){nav .links{display:none}.grid,.svc,.sk{grid-template-columns:1fr}.rings{grid-template-columns:1fr 1fr}.stats{display:grid;width:100%}.stats span{white-space:normal}.lb{padding:56px 8px}}
 @media(prefers-reduced-motion:reduce){.port img{animation:none}.fm img,.cv img,.sv{transition:none}}
+.no{display:block;color:var(--or);font-weight:900;font-size:15px;letter-spacing:.2em;margin-bottom:6px}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.rc{background:var(--card);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.rc .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.rc svg{width:40px;height:40px;color:var(--or)}
+.rc .n{font-size:40px;font-weight:900;color:var(--or);line-height:1}
+.rc .n small{font-size:14px;color:var(--mute);font-weight:400;margin-left:6px}
+.rc h3{font-size:19px}
+.rc p,.ra p{color:var(--mute);font-size:15px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}
+.tags span{font-size:13px;background:var(--card2);color:#ddd;padding:3px 10px;border-radius:999px}
+.tags span.op{background:none;border:1px solid var(--line);color:var(--mute)}
+.fac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--card);border-radius:12px;overflow:hidden}
+.fph{position:relative;min-height:320px;border:0;padding:0;background:#111;cursor:zoom-in;display:block;width:100%}
+.fph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fph span{position:absolute;left:16px;bottom:14px;background:rgba(0,0,0,.65);color:#fff;font-size:13px;padding:3px 12px;border-radius:999px}
+.fbody{padding:clamp(24px,3vw,44px);align-self:center}
+.fbody h3{font-size:clamp(22px,2.4vw,32px);margin-bottom:14px}
+.fbody p{color:#cfcfcf}
+.flow{list-style:none;margin:28px 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:f}
+.flow li{position:relative;background:var(--card);border-radius:10px;padding:24px 22px;border-top:3px solid var(--or)}
+.flow li:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:30px;color:var(--or);font-size:20px;font-weight:900;z-index:1}
+.flow svg{width:36px;height:36px;color:var(--or);margin-bottom:10px}
+.flow h4{margin:0 0 8px;font-size:18px}
+.flow p{color:var(--mute);font-size:15px;margin:0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;margin-bottom:48px}
+.kpi div{background:var(--card);border-radius:10px;padding:22px 24px}
+.kpi b{display:block;white-space:nowrap;color:var(--or);font-size:clamp(26px,2.6vw,36px);font-weight:900;line-height:1.1;margin-bottom:6px}
+.kpi span{font-size:15px;color:#ddd}
+.kpi .tbd{background:none;border:1.5px dashed #555}
+.kpi .tbd b{color:var(--mute);font-size:22px}
+#rotation .kpi{margin-bottom:8px}
+#rotation .note{text-align:left;margin:0 0 8px}
+#rotation .gl{margin-top:56px}
+.ra3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ra{background:var(--card);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.ra svg{width:36px;height:36px;color:var(--or)}
+.ra h3{font-size:19px;color:var(--or)}
+.quote{text-align:center;font-size:clamp(20px,2.4vw,30px);font-weight:700;margin:64px auto 0;max-width:30ch;text-wrap:balance}
+.quote span{color:var(--or)}
+.gw{overflow-x:auto;background:var(--card);border-radius:12px;padding:20px 24px}
+.gt{min-width:860px;display:grid;grid-template-columns:200px 1fr;row-gap:6px;align-items:center}
+.gm{display:grid;grid-template-columns:repeat(12,1fr);font-size:13px;color:var(--mute);text-align:center;position:relative;padding-top:22px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.gm .yr{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:3fr 9fr;font-weight:700;color:#ddd;text-align:left}
+.gm .yr span+span{border-left:1px solid var(--line);padding-left:6px}
+.gg{grid-column:1/-1;margin-top:16px;font-size:14px;color:var(--or);font-weight:700}
+.gl2{padding-right:14px;line-height:1.3}
+.gl2 b{display:block;font-size:15px;font-weight:600}
+.gl2 small{font-size:12px;color:var(--mute)}
+.tr{position:relative;height:34px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/12 - 1px),#333 calc(100%/12 - 1px) calc(100%/12));border-radius:4px}
+.bar{position:absolute;top:5px;bottom:5px;border-radius:6px;background:var(--or);display:flex;align-items:center;overflow:hidden}
+.bar span{font-size:12px;color:#fff;padding:0 10px;white-space:nowrap;font-weight:600}
+.bar.op{background:#7a3700}
+.bar.tbd{left:0;right:0;background:none;border:1.5px dashed #5a5a5a}
+.bar.tbd span{color:var(--mute);font-weight:400}
+.lg{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;margin-top:18px;font-size:14px;color:var(--mute)}
+.lg i{display:inline-block;width:22px;height:10px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.lg .b1{background:var(--or)}.lg .b2{background:#7a3700}.lg .b3{border:1.5px dashed #5a5a5a}
+.goal{background:var(--card2);border-left:3px solid var(--or);padding:10px 14px;border-radius:4px;font-size:15px;color:#ddd;margin:10px 0}
+.goal b{display:block;font-size:13px;color:var(--or);font-weight:700}
+.rh{display:block;font-size:13px;color:var(--or);margin-top:4px}
+.ok{list-style:none;margin:4px 0 8px;padding:0;font-size:15px;color:#e6e6e6}
+.ok li{padding-left:22px;position:relative;margin:4px 0}
+.ok li::before{content:"✓";position:absolute;left:0;color:var(--or);font-weight:900}
+.sv .goal{text-align:left;width:100%}
+.sv .res{color:#e6e6e6;font-size:15px;margin:0}
+#results .gl{margin-top:64px}
+@media(max-width:980px){.roles,.ra3{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.flow li:nth-child(2)::after{display:none}}
+@media(max-width:760px){.fac{grid-template-columns:1fr}.fph{min-height:240px}}
+@media(max-width:600px){.roles,.ra3,.flow{grid-template-columns:1fr}.flow li::after{display:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top">JIRAWAT</a>
   <div class="links">
-    <a href="#about">เกี่ยวกับผม</a>
-    <a href="#featured">ผลงานเด่น</a>
-    <a href="#work">งานโปรเจค</a>
-    <a href="#ops">งาน Operation</a>
-    <a href="#skills">ความเชี่ยวชาญ</a>
+    <a href="#roles">บทบาทหน้าที่</a>
+    <a href="#rotation">Rotation</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#results">เป้าหมายและผลลัพธ์</a>
   </div>
-  <a class="btn" href="#contact">ติดต่อ</a>
+  <a class="btn" href="#rotation">ผลจาก Rotation</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <div>
-    <div class="hi">สวัสดีครับ ผม</div>
-    <div class="nm">จิระวัฒน์ เกษจรัล</div>
-    <h1>วิศวกรไฟฟ้า<br>พลังงานและ<span style="white-space:nowrap">โซลาร์เซลล์</span></h1>
-    <div class="lic"><b>สามัญวิศวกร ไฟฟ้ากำลัง</b> · ใบอนุญาต กว. เลขที่ สฟก.7340</div>
-    <div class="cta"><a class="btn" href="#work">ดูผลงาน</a><a class="btn o" href="#contact">ติดต่อผม</a></div>
+    <div class="hi">สรุปผลงานปีงบประมาณ 2569</div>
+    <div class="nm">จิระวัฒน์ เกษจรัล · วิศวกร ทีม IQI</div>
+    <h1>จากอาคาร<br>สู่โรงงาน<br><span style="white-space:nowrap">ต่อยอดเป็นผลลัพธ์</span></h1>
+    <div class="lic"><b>1 ต.ค. 2568 ถึง 30 ก.ย. 2569</b> · อุทยานวิทยาศาสตร์และเทคโนโลยี มช. (STeP) · สัดส่วนงาน STeP : มช. = 90 : 10</div>
+    <div class="lic">สามัญวิศวกร ไฟฟ้ากำลัง · สฟก.7340</div>
+    <div class="cta"><a class="btn" href="#rotation">ดูผลลัพธ์จาก Rotation</a><a class="btn o" href="#timeline">Timeline ทั้งปี</a></div>
     <div class="stats" id="stats"></div>
   </div>
   <div class="port"><img src="photo-cut.webp" alt="จิระวัฒน์ เกษจรัล" width="900" height="1626"><span class="tag">STeP CMU · ทีม IQI</span></div>
 </div></header>
 
-<section class="sec alt" id="about"><div class="wrap">
-  <div class="hd"><h2>เกี่ยวกับผม</h2><p>ออกแบบ ตรวจประเมิน และควบคุมงาน ตั้งแต่ต้นจนส่งมอบ</p></div>
-  <div class="about">
-    <figure class="arch"><img id="aboutImg" alt="หน้างานก่อสร้างอาคาร RSP BCG" loading="lazy"><figcaption>หน้างานก่อสร้างอาคาร RSP BCG</figcaption></figure>
-    <div>
-      <p>ผมเป็นวิศวกรไฟฟ้ากำลังที่ทำงานตั้งแต่สำรวจพื้นที่ คำนวณราคา BOQ ร่าง TOR ควบคุมงานติดตั้ง ตรวจรับ ไปจนถึงดูแลระบบหลังส่งมอบ ปัจจุบันทำงานที่อุทยานวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเชียงใหม่ (STeP) ทีม IQI</p>
-      <p>งานหลักครอบคลุมระบบไฟฟ้าอาคาร โซลาร์เซลล์ สถานีชาร์จ EV การปรับปรุงห้องปฏิบัติการ งานติดตั้งเครื่องจักรในโรงงาน และงานระบบดิจิทัลสำหรับอาคาร</p>
-      <p id="aboutSum"></p>
-      <div class="cta" style="margin-bottom:0"><a class="btn" href="#featured">ดูผลงานเด่น</a></div>
+<section class="sec alt" id="roles"><div class="wrap">
+  <div class="hd"><span class="no">01</span><h2>บทบาทหน้าที่</h2><p>ปีนี้รับหลายบทบาทตามความต้องการของแต่ละงาน ตั้งแต่วางแผน ออกแบบ ควบคุมงาน จนถึงตรวจรับ</p></div>
+  <div class="roles" id="rolesg"></div>
+</div></section>
+
+<section class="sec" id="rotation"><div class="wrap">
+  <div class="hd"><span class="no">02</span><h2>Rotation คือโอกาส</h2><p>การหมุนเวียนไปทำงานที่โรงงาน ทำให้ได้ใช้ความรู้วิศวกรรมอาคารกับเครื่องจักรจริง และสร้างผลลัพธ์ที่วัดได้ให้โรงงาน</p></div>
+  <div class="fac">
+    <button type="button" class="fph" data-g="5" data-i="1" aria-label="ดูรูปงานโรงงาน FoodFabr"><img id="facImg" alt="" loading="lazy"><span>โรงงาน FoodFabr</span></button>
+    <div class="fbody">
+      <span class="k">งานที่โรงงาน FoodFabr</span>
+      <h3>จากแผน PM และความคุ้มทุนค่าพลังงาน สู่ผลลัพธ์ที่ดีของโรงงาน</h3>
+      <p>เข้าไปทำงานกับทีมโรงงานโดยตรง เริ่มจากสำรวจเครื่องจักรและระบบประกอบอาคาร แล้วสร้างแผนบำรุงรักษาเชิงป้องกัน คำนวณค่าพลังงานและต้นทุนการใช้งานของเครื่องจักรแต่ละเครื่อง เพื่อให้โรงงานตัดสินใจจากข้อมูล และลดผลกระทบจากเครื่องจักรหยุดกะทันหัน</p>
     </div>
   </div>
-  <div class="rings" id="rings" role="group" aria-label="จำนวนโครงการแยกตามประเภทงาน"></div>
+  <ol class="flow" id="flow"></ol>
+  <div class="kpi" id="facKpi"></div>
+  <p class="note" id="facNote">ตัวเลขที่ขึ้นว่า "รอข้อมูล" จะใส่ตัวเลขจริงจากโรงงาน</p>
+  <h3 class="gl">Rotation ด้านอื่นในปีนี้</h3>
+  <div class="ra3" id="areas"></div>
+  <p class="quote">Rotation ไม่ใช่การเริ่มต้นใหม่ <span>แต่คือการต่อยอด</span> ความรู้จากที่หนึ่งไปสร้างผลลัพธ์อีกที่หนึ่ง</p>
 </div></section>
 
-<section class="sec" id="featured"><div class="wrap">
-  <div class="hd"><h2>ผลงานเด่น</h2><p>โครงการที่ดูแลตั้งแต่ต้นจนจบ</p></div>
+<section class="sec alt" id="timeline"><div class="wrap">
+  <div class="hd"><span class="no">03</span><h2>Timeline งานทั้งหมด</h2><p>ทุกงานโปรเจคและงาน Operation ตลอดปีงบประมาณ 2569</p></div>
+  <div class="gw" tabindex="0" role="region" aria-label="Timeline งานทั้งปี เลื่อนซ้ายขวาได้"><div class="gt" id="gantt"></div></div>
+  <div class="lg"><span><i class="b1"></i>ช่วงเวลาทำงาน</span><span><i class="b2"></i>ดูแลต่อเนื่องทั้งปี</span><span><i class="b3"></i>รอระบุเดือนเริ่มและจบ</span></div>
+</div></section>
+
+<section class="sec" id="results"><div class="wrap">
+  <div class="hd"><span class="no">04</span><h2>เป้าหมายและผลลัพธ์</h2><p>ทุกงานมีเป้าหมายตั้งแต่เริ่ม และวัดผลจากหลักฐานการทำงานจริง</p></div>
+  <div class="kpi" id="kpi"></div>
   <div class="feat" id="feat"></div>
-</div></section>
-
-<section class="sec alt" id="work"><div class="wrap">
-  <div class="hd"><h2>งานโปรเจค</h2><p>ปีงบประมาณ 2569 (1 ต.ค. 2568 ถึง 30 ก.ย. 2569) เลือกประเภทงานเพื่อกรอง</p></div>
+  <h3 class="gl" id="allp">งานโปรเจคทั้งหมด</h3>
   <div class="chips" id="chips" role="group" aria-label="กรองตามประเภทงาน"></div>
   <div class="grid" id="grid"></div>
-  <p class="note">ข้อมูลจากเอกสารสรุปผลงานปีงบประมาณ 2569 งบประมาณคือมูลค่าโครงการทั้งหมด ไม่ใช่ค่าจ้างส่วนบุคคล</p>
-</div></section>
-
-<section class="sec" id="ops"><div class="wrap">
-  <div class="hd"><h2>งาน Operation</h2><p>ระบบอาคารที่รับผิดชอบดูแลต่อเนื่อง ตรวจสอบรายวันและบำรุงรักษารายปี ให้ทุกระบบพร้อมใช้งาน</p></div>
-  <div id="opsg"></div>
-</div></section>
-
-<section class="sec alt" id="skills"><div class="wrap">
-  <div class="hd"><h2>ความเชี่ยวชาญ</h2></div>
-  <div class="sk">
-    <div><h3>พลังงานและโซลาร์</h3><ul>
-      <li>ออกแบบและประเมินระบบโซลาร์รูฟท็อปและโซลาร์คาร์พอร์ต</li>
-      <li>วิเคราะห์ค่าไฟและความคุ้มค่าการลงทุน</li>
-      <li>ตรวจประเมินการใช้พลังงานโรงงานและคาร์บอนฟุตพริ้นท์องค์กร (CFO)</li>
-      <li>ระบบสถานีอัดประจุรถยนต์ไฟฟ้า (EV Charger)</li></ul></div>
-    <div><h3>วิศวกรรมอาคาร</h3><ul>
-      <li>สามัญวิศวกรไฟฟ้ากำลัง ใบอนุญาตเลขที่ สฟก.7340</li>
-      <li>ออกแบบและควบคุมงานระบบไฟฟ้า หม้อแปลง ตู้ MDB</li>
-      <li>ปรับปรุงห้องปฏิบัติการตามมาตรฐานความปลอดภัย</li>
-      <li>ควบคุมงานก่อสร้าง ตรวจงวดงาน และกรรมการตรวจรับ</li>
-      <li>ร่าง TOR และคำนวณราคากลาง BOQ</li></ul></div>
-    <div><h3>เครื่องมือ</h3><ul>
-      <li>AutoCAD</li><li>Revit และ Dynamo</li><li>Autodesk Construction Cloud</li><li>Excel และ Power BI</li><li>GoodWe SEMS+</li></ul></div>
-  </div>
-</div></section>
-
-<section class="sec" id="contact"><div class="wrap">
-  <div class="hd"><h2>ติดต่อผม</h2><p>รับงานออกแบบโซลาร์เซลล์ เขียนแบบ CAD/BIM รายงานความคุ้มค่า และที่ปรึกษางานระบบไฟฟ้าอาคาร ส่งบิลค่าไฟย้อนหลังและรูปหน้างานมาได้เลย</p></div>
-  <div class="ways">
-    <div><span>อีเมล</span><b>hello@example.com</b></div>
-    <div><span>LINE</span><b>@example</b></div>
-    <div><span>โทร</span><b class="num">080-000-0000</b></div>
-  </div>
-  <p class="note">ฉบับร่าง: ข้อมูลติดต่อเป็นตัวอย่าง รอข้อมูลจริง</p>
+  <p class="note">งบประมาณคือมูลค่าโครงการทั้งหมด ไม่ใช่ค่าจ้างส่วนบุคคล</p>
+  <h3 class="gl">งาน Operation</h3>
+  <div class="svc" id="opsg"></div>
 </div></section>
 
 <footer><div class="wrap">
   <a class="logo" href="#top">JIRAWAT</a>
-  <div class="links"><a href="#about">เกี่ยวกับผม</a><a href="#featured">ผลงานเด่น</a><a href="#work">งานโปรเจค</a><a href="#ops">งาน Operation</a><a href="#contact">ติดต่อ</a></div>
-  <div class="fl"><span>© <span id="yr" class="num"></span> จิระวัฒน์ เกษจรัล</span><span>สามัญวิศวกร ไฟฟ้ากำลัง สฟก.7340</span></div>
+  <div class="links"><a href="#roles">บทบาทหน้าที่</a><a href="#rotation">Rotation</a><a href="#timeline">Timeline</a><a href="#results">เป้าหมายและผลลัพธ์</a></div>
+  <div class="fl"><span>สรุปผลงานปีงบประมาณ 2569 · จิระวัฒน์ เกษจรัล</span><span>สามัญวิศวกร ไฟฟ้ากำลัง สฟก.7340</span></div>
 </div></footer>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="รูปผลงาน">
@@ -256,31 +307,39 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 <script>
 {
 const cats={en:'พลังงานและโซลาร์',ev:'ไฟฟ้าและ EV',bld:'อาคารและก่อสร้าง',mfg:'โรงงานและเครื่องจักร',it:'ดิจิทัลและ IT'};
-// [cat, title, team, duration, budget(baht or 0), roles, outputs[], ongoing]
+const ROLE={
+ lead:['หัวหน้าโครงการ / ผู้จัดการโครงการ','วางแผน กำหนดขอบเขตและงบประมาณ ติดตามงานจนส่งมอบ','flag'],
+ design:['วิศวกรออกแบบ','สำรวจหน้างาน คำนวณโหลด เขียนแบบ CAD ทำ BOQ ราคากลาง','pen'],
+ sup:['ผู้ควบคุมงาน','คุมงานติดตั้งหน้างานให้ตรงแบบ ปลอดภัย และใช้งานได้จริง','hat'],
+ check:['วิศวกรตรวจสอบ / กรรมการตรวจรับ','ตรวจแบบ ตรวจงวดงาน และตรวจรับงานตามสัญญา','check'],
+ coord:['ผู้ประสานงาน','ประสานผู้ใช้งาน ผู้รับเหมา หน่วยงานภายนอก และคณะกรรมการ','link'],
+ data:['ตรวจประเมินและวิเคราะห์ข้อมูล','ตรวจประเมินพลังงาน คาร์บอนฟุตพริ้นท์ และรายงาน Power BI','chart']
+};
+// [cat, title, short, team, duration, budget, role text, role keys, goal, outputs[], ongoing, [start,end] month idx 0=ต.ค.68 or null]
 const P=[
- ['mfg','จ้างเหมาผลิตรากฟันเทียม','Techspin','3 ปี',23000000,'ผู้ประสานงาน และแก้ไขปัญหาด้านเอกสาร',['แก้ไขปัญหาเครื่อง Blistering','แก้ไขปัญหาการขอ อย.']],
- ['bld','งานออกแบบอาคาร RSP BCG','IQI','6 เดือน',9960000,'วิศวกรตรวจสอบการออกแบบ กรรมการตรวจรับงานออกแบบ',['แบบงานไฟฟ้าอาคาร BCG ฉบับสมบูรณ์','BOQ ฉบับสมบูรณ์','รายการประกอบแบบฉบับสมบูรณ์']],
- ['it','Nextate Safety Application','IQI','1 ปี',800000,'หัวหน้าโครงการ ผู้ประสานงาน บริหารและพัฒนาระบบ',['Software ระบบจัดการการทำงานของยาม','ระบบตรวจคนเข้าออกที่ Reception','ระบบบันทึกป้ายทะเบียนรถเข้าออกอาคาร RSP']],
- ['en','FoodFabr Improvement','FoodFabr','6 เดือน',0,'ตรวจประเมินการใช้พลังงาน จัดระบบงานตามมาตรฐาน ISO ประเมินคาร์บอนฟุตพริ้นท์องค์กร',['รายงานวิเคราะห์การใช้ไฟฟ้าในโรงงานด้วย Power BI','อัปเดตแผน PM เครื่องจักรและระบบประกอบอาคาร','รายงานวิเคราะห์สาเหตุ Breakdown ของเครื่องจักร','ประเมิน CFO เบื้องต้น']],
- ['mfg','ติดตั้งเครื่องจักร Extruder และ Ultrasonic Cleaner','FoodFabr','3 เดือน',16500000,'ออกแบบและควบคุมงานติดตั้งเครื่องจักร',['แบบติดตั้งเครื่องจักร CAD และ PDF','รายการคำนวณโหลดไฟฟ้าและอุปกรณ์ป้องกัน','เครื่องจักรใช้งานได้ 100%','รายการอะไหล่ อายุการใช้งาน และต้นทุนการใช้งาน']],
- ['en','ข้อเสนอโครงการโซลาร์เซลล์ อบต.แก่งคอย','อบต.แก่งคอย','2 เดือน',4884000,'ผู้ประสานงาน วิศวกรออกแบบ เขียนข้อเสนอโครงการ',['คำนวณขนาดระบบโซลาร์จากแบบระบบไฟฟ้าของ อบต.','Proposal ขอทุน 2 โครงการ: อาคารสำนักงาน อบต. และการประปาส่วนภูมิภาค','ได้รับอนุมัติงบประมาณ 1,800,000 และ 3,084,000 บาท']],
- ['bld','ปรับปรุงห้องปฏิบัติการทดลอง GiSTAR','IASA','3 เดือน',600000,'ผู้ประสานงาน วิศวกรออกแบบ ผู้ควบคุมงาน กรรมการตรวจรับ',['รายงานสำรวจพื้นที่และระบบประกอบอาคาร ไทยและอังกฤษ','แบบติดตั้งระบบปรับอากาศและผนังกระจก CAD และ PDF','ระบบปรับอากาศและผนังกระจกใช้งานได้ 100%','จัดหาวัสดุฟอกอากาศครบถ้วน']],
- ['bld','ปรับปรุงอาคาร CIMO','LES','3 เดือน',250000,'วิศวกรออกแบบ ผู้ควบคุมงาน',['ระบบ Auto-Recloser ของ Main Circuit Breaker ใช้งานได้ 100%','แบบติดตั้งระบบระบายอากาศและผนังกระจก CAD และ PDF','ซ่อมรางระบายน้ำฝนของอาคาร']],
- ['it','บริหารทีม IT','IQI','ต่อเนื่อง',0,'วางแผน ควบคุมดูแล และบริหารทีมเทคโนโลยีสารสนเทศ',['แผนงานทีมบน MS Teams','วิเคราะห์ระบบเอกสาร ISO และ Workflow ของทีม IT','บริหารสัญญา AIS และตรวจทานรายได้ครบถ้วน']],
- ['bld','พิธีวางศิลาฤกษ์','IQI','3 เดือน',13000,'ผู้ประสานงาน จัดทำป้ายชื่อแขก VIP และป้ายบอกทาง',['จัดซื้อจัดจ้างป้ายบอกทาง']],
- ['en','Solar Cell Carpark 50 kW','IQI','1 ปี',1600000,'ผู้จัดการโครงการ วิศวกรออกแบบ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1],
- ['ev','ขยายสถานีชาร์จ EV 2 ชุด','IQI','1 ปี',150000,'ผู้จัดการโครงการ วิศวกรออกแบบ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1],
- ['bld','ก่อสร้างอาคาร RSP BCG','IQI','4 ปี',491000000,'วิศวกรตรวจสอบการทำงานและแก้ไขแบบ ประสานงานผู้รับเหมา ผู้ควบคุมงาน และกรรมการ',['สรุปการใช้วัสดุอุปกรณ์ไฟฟ้า','สรุปการแก้ไขจุดขัดแย้งในแบบก่อสร้าง'],1]
-].map((r,i)=>({n:i+1,k:r[0],t:r[1],team:r[2],dur:r[3],b:r[4],r:r[5],o:r[6],on:!!r[7]}));
-// [name, frequency, role, result, icon]
+ ['mfg','จ้างเหมาผลิตรากฟันเทียม','รากฟันเทียม Techspin','Techspin','3 ปี',23000000,'ผู้ประสานงาน และแก้ไขปัญหาด้านเอกสาร','coord','แก้ปัญหาเครื่อง Blistering และเอกสารขอ อย. ให้งานผลิตเดินหน้าต่อได้',['แก้ไขปัญหาเครื่อง Blistering','แก้ไขปัญหาการขอ อย.'],1,[0,11]],
+ ['bld','งานออกแบบอาคาร RSP BCG','ออกแบบ RSP BCG','IQI','6 เดือน',9960000,'วิศวกรตรวจสอบการออกแบบ กรรมการตรวจรับงานออกแบบ','check','ตรวจแบบวิศวกรรมระบบให้เป็นไปตามมาตรฐาน BCG และกฎหมายที่เกี่ยวข้อง',['แบบงานไฟฟ้าอาคาร BCG ฉบับสมบูรณ์','BOQ ฉบับสมบูรณ์','รายการประกอบแบบฉบับสมบูรณ์'],0,null],
+ ['it','Nextate Safety Application','Nextate Safety','IQI','1 ปี',800000,'หัวหน้าโครงการ ผู้ประสานงาน บริหารและพัฒนาระบบ','lead coord','พัฒนาระบบแจ้งเตือน แสดงผล และติดตามความปลอดภัยภายในองค์กร',['Software ระบบจัดการการทำงานของยาม','ระบบตรวจคนเข้าออกที่ Reception','ระบบบันทึกป้ายทะเบียนรถเข้าออกอาคาร RSP'],0,[0,11]],
+ ['mfg','FoodFabr Improvement','FoodFabr Improvement','FoodFabr','6 เดือน',0,'หัวหน้าโครงการ ตรวจประเมินการใช้พลังงาน จัดระบบงานตามมาตรฐาน ISO ประเมินคาร์บอนฟุตพริ้นท์องค์กร','lead data','ลดการใช้พลังงานโรงงาน วางแผน PM ให้เครื่องจักรไม่หยุดกะทันหัน และประเมินคาร์บอนฟุตพริ้นท์องค์กร',['รายงานวิเคราะห์การใช้ไฟฟ้าในโรงงานด้วย Power BI','อัปเดตแผน PM และมาตรการติดตามเครื่องจักรทั้งหมดและระบบประกอบอาคาร','รายงานวิเคราะห์สาเหตุ Breakdown ของเครื่องจักร','ประเมิน CFO เบื้องต้น'],0,null],
+ ['mfg','ติดตั้งเครื่องจักร Extruder และ Ultrasonic Cleaner','เครื่องจักร FoodFabr','FoodFabr','3 เดือน',16500000,'ออกแบบและควบคุมงานติดตั้งเครื่องจักร','design sup','ติดตั้งเครื่องจักรแปรรูปอาหารให้ใช้งานได้จริงอย่างปลอดภัย และรู้ต้นทุนการใช้งาน',['แบบติดตั้งเครื่องจักร CAD และ PDF','รายการคำนวณโหลดไฟฟ้าและอุปกรณ์ป้องกัน','เครื่องจักรใช้งานได้ 100%','รายการอะไหล่ อายุการใช้งาน และต้นทุนการใช้งาน'],0,null],
+ ['en','ข้อเสนอโครงการโซลาร์เซลล์ อบต.แก่งคอย','โซลาร์ อบต.แก่งคอย','อบต.แก่งคอย','2 เดือน',4884000,'ผู้ประสานงาน วิศวกรออกแบบ เขียนข้อเสนอโครงการ','coord design','ร่างโครงการโซลาร์ตั้งแต่เริ่มต้น จนหน่วยงานได้รับเงินสนับสนุน',['คำนวณขนาดระบบโซลาร์จากแบบระบบไฟฟ้าของ อบต.','Proposal ขอทุน 2 โครงการ: อาคารสำนักงาน อบต. และการประปาส่วนภูมิภาค','ได้รับอนุมัติงบประมาณ 1,800,000 และ 3,084,000 บาท'],0,null],
+ ['bld','ปรับปรุงห้องปฏิบัติการทดลอง GiSTAR','แล็บ GiSTAR','IASA','3 เดือน',600000,'หัวหน้าโครงการ ผู้ประสานงาน วิศวกรออกแบบ ผู้ควบคุมงาน กรรมการตรวจรับ','lead coord design sup check','ปรับปรุงห้องปฏิบัติการให้พร้อมใช้งานตามแบบและมาตรฐานความปลอดภัย',['รายงานสำรวจพื้นที่และระบบประกอบอาคาร ไทยและอังกฤษ','แบบติดตั้งระบบปรับอากาศและผนังกระจก CAD และ PDF','ระบบปรับอากาศและผนังกระจกใช้งานได้ 100%','จัดหาวัสดุฟอกอากาศครบถ้วน'],0,null],
+ ['bld','ปรับปรุงอาคาร CIMO','อาคาร CIMO','LES','3 เดือน',250000,'หัวหน้าโครงการ วิศวกรออกแบบ ผู้ควบคุมงาน','lead design sup','แก้ปัญหาไฟฟ้าขัดข้องแล้วไม่จ่ายไฟกลับอัตโนมัติ และปรับปรุงพื้นที่ปฏิบัติการ',['ระบบ Auto-Recloser ของ Main Circuit Breaker ใช้งานได้ 100%','แบบติดตั้งระบบระบายอากาศและผนังกระจก CAD และ PDF','ซ่อมรางระบายน้ำฝนของอาคาร'],0,null],
+ ['it','บริหารทีม IT','บริหารทีม IT','IQI','ต่อเนื่อง',0,'วางแผน ควบคุมดูแล และบริหารทีมเทคโนโลยีสารสนเทศ','lead','ให้ทีม IT ทำงานเป็นระบบ มีแผนงานและเอกสารตามมาตรฐาน ISO',['แผนงานทีมบน MS Teams','วิเคราะห์ระบบเอกสาร ISO และ Workflow ของทีม IT','บริหารสัญญา AIS และตรวจทานรายได้ครบถ้วน'],1,[0,11]],
+ ['bld','พิธีวางศิลาฤกษ์','พิธีวางศิลาฤกษ์','IQI','3 เดือน',13000,'ผู้ประสานงาน จัดทำป้ายชื่อแขก VIP และป้ายบอกทาง','coord','เตรียมระบบไฟฟ้า ระบบเสียง และป้ายต่าง ๆ ให้งานพิธีราบรื่น',['จัดซื้อจัดจ้างป้ายบอกทาง'],0,null],
+ ['en','Solar Cell Carpark 50 kW','Solar Carpark 50 kW','IQI','1 ปี',1600000,'ผู้จัดการโครงการ วิศวกรออกแบบ','lead design','ศึกษาความเป็นไปได้และออกแบบโซลาร์คาร์พอร์ต เพื่อเสนอคณะกรรมการอนุมัติ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1,[0,11]],
+ ['ev','ขยายสถานีชาร์จ EV 2 ชุด','EV Charger 2 ชุด','IQI','1 ปี',150000,'ผู้จัดการโครงการ วิศวกรออกแบบ','lead design','ขยายบริการสถานีชาร์จ EV ด้วยการวางแผนระบบไฟฟ้าและออกแบบงานติดตั้ง',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1,[0,11]],
+ ['bld','ก่อสร้างอาคาร RSP BCG','ก่อสร้าง RSP BCG','IQI','4 ปี',491000000,'วิศวกรตรวจสอบการทำงานและแก้ไขแบบ ประสานงานผู้รับเหมา ผู้ควบคุมงาน และกรรมการ','check sup coord','ตรวจความถูกต้องของงานก่อสร้าง งวดงาน และเอกสารส่งมอบ ให้โครงการเดินหน้าได้',['สรุปการใช้วัสดุอุปกรณ์ไฟฟ้า','สรุปการแก้ไขจุดขัดแย้งในแบบก่อสร้าง'],1,[0,11]]
+].map((r,i)=>({n:i+1,k:r[0],t:r[1],s:r[2],team:r[3],dur:r[4],b:r[5],r:r[6],rk:r[7].split(' '),g:r[8],o:r[9],on:!!r[10],tl:r[11]}));
+// [name, short, frequency, role, role keys, goal, result, icon]
 const OPS=[
- ['ระบบผลิตไฟฟ้าโซลาร์เซลล์','รายวัน','ตรวจสอบ วิเคราะห์ และแก้ไขความผิดปกติ','รายงานผลผลิตด้วย Power BI ระบบทำงานต่อเนื่อง','sun'],
- ['สถานีชาร์จ EV','รายวัน','ตรวจสอบ วิเคราะห์ และแก้ไขความผิดปกติ','รายงานด้วย Power BI ให้บริการได้ 24 ชั่วโมง','plug'],
- ['PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB','รายปี','หัวหน้าโครงการ วางแผนและควบคุมการบำรุงรักษา','รายงาน PM ตรวจสอบแล้วโดยการไฟฟ้าส่วนภูมิภาค','bolt'],
- ['PM ระบบ CCTV ภายในอาคาร','รายปี','หัวหน้าโครงการ บำรุงรักษาเชิงป้องกันทุกจุด','รายงาน PM CCTV ประจำปี','cam'],
- ['แอปรักษาความปลอดภัยอาคาร','รายวัน','ผู้ประสานงาน บริหารและพัฒนาระบบ','เก็บข้อมูลการทำงานของยามต่อเนื่อง วิเคราะห์ย้อนหลังได้','shield'],
- ['บริการอินเทอร์เน็ต AIS','รายปี','ประสานงานสัญญาการให้บริการ','รายได้ค่าเช่าพื้นที่ Rampsite ครบถ้วน','wifi']
-];
+ ['ระบบผลิตไฟฟ้าโซลาร์เซลล์','Operation โซลาร์','รายวัน','หัวหน้าโครงการ ตรวจสอบ วิเคราะห์ และแก้ไขความผิดปกติ','lead data','ระบบผลิตไฟฟ้าได้ต่อเนื่อง และเห็นผลผลิตจริงทุกวัน','รายงานผลผลิตด้วย Power BI ระบบทำงานต่อเนื่อง','sun'],
+ ['สถานีชาร์จ EV','Operation EV','รายวัน','หัวหน้าโครงการ ควบคุมการให้บริการ วิเคราะห์รายได้','lead data','ให้บริการชาร์จได้สม่ำเสมอ พร้อมวิเคราะห์ข้อมูลรายได้','รายงานด้วย Power BI ให้บริการได้ 24 ชั่วโมง','plug'],
+ ['PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB','PM ไฟฟ้า','รายปี','หัวหน้าโครงการ วางแผนและควบคุมการบำรุงรักษา','lead sup','หม้อแปลงและตู้ MDB พร้อมใช้งาน ผ่านการตรวจจากการไฟฟ้า','รายงาน PM ตรวจสอบแล้วโดยการไฟฟ้าส่วนภูมิภาค','bolt'],
+ ['PM ระบบ CCTV ภายในอาคาร','PM CCTV','รายปี','หัวหน้าโครงการ ผู้ควบคุมงาน กรรมการตรวจรับ','lead sup check','กล้องวงจรปิดทุกจุดในอาคารใช้งานได้','รายงาน PM CCTV ประจำปี','cam'],
+ ['แอปรักษาความปลอดภัยอาคาร','แอปความปลอดภัย','รายวัน','ผู้ประสานงาน บริหารและพัฒนาระบบ','coord','ติดตามการทำงานของยามและการเข้าออกอาคารได้ทุกวัน','เก็บข้อมูลต่อเนื่อง วิเคราะห์ย้อนหลังได้','shield'],
+ ['บริการอินเทอร์เน็ต AIS','สัญญา AIS','รายปี','ประสานงานสัญญาการให้บริการ','coord','สัญญาบริการตรงเวลา และรายได้ครบถ้วน','รายได้ค่าเช่าพื้นที่ Rampsite ครบถ้วน','wifi']
+].map(o=>({t:o[0],s:o[1],f:o[2],r:o[3],rk:o[4].split(' '),g:o[5],res:o[6],i:o[7]}));
 const ICON={
  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
  plug:'<path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/>',
@@ -292,40 +351,93 @@ const ICON={
  ev:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
  bld:'<path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01"/>',
  mfg:'<path d="M2 21V10l6 4V10l6 4V6h4l2 15zM2 21h20"/>',
- it:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'
+ it:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+ flag:'<path d="M5 22V3M5 4h11l-2 4 2 4H5"/>',
+ pen:'<path d="M3 21l3.5-1 11-11-2.5-2.5-11 11zM14 5.5 16.5 3 21 7.5 18.5 10"/>',
+ hat:'<path d="M3 17h18M5 17a7 7 0 0 1 14 0M10 10V6h4v4"/>',
+ check:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/>',
+ link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+ chart:'<path d="M3 21h18M6 17v-5M11 17V8M16 17v-8M21 17V4"/>',
+ cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ calc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',
+ tool:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/>',
+ up:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'
 };
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 const PH={1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
 const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
 const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
-const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้าง',1],[2,'9.96','ล้านบาท งานออกแบบอาคาร',1],[7,'100%','ระบบปรับอากาศและผนังกระจกใช้งานได้',1]];
+const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้าง',1],[5,'100%','เครื่องจักรโรงงานใช้งานได้',1],[6,'4.88','ล้านบาท งบที่ได้รับอนุมัติ',1]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const baht=b=>b>=1e6?(b/1e6).toLocaleString('th-TH',{maximumFractionDigits:2})+' ล้านบาท':b?b.toLocaleString('th-TH')+' บาท':'';
+const ok=a=>`<ul class="ok">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const goal=g=>`<div class="goal"><b>เป้าหมาย</b>${esc(g)}</div>`;
 const thumbs=(nn,max)=>{const c=PH[nn]||0;if(!c)return '';const k=Math.min(c,max);return `<div class="th">${Array.from({length:k},(_,i)=>`<button type="button" data-g="${nn}" data-i="${i+1}" aria-label="ดูรูปที่ ${i+1}"><img src="${img(nn,i+1)}" alt="" loading="lazy">${i===k-1&&c>k?`<span>+${c-k}</span>`:''}</button>`).join('')}</div>`};
 const total=P.reduce((a,p)=>a+p.b,0);
 const $=id=>document.getElementById(id);
-$('stats').innerHTML=[[P.length,'งานโปรเจค'],[OPS.length,'ระบบที่ดูแล'],[Math.round(total/1e6)+'M','มูลค่าโครงการรวม (บาท)']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
-$('aboutImg').src=img(13,2);
-$('aboutSum').textContent=`ในปีงบประมาณ 2569 ดูแล ${P.length} โครงการ มูลค่ารวมประมาณ ${Math.round(total/1e6).toLocaleString('th-TH')} ล้านบาท และระบบอาคารที่ต้องดูแลประจำอีก ${OPS.length} ระบบ`;
+const kpis=(el,a)=>{$(el).innerHTML=a.map(([b,s,tbd])=>`<div class="${tbd?'tbd':''}"><b class="num">${b}</b><span>${s}</span></div>`).join('')};
+
+/* hero */
+$('stats').innerHTML=[[P.length,'งานโปรเจค'],[OPS.length,'งาน Operation'],[Math.round(total/1e6)+'M','มูลค่าโครงการรวม (บาท)']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
+
+/* 01 roles */
+const all=[...P.map(p=>({s:p.s,rk:p.rk,op:0})),...OPS.map(o=>({s:o.s,rk:o.rk,op:1}))];
+$('rolesg').innerHTML=Object.entries(ROLE).map(([k,[t,d,ic]])=>{const w=all.filter(x=>x.rk.includes(k));return `<div class="rc"><div class="top">${ico(ic)}<span class="n num">${w.length}<small>งาน</small></span></div><h3>${t}</h3><p>${d}</p><div class="tags">${w.map(x=>`<span class="${x.op?'op':''}">${esc(x.s)}</span>`).join('')}</div></div>`}).join('');
+
+/* 02 rotation */
+$('facImg').src=img(5,1);
+const FLOW=[
+ ['cal','1. สร้างแผน PM','สำรวจเครื่องจักรทุกเครื่องและระบบประกอบอาคาร แล้วจัดทำแผนบำรุงรักษาเชิงป้องกันพร้อมมาตรการติดตาม'],
+ ['calc','2. คำนวณความคุ้มทุนค่าพลังงาน','คำนวณค่าพลังงานและต้นทุนการใช้งานของเครื่องจักรแต่ละเครื่อง รวมรายการอะไหล่และอายุการใช้งาน วิเคราะห์การใช้ไฟฟ้าด้วย Power BI'],
+ ['tool','3. ทำตามแผน PM','บำรุงรักษาตามแผน วิเคราะห์สาเหตุ Breakdown และแก้ที่ต้นเหตุ ลดผลกระทบจากเครื่องหยุดกะทันหัน'],
+ ['up','4. ผลลัพธ์ที่ดีของโรงงาน','เครื่องจักรพร้อมใช้งาน โรงงานรู้ต้นทุนพลังงานรายเครื่อง และใช้ข้อมูลตัดสินใจเรื่องการเดินเครื่องและการลงทุน']
+];
+$('flow').innerHTML=FLOW.map(([i,h,p])=>`<li>${ico(i)}<h4>${h}</h4><p>${p}</p></li>`).join('');
+kpis('facKpi',[
+ ['100%','เครื่องจักรใหม่ Extruder และ Ultrasonic Cleaner (16.5 ล้านบาท) ใช้งานได้'],
+ ['ทุกเครื่อง','อยู่ในแผน PM และมาตรการติดตามที่อัปเดตใหม่'],
+ ['รายเครื่อง','คำนวณค่าพลังงานและต้นทุนการใช้งาน'],
+ ['รอข้อมูล','Breakdown หรือเวลาหยุดเครื่องที่ลดลง',1],
+ ['รอข้อมูล','ค่าพลังงานที่ประหยัดได้ต่อปี',1]
+]);
+const AREAS=[
+ ['bld','อาคารและก่อสร้าง','ตรวจแบบและตรวจงานก่อสร้างอาคาร RSP BCG มูลค่า 491 ล้านบาท ปรับปรุงห้องแล็บ GiSTAR และอาคาร CIMO ให้ใช้งานได้ 100%',['ตรวจแบบตามมาตรฐาน BCG','ตรวจงวดงานและตรวจรับ','ประสานผู้รับเหมา']],
+ ['en','พลังงานและ EV','ร่างข้อเสนอโซลาร์ให้ อบต.แก่งคอย จนได้รับอนุมัติ 4.88 ล้านบาท ออกแบบโซลาร์คาร์พอร์ต 50 kW และ EV Charger 2 ชุด ดูแลระบบโซลาร์และ EV ทุกวัน',['เขียนข้อเสนอขอทุน','รายงานความเป็นไปได้','BOQ ราคากลาง']],
+ ['it','ดิจิทัลและ IT','บริหารทีม IT พัฒนาแอป Nextate Safety สำหรับยามและการเข้าออกอาคาร และบริหารสัญญา AIS ให้รายได้ครบถ้วน',['บริหารทีม','พัฒนาระบบ','บริหารสัญญา']]
+];
+$('areas').innerHTML=AREAS.map(([i,h,p,l])=>`<div class="ra">${ico(i)}<h3>${h}</h3><p>${p}</p><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+/* 03 timeline */
+const MO=['ต.ค.','พ.ย.','ธ.ค.','ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.'];
+const bar=(tl,on,dur,cls)=>tl?`<div class="bar ${cls||''}" style="left:${tl[0]/12*100}%;width:${(tl[1]-tl[0]+1)/12*100}%"><span>${esc(dur)}${on&&dur!=='ต่อเนื่อง'?' · ต่อเนื่อง →':on?' →':''}</span></div>`:`<div class="bar tbd"><span>${esc(dur)} · รอระบุเดือน</span></div>`;
+const row=(lab,sub,b)=>`<div class="gl2"><b>${esc(lab)}</b><small>${esc(sub)}</small></div><div class="tr">${b}</div>`;
+$('gantt').innerHTML=`<div class="gh"></div><div class="gm"><div class="yr"><span>2568</span><span>2569</span></div>${MO.map(m=>`<span>${m}</span>`).join('')}</div>`+
+ `<div class="gg">งานโปรเจค · ${P.length} งาน</div>`+P.map(p=>row(p.s,cats[p.k],bar(p.tl,p.on,p.dur))).join('')+
+ `<div class="gg">งาน Operation · ${OPS.length} งาน</div>`+OPS.map(o=>row(o.s,'ตรวจสอบ'+o.f,bar([0,11],0,o.f==='รายวัน'?'ทุกวัน ทั้งปี':'รายปี ทั้งปี','op'))).join('');
+
+/* 04 results */
+kpis('kpi',[
+ ['4.88M','บาท งบโซลาร์ที่ อบต.แก่งคอย ได้รับอนุมัติจากข้อเสนอที่ร่าง'],
+ ['100%','เครื่องจักรโรงงาน FoodFabr ใช้งานได้'],
+ ['100%','แอร์และผนังกระจก GiSTAR และ Auto-Recloser อาคาร CIMO ใช้งานได้'],
+ ['24 ชม.','สถานีชาร์จ EV ให้บริการต่อเนื่อง']
+]);
+$('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];const ph=PH[n];const media=ph?`<button type="button" class="fm" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img src="${img(n,cv)}" alt="" loading="lazy"><span class="big"><b class="num">${big}</b><small>${sub}</small></span></button>`:`<div class="fm none"><span class="big"><b class="num">${big}</b><small>${sub}</small></span></div>`;return `<article class="fr">${media}<div class="fb"><span class="k">${cats[p.k]} · ${esc(p.team)} · ${esc(p.dur)}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><p class="rl">${esc(p.r)}</p>${goal(p.g)}<b class="rh">ผลลัพธ์</b>${ok(p.o)}${thumbs(n,6)}</div></article>`}).join('');
 const keys=Object.keys(cats);
 const cnt=k=>P.filter(p=>p.k===k).length;
-const C=2*Math.PI*44;
-$('rings').innerHTML=keys.map(k=>{const f=cnt(k)/P.length;return `<button type="button" data-k="${k}" aria-label="${cats[k]} ${cnt(k)} โครงการ กรองงานโปรเจค"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#333" stroke-width="8"/><circle cx="50" cy="50" r="44" fill="none" stroke="#fd6f00" stroke-width="8" stroke-linecap="round" stroke-dasharray="${(C*f).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 50 50)"/><g transform="translate(36 36) scale(1.17)" style="color:#fd6f00">${ico(k).replace('<svg','<svg width="24" height="24"')}</g></svg><b class="num">${cnt(k)}</b><span>${cats[k]}</span></button>`}).join('');
-$('feat').innerHTML=FEAT.map(([n,big,sub,cv])=>{const p=P[n-1];const ph=PH[n];const media=ph?`<button type="button" class="fm" data-g="${n}" data-i="${cv}" aria-label="ดูรูป ${esc(p.t)}"><img src="${img(n,cv)}" alt="" loading="lazy"><span class="big"><b class="num">${big}</b><small>${sub}</small></span></button>`:`<div class="fm none"><span class="big"><b class="num">${big}</b><small>${sub}</small></span></div>`;return `<article class="fr">${media}<div class="fb"><span class="k">${cats[p.k]} · ${esc(p.team)} · ${esc(p.dur)}${p.on?' · กำลังดำเนินการ':''}</span><h3>${esc(p.t)}</h3><div class="rl">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${thumbs(n,6)}</div></article>`}).join('');
 let F='all';
 const render=()=>{
   $('chips').innerHTML=[['all','ทั้งหมด',P.length]].concat(keys.map(k=>[k,cats[k],cnt(k)])).map(c=>`<button type="button" data-k="${c[0]}" class="${F===c[0]?'on':''}" aria-pressed="${F===c[0]}">${c[1]} <span class="num">${c[2]}</span></button>`).join('');
-  $('grid').innerHTML=P.filter(p=>F==='all'||p.k===F).map(p=>{const c=PH[p.n]||0;const cv=c?`<button type="button" class="cv" data-g="${p.n}" data-i="1" aria-label="ดูรูป ${esc(p.t)}"><img src="${img(p.n,1)}" alt="" loading="lazy"><span class="ct">${c} รูป</span></button>`:`<div class="cv none">${ico(p.k)}</div>`;return `<article class="cd">${cv}<div class="cb"><div class="row1"><span class="cat">${cats[p.k]}</span><span class="num">${String(p.n).padStart(2,'0')}</span></div><h3>${esc(p.t)}</h3><div class="mt">${baht(p.b)?`<b>${baht(p.b)}</b> · `:''}${esc(p.team)} · ${esc(p.dur)}${p.on?' · กำลังดำเนินการ':''}</div><details><summary>บทบาทและผลงานที่ส่งมอบ</summary><div class="rl">${esc(p.r)}</div><ul class="out">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details></div></article>`}).join('');
+  $('grid').innerHTML=P.filter(p=>F==='all'||p.k===F).map(p=>{const c=PH[p.n]||0;const cv=c?`<button type="button" class="cv" data-g="${p.n}" data-i="1" aria-label="ดูรูป ${esc(p.t)}"><img src="${img(p.n,1)}" alt="" loading="lazy"><span class="ct">${c} รูป</span></button>`:`<div class="cv none">${ico(p.k)}</div>`;return `<article class="cd">${cv}<div class="cb"><div class="row1"><span class="cat">${cats[p.k]}</span><span>${esc(p.dur)}${p.on?' · ต่อเนื่อง':''}</span></div><h3>${esc(p.t)}</h3><p class="mt">${esc(p.team)}${p.b?` · <b>${baht(p.b)}</b>`:''}</p>${goal(p.g)}<b class="rh">ผลลัพธ์</b>${ok(p.o)}<p class="mt">บทบาท: ${esc(p.r)}</p></div></article>`}).join('');
 };
 const pick=k=>{F=(F===k&&k!=='all')?'all':k;render()};
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.k)});
-$('rings').addEventListener('click',e=>{const b=e.target.closest('button');if(b){F=b.dataset.k;render();$('work').scrollIntoView()}});
-const opCard=i=>{const o=OPS[i];return `<div class="sv">${ico(o[4])}<h3>${esc(o[0])}</h3><span class="fq">${o[1]}</span><p class="rl">${esc(o[2])}</p><p>${esc(o[3])}</p>${PH[14+i]?`<button type="button" class="ph" data-g="${14+i}" data-i="1">ดูรูป</button>`:''}</div>`};
-$('opsg').innerHTML=[['รายวัน','ตรวจสอบรายวัน'],['รายปี','บำรุงรักษารายปี']].map(([f,h])=>{const ix=OPS.map((o,i)=>o[1]===f?i:-1).filter(i=>i>=0);return `<h3 class="gl">${h} · ${ix.length} ระบบ</h3><div class="svc">${ix.map(opCard).join('')}</div>`}).join('');
-$('yr').textContent=new Date().getFullYear();
+$('opsg').innerHTML=OPS.map((o,i)=>`<div class="sv">${ico(o.i)}<h3>${esc(o.t)}</h3><span class="fq">${o.f}</span><p class="rl">${esc(o.r)}</p>${goal(o.g)}<p class="res">✓ ${esc(o.res)}</p>${PH[14+i]?`<button type="button" class="ph" data-g="${14+i}" data-i="1">ดูรูป</button>`:''}</div>`).join('');
 render();
+
+/* lightbox */
 const lb=$('lb'),lbi=$('lbimg'),lbc=$('lbcap');let G=0,I=1;
-const show=()=>{lbi.src=img(G,I);const t=G<=13?P[G-1].t:OPS[G-14][0];lbc.textContent=`${t} · ${I} / ${PH[G]}`};
+const show=()=>{lbi.src=img(G,I);const t=G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
 const open=(g,i)=>{G=g;I=i;show();lb.hidden=false;document.body.style.overflow='hidden';$('lbx').focus()};
 const close=()=>{lb.hidden=true;document.body.style.overflow=''};
 const step=d=>{I=(I-1+d+PH[G])%PH[G]+1;show()};
