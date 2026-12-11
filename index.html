@@ -223,6 +223,30 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 @media(max-width:980px){.roles,.ra3{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.flow li:nth-child(2)::after{display:none}}
 @media(max-width:760px){.fac{grid-template-columns:1fr}.fph{min-height:240px}}
 @media(max-width:600px){.roles,.ra3,.flow{grid-template-columns:1fr}.flow li::after{display:none}}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.ba>div{border-radius:10px;padding:24px 26px;background:var(--card)}
+.ba h4{margin:0 0 10px;font-size:18px}
+.ba ul{margin:0;padding:0;list-style:none;font-size:15px}
+.ba li{padding:7px 0 7px 24px;border-top:1px solid var(--line);position:relative}
+.bf{color:var(--mute)}.bf li::before{content:"✕";position:absolute;left:0;color:#777}
+.af{border:1.5px solid var(--or)}.af h4{color:var(--or)}.af li::before{content:"✓";position:absolute;left:0;color:var(--or);font-weight:900}
+.imp{margin:14px 0 0;color:#fff;font-weight:600}
+.mc{background:var(--card);border-radius:10px;padding:24px 26px;display:grid;gap:14px}
+.mr{display:grid;grid-template-columns:220px 1fr auto;gap:16px;align-items:center}
+.mr b{display:block;font-size:17px}.mr small{color:var(--mute);font-size:13px}
+.mt2{height:18px;background:#333;border-radius:4px;overflow:hidden}.mt2 i{display:block;height:100%;background:var(--or)}
+.mr span{color:var(--or);font-weight:900;font-size:18px}
+.dj{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.dj li{background:var(--card2);border-radius:8px;padding:14px 16px;font-size:14px;color:#ddd}
+.dj li:last-child{background:#3a1d05;border:1px solid var(--or)}
+.dj b{display:block;color:var(--or);font-size:13px}
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pc{background:var(--card);border-radius:10px;padding:24px 26px}
+.pc h4{margin:0;font-size:18px}.pc small{color:var(--mute)}
+.pc dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 0}
+.pc dt{font-size:13px;color:var(--mute)}.pc dd{margin:0;color:var(--or);font-weight:900;font-size:18px}
+.pvn{grid-column:1/-1;margin:0}
+@media(max-width:760px){.ba,.pv{grid-template-columns:1fr}.dj{grid-template-columns:1fr 1fr}.mr{grid-template-columns:1fr;gap:6px}}
 </style>
 </head>
 <body>
@@ -260,14 +284,25 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
   <div class="fac">
     <button type="button" class="fph" data-g="5" data-i="1" aria-label="ดูรูปงานโรงงาน FoodFabr"><img id="facImg" alt="" loading="lazy"><span>โรงงาน FoodFabr</span></button>
     <div class="fbody">
-      <span class="k">งานที่โรงงาน FoodFabr</span>
+      <span class="k">Rotation 6 เดือน · ม.ค. ถึง มิ.ย. 2569 · โรงงาน FoodFabr</span>
       <h3>จากแผน PM และความคุ้มทุนค่าพลังงาน สู่ผลลัพธ์ที่ดีของโรงงาน</h3>
-      <p>เข้าไปทำงานกับทีมโรงงานโดยตรง เริ่มจากสำรวจเครื่องจักรและระบบประกอบอาคาร แล้วสร้างแผนบำรุงรักษาเชิงป้องกัน คำนวณค่าพลังงานและต้นทุนการใช้งานของเครื่องจักรแต่ละเครื่อง เพื่อให้โรงงานตัดสินใจจากข้อมูล และลดผลกระทบจากเครื่องจักรหยุดกะทันหัน</p>
+      <p>6 เดือนในโรงงาน ได้ลงมือทั้งงานเครื่องจักร พลังงาน และความปลอดภัย ปรับแผน PM ที่ใช้มาตั้งแต่ปี 2560 ให้ทำได้จริงและมีหลักฐาน คำนวณต้นทุนค่าพลังงานของเครื่องจักรแต่ละเครื่อง และวางตัวชี้วัดพลังงานและคาร์บอนชุดแรกของโรงงาน</p>
     </div>
   </div>
   <ol class="flow" id="flow"></ol>
   <div class="kpi" id="facKpi"></div>
-  <p class="note" id="facNote">ตัวเลขที่ขึ้นว่า "รอข้อมูล" จะใส่ตัวเลขจริงจากโรงงาน</p>
+  <h3 class="gl">แผน PM และ CM ก่อนและหลัง</h3>
+  <div class="ba">
+    <div class="bf"><h4>ก่อน</h4><ul id="pmB"></ul></div>
+    <div class="af"><h4>หลัง</h4><ul id="pmA"></ul><p class="imp">ลดความเสี่ยงไฟฟ้าลัดวงจร และยืดอายุการใช้งานเครื่องจักรหลัก</p></div>
+  </div>
+  <h3 class="gl">ความคุ้มทุนค่าพลังงานรายเครื่อง</h3>
+  <div class="mc" id="mcost"></div>
+  <ol class="dj" id="dj"></ol>
+  <h3 class="gl">ตัวชี้วัด (KPIs) ที่พัฒนาขึ้นให้โรงงาน</h3>
+  <div class="ra3" id="kpis3"></div>
+  <h3 class="gl">ต่อยอด: ข้อเสนอโซลาร์รูฟท็อปให้โรงงาน</h3>
+  <div class="pv" id="pv"></div>
   <h3 class="gl">Rotation ด้านอื่นในปีนี้</h3>
   <div class="ra3" id="areas"></div>
   <p class="quote">Rotation ไม่ใช่การเริ่มต้นใหม่ <span>แต่คือการต่อยอด</span> ความรู้จากที่หนึ่งไปสร้างผลลัพธ์อีกที่หนึ่ง</p>
@@ -320,7 +355,7 @@ const P=[
  ['mfg','จ้างเหมาผลิตรากฟันเทียม','รากฟันเทียม Techspin','Techspin','3 ปี',23000000,'ผู้ประสานงาน และแก้ไขปัญหาด้านเอกสาร','coord','แก้ปัญหาเครื่อง Blistering และเอกสารขอ อย. ให้งานผลิตเดินหน้าต่อได้',['แก้ไขปัญหาเครื่อง Blistering','แก้ไขปัญหาการขอ อย.'],1,[0,11]],
  ['bld','งานออกแบบอาคาร RSP BCG','ออกแบบ RSP BCG','IQI','6 เดือน',9960000,'วิศวกรตรวจสอบการออกแบบ กรรมการตรวจรับงานออกแบบ','check','ตรวจแบบวิศวกรรมระบบให้เป็นไปตามมาตรฐาน BCG และกฎหมายที่เกี่ยวข้อง',['แบบงานไฟฟ้าอาคาร BCG ฉบับสมบูรณ์','BOQ ฉบับสมบูรณ์','รายการประกอบแบบฉบับสมบูรณ์'],0,null],
  ['it','Nextate Safety Application','Nextate Safety','IQI','1 ปี',800000,'หัวหน้าโครงการ ผู้ประสานงาน บริหารและพัฒนาระบบ','lead coord','พัฒนาระบบแจ้งเตือน แสดงผล และติดตามความปลอดภัยภายในองค์กร',['Software ระบบจัดการการทำงานของยาม','ระบบตรวจคนเข้าออกที่ Reception','ระบบบันทึกป้ายทะเบียนรถเข้าออกอาคาร RSP'],0,[0,11]],
- ['mfg','FoodFabr Improvement','FoodFabr Improvement','FoodFabr','6 เดือน',0,'หัวหน้าโครงการ ตรวจประเมินการใช้พลังงาน จัดระบบงานตามมาตรฐาน ISO ประเมินคาร์บอนฟุตพริ้นท์องค์กร','lead data','ลดการใช้พลังงานโรงงาน วางแผน PM ให้เครื่องจักรไม่หยุดกะทันหัน และประเมินคาร์บอนฟุตพริ้นท์องค์กร',['รายงานวิเคราะห์การใช้ไฟฟ้าในโรงงานด้วย Power BI','อัปเดตแผน PM และมาตรการติดตามเครื่องจักรทั้งหมดและระบบประกอบอาคาร','รายงานวิเคราะห์สาเหตุ Breakdown ของเครื่องจักร','ประเมิน CFO เบื้องต้น'],0,null],
+ ['mfg','FoodFabr Improvement','FoodFabr Improvement','FoodFabr','6 เดือน',0,'หัวหน้าโครงการ ตรวจประเมินการใช้พลังงาน จัดระบบงานตามมาตรฐาน ISO ประเมินคาร์บอนฟุตพริ้นท์องค์กร','lead data','ลดการใช้พลังงานโรงงาน วางแผน PM ให้เครื่องจักรไม่หยุดกะทันหัน และประเมินคาร์บอนฟุตพริ้นท์องค์กร',['รายงานวิเคราะห์การใช้ไฟฟ้าในโรงงานด้วย Power BI','แผน PM ใหม่ พร้อมระบบสแกน QR Code ประจำเครื่องจักร','คำนวณต้นทุนเดินเครื่อง Freeze Dryer 132.13 และ HPP 103.28 บาท/ชม.','รายงานวิเคราะห์สาเหตุ Breakdown ของเครื่องจักร','KPI พลังงานและคาร์บอนต่อผลิตภัณฑ์ และประเมิน CFO เบื้องต้น'],0,[3,8]],
  ['mfg','ติดตั้งเครื่องจักร Extruder และ Ultrasonic Cleaner','เครื่องจักร FoodFabr','FoodFabr','3 เดือน',16500000,'ออกแบบและควบคุมงานติดตั้งเครื่องจักร','design sup','ติดตั้งเครื่องจักรแปรรูปอาหารให้ใช้งานได้จริงอย่างปลอดภัย และรู้ต้นทุนการใช้งาน',['แบบติดตั้งเครื่องจักร CAD และ PDF','รายการคำนวณโหลดไฟฟ้าและอุปกรณ์ป้องกัน','เครื่องจักรใช้งานได้ 100%','รายการอะไหล่ อายุการใช้งาน และต้นทุนการใช้งาน'],0,null],
  ['en','ข้อเสนอโครงการโซลาร์เซลล์ อบต.แก่งคอย','โซลาร์ อบต.แก่งคอย','อบต.แก่งคอย','2 เดือน',4884000,'ผู้ประสานงาน วิศวกรออกแบบ เขียนข้อเสนอโครงการ','coord design','ร่างโครงการโซลาร์ตั้งแต่เริ่มต้น จนหน่วยงานได้รับเงินสนับสนุน',['คำนวณขนาดระบบโซลาร์จากแบบระบบไฟฟ้าของ อบต.','Proposal ขอทุน 2 โครงการ: อาคารสำนักงาน อบต. และการประปาส่วนภูมิภาค','ได้รับอนุมัติงบประมาณ 1,800,000 และ 3,084,000 บาท'],0,null],
  ['bld','ปรับปรุงห้องปฏิบัติการทดลอง GiSTAR','แล็บ GiSTAR','IASA','3 เดือน',600000,'หัวหน้าโครงการ ผู้ประสานงาน วิศวกรออกแบบ ผู้ควบคุมงาน กรรมการตรวจรับ','lead coord design sup check','ปรับปรุงห้องปฏิบัติการให้พร้อมใช้งานตามแบบและมาตรฐานความปลอดภัย',['รายงานสำรวจพื้นที่และระบบประกอบอาคาร ไทยและอังกฤษ','แบบติดตั้งระบบปรับอากาศและผนังกระจก CAD และ PDF','ระบบปรับอากาศและผนังกระจกใช้งานได้ 100%','จัดหาวัสดุฟอกอากาศครบถ้วน'],0,null],
@@ -387,19 +422,26 @@ $('rolesg').innerHTML=Object.entries(ROLE).map(([k,[t,d,ic]])=>{const w=all.filt
 /* 02 rotation */
 $('facImg').src=img(5,1);
 const FLOW=[
- ['cal','1. สร้างแผน PM','สำรวจเครื่องจักรทุกเครื่องและระบบประกอบอาคาร แล้วจัดทำแผนบำรุงรักษาเชิงป้องกันพร้อมมาตรการติดตาม'],
- ['calc','2. คำนวณความคุ้มทุนค่าพลังงาน','คำนวณค่าพลังงานและต้นทุนการใช้งานของเครื่องจักรแต่ละเครื่อง รวมรายการอะไหล่และอายุการใช้งาน วิเคราะห์การใช้ไฟฟ้าด้วย Power BI'],
- ['tool','3. ทำตามแผน PM','บำรุงรักษาตามแผน วิเคราะห์สาเหตุ Breakdown และแก้ที่ต้นเหตุ ลดผลกระทบจากเครื่องหยุดกะทันหัน'],
- ['up','4. ผลลัพธ์ที่ดีของโรงงาน','เครื่องจักรพร้อมใช้งาน โรงงานรู้ต้นทุนพลังงานรายเครื่อง และใช้ข้อมูลตัดสินใจเรื่องการเดินเครื่องและการลงทุน']
+ ['cal','1. สร้างแผน PM ใหม่','ปรับแผนและรายการงานใหม่ อัปเดตรายการเครื่องและเกรดเครื่อง ทำระบบสแกน QR Code ประจำเครื่องจักร'],
+ ['calc','2. คำนวณความคุ้มทุนค่าพลังงาน','ทำ Energy Mapping และวิเคราะห์ด้วย Power BI จนรู้ต้นทุนการเดินเครื่องจักรแต่ละเครื่องเป็นบาทต่อชั่วโมง'],
+ ['tool','3. ทำตามแผน PM','บันทึกกำลังไฟฟ้า (kW) และปัญหาหน้างานแบบ Real-time ทำ Root Cause Analysis เมื่อเครื่อง Breakdown และจัด Spare Part List'],
+ ['up','4. ผลลัพธ์ที่ดีของโรงงาน','โรงงานรู้จุดที่ต้องลดพลังงาน จัดตารางเดินเครื่อง (Load Shifting) ได้แม่นยำ ลดความเสี่ยง และยืดอายุเครื่องจักรหลัก']
 ];
 $('flow').innerHTML=FLOW.map(([i,h,p])=>`<li>${ico(i)}<h4>${h}</h4><p>${p}</p></li>`).join('');
 kpis('facKpi',[
- ['100%','เครื่องจักรใหม่ Extruder และ Ultrasonic Cleaner (16.5 ล้านบาท) ใช้งานได้'],
- ['ทุกเครื่อง','อยู่ในแผน PM และมาตรการติดตามที่อัปเดตใหม่'],
- ['รายเครื่อง','คำนวณค่าพลังงานและต้นทุนการใช้งาน'],
- ['รอข้อมูล','Breakdown หรือเวลาหยุดเครื่องที่ลดลง',1],
- ['รอข้อมูล','ค่าพลังงานที่ประหยัดได้ต่อปี',1]
+ ['6 เดือน','ทำงานในโรงงาน ม.ค. ถึง มิ.ย. 2569'],
+ ['132.13','บาท/ชม. ต้นทุนเดินเครื่อง Freeze Dryer'],
+ ['103.28','บาท/ชม. ต้นทุนเดินเครื่อง HPP'],
+ ['3 KPI','ตัวชี้วัดพลังงานและคาร์บอนต่อผลิตภัณฑ์'],
+ ['16.5M','บาท สายการผลิตใหม่ ติดตั้งใช้งานได้ 100%']
 ]);
+const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+$('pmB').innerHTML=li(['แผน PM เดิมตั้งแต่ปี 2560','ไม่มีหลักฐานการทำตามแผน','เครื่องจักรบางรายการยังไม่อยู่ในแผน','ไม่มีบันทึก Root Cause Analysis','ซื้อ Spare Part เมื่อต้องใช้']);
+$('pmA').innerHTML=li(['ปรับแผนและรายการทำงานใหม่ อัปเดตรายการและเกรดเครื่อง','มีหลักฐานการทำงานชัดเจนทาง E-mail','สแกน QR Code ประจำเครื่อง บันทึก kW และปัญหาหน้างาน Real-time','วิเคราะห์ Root Cause ของการ Breakdown','มี Spare Part List']);
+$('mcost').innerHTML=[['Freeze Dryer','เครื่องทำแห้งแบบแช่แข็ง',132.13],['HPP','เครื่องแปรรูปด้วยแรงดันสูง',103.28]].map(([n,d,v])=>`<div class="mr"><div><b>${n}</b><small>${d}</small></div><div class="mt2"><i style="width:${v/132.13*100}%"></i></div><span class="num">${v.toFixed(2)} บาท/ชม.</span></div>`).join('')+`<p class="imp">ผลลัพธ์: โรงงานรู้จุดที่ต้องทำ Energy Reduction และจัดตารางเดินเครื่องจักร (Load Shifting) ได้อย่างแม่นยำ</p>`;
+$('dj').innerHTML=[['เดิม','เดินจดใส่กระดาษ'],['ขั้นที่ 1','พิมพ์ใส่ Excel แล้ววิเคราะห์'],['ขั้นที่ 2','Daily Check บน Google Sheet ข้อมูลอัปเดตตลอด'],['ต่อยอด','Power BI อัตโนมัติ: Energy Mapping, Peak Load, น้ำ, ระบบ RO']].map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('');
+$('kpis3').innerHTML=[['Energy Intensity','พลังงานต่อกิโลกรัมผลิตภัณฑ์','kWh / kg'],['Energy Cost / Product','ต้นทุนพลังงานต่อผลิตภัณฑ์','บาท / kg'],['CO₂e / Product','คาร์บอนต่อผลิตภัณฑ์ พร้อมฐานข้อมูล CFO/CFP สำหรับฉลากคาร์บอน','kgCO₂e / kg']].map(([h,p,u])=>`<div class="ra">${ico('chart')}<h3>${h}</h3><p>${p}</p><div class="tags"><span>${u}</span></div></div>`).join('');
+$('pv').innerHTML=[['Solar Rooftop 24 kWp','แผง 600W 40 แผง','900,000','~157,680','5.7'],['โซลาร์สำรองห้องเย็น 5 kWp','แผง 500W 10 แผง สำหรับ Chillroom','150,000','32,400','5.1']].map(([h,sp,inv,sv,pb])=>`<div class="pc"><h4>${h}</h4><small>${sp}</small><dl><div><dt>งบลงทุน</dt><dd class="num">${inv} บาท</dd></div><div><dt>ประหยัดค่าไฟ</dt><dd class="num">${sv} บาท/ปี</dd></div><div><dt>คืนทุน</dt><dd class="num">${pb} ปี</dd></div></dl></div>`).join('')+`<p class="note pvn">ประเมินค่าไฟ 4.5 บาท/หน่วย ช่วยลด Carbon Footprint Scope 2 · สถานะ: ข้อเสนอ</p>`;
 const AREAS=[
  ['bld','อาคารและก่อสร้าง','ตรวจแบบและตรวจงานก่อสร้างอาคาร RSP BCG มูลค่า 491 ล้านบาท ปรับปรุงห้องแล็บ GiSTAR และอาคาร CIMO ให้ใช้งานได้ 100%',['ตรวจแบบตามมาตรฐาน BCG','ตรวจงวดงานและตรวจรับ','ประสานผู้รับเหมา']],
  ['en','พลังงานและ EV','ร่างข้อเสนอโซลาร์ให้ อบต.แก่งคอย จนได้รับอนุมัติ 4.88 ล้านบาท ออกแบบโซลาร์คาร์พอร์ต 50 kW และ EV Charger 2 ชุด ดูแลระบบโซลาร์และ EV ทุกวัน',['เขียนข้อเสนอขอทุน','รายงานความเป็นไปได้','BOQ ราคากลาง']],
