@@ -251,6 +251,12 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 .pc dt{font-size:13px;color:var(--mute)}.pc dd{margin:0;color:var(--or);font-weight:900;font-size:18px}
 .pvn{grid-column:1/-1;margin:0}
 @media(max-width:760px){.ba,.pv{grid-template-columns:1fr}.dj{grid-template-columns:1fr 1fr}.mr{grid-template-columns:1fr;gap:6px}}
+.eimg{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;margin-top:20px}
+.eimg figure{margin:0;background:var(--card);border-radius:10px;overflow:hidden}
+.eimg button{display:block;width:100%;border:0;padding:0;background:#fff;cursor:zoom-in}
+.eimg img{display:block;width:100%;height:auto}
+.eimg figcaption{padding:12px 16px;font-size:14px;color:#cfcfcf}
+@media(max-width:760px){.eimg{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -302,6 +308,7 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
   </div>
   <h3 class="gl">ความคุ้มทุนค่าพลังงานรายเครื่อง</h3>
   <div class="mc" id="mcost"></div>
+  <div class="eimg" id="eimg"></div>
   <ol class="dj" id="dj"></ol>
   <h3 class="gl">ตัวชี้วัด (KPIs) ที่พัฒนาขึ้นให้โรงงาน</h3>
   <div class="ra3" id="kpis3"></div>
@@ -444,6 +451,7 @@ const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
 $('pmB').innerHTML=li(['แผน PM เดิมตั้งแต่ปี 2560','ไม่มีหลักฐานการทำตามแผน','เครื่องจักรบางรายการยังไม่อยู่ในแผน','ไม่มีบันทึก Root Cause Analysis','ซื้อ Spare Part เมื่อต้องใช้']);
 $('pmA').innerHTML=li(['ปรับแผนและรายการทำงานใหม่ อัปเดตรายการและเกรดเครื่อง','มีหลักฐานการทำงานชัดเจนทาง E-mail','สแกน QR Code ประจำเครื่อง บันทึก kW และปัญหาหน้างาน Real-time','วิเคราะห์ Root Cause ของการ Breakdown','มี Spare Part List']);
 $('mcost').innerHTML=[['Freeze Dryer','เครื่องทำแห้งแบบแช่แข็ง',132.13],['HPP','เครื่องแปรรูปด้วยแรงดันสูง',103.28]].map(([n,d,v])=>`<div class="mr"><div><b>${n}</b><small>${d}</small></div><div class="mt2"><i style="width:${v/132.13*100}%"></i></div><span class="num">${v.toFixed(2)} บาท/ชม.</span></div>`).join('')+`<p class="imp">ผลลัพธ์: โรงงานรู้จุดที่ต้องทำ Energy Reduction และจัดตารางเดินเครื่องจักร (Load Shifting) ได้อย่างแม่นยำ</p>`;
+$('eimg').innerHTML=[[3,'Energy Mapping และ Daily Check 2026 บน Power BI: การใช้ไฟแยกตามตู้ MDB โซน และปริมาณการใช้เครื่องจักรแต่ละเครื่อง','wide'],[1,'Energy Reduction: จาก Daily Check และ Energy Mapping สู่ Energy Analysis และราคาต้นทุนเครื่องจักร','']].map(([i,c,w])=>`<figure class="${w}"><button type="button" data-g="4" data-i="${i}" aria-label="ขยายรูป ${c}"><img src="${img(4,i)}" alt="${c}" loading="lazy"></button><figcaption>${c}</figcaption></figure>`).join('');
 $('dj').innerHTML=[['เดิม','เดินจดใส่กระดาษ'],['ขั้นที่ 1','พิมพ์ใส่ Excel แล้ววิเคราะห์'],['ขั้นที่ 2','Daily Check บน Google Sheet ข้อมูลอัปเดตตลอด'],['ต่อยอด','Power BI อัตโนมัติ: Energy Mapping, Peak Load, น้ำ, ระบบ RO']].map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('');
 $('kpis3').innerHTML=[['Energy Intensity','พลังงานต่อกิโลกรัมผลิตภัณฑ์','kWh / kg'],['Energy Cost / Product','ต้นทุนพลังงานต่อผลิตภัณฑ์','บาท / kg'],['CO₂e / Product','คาร์บอนต่อผลิตภัณฑ์ พร้อมฐานข้อมูล CFO/CFP สำหรับฉลากคาร์บอน','kgCO₂e / kg']].map(([h,p,u])=>`<div class="ra">${ico('chart')}<h3>${h}</h3><p>${p}</p><div class="tags"><span>${u}</span></div></div>`).join('');
 $('pv').innerHTML=[['Solar Rooftop 24 kWp','แผง 600W 40 แผง','900,000','~157,680','5.7'],['โซลาร์สำรองห้องเย็น 5 kWp','แผง 500W 10 แผง สำหรับ Chillroom','150,000','32,400','5.1']].map(([h,sp,inv,sv,pb])=>`<div class="pc"><h4>${h}</h4><small>${sp}</small><dl><div><dt>งบลงทุน</dt><dd class="num">${inv} บาท</dd></div><div><dt>ประหยัดค่าไฟ</dt><dd class="num">${sv} บาท/ปี</dd></div><div><dt>คืนทุน</dt><dd class="num">${pb} ปี</dd></div></dl></div>`).join('')+`<p class="note pvn">ประเมินค่าไฟ 4.5 บาท/หน่วย ช่วยลด Carbon Footprint Scope 2 · สถานะ: ข้อเสนอ</p>`;
