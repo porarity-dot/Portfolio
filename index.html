@@ -444,6 +444,15 @@ section[hidden]{display:none!important}
 .pt .now,.pt .st{position:absolute;top:-6px;bottom:-6px;border-left:2px solid #fff;z-index:1;pointer-events:none}
 .pt .st{border-left:2px dashed var(--or2)}
 .pt .tag{position:absolute;top:-2px;font-size:11px;color:#fff;background:#0f0f0f;border:1px solid var(--line);border-radius:4px;padding:0 5px;white-space:nowrap;transform:translateX(-50%)}
+/* capabilities */
+.pos{font-size:15px;color:var(--or2);font-weight:700;letter-spacing:.02em;margin:-4px 0 14px}
+.cap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.cap .ra h3{margin:2px 0 0}
+.cap .ra p{margin:0;color:#cfcfcf;font-size:15px}
+.licw{margin-top:20px;background:var(--card);border-radius:10px;padding:20px 24px;border-left:3px solid var(--or)}
+.licw b{font-size:16px}.licw p{margin:6px 0 0;color:#cfcfcf;font-size:15px}
+@media(max-width:1100px){.cap{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.cap{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -457,6 +466,7 @@ section[hidden]{display:none!important}
   <div>
     <div class="hi">รวมผลงานที่ STeP มหาวิทยาลัยเชียงใหม่</div>
     <div class="nm">จิระวัฒน์ เกษจรัล · วิศวกร ทีม IQI</div>
+    <div class="pos">Electrical &amp; Energy Project Engineer · Renewable Energy · Building Infrastructure</div>
     <h1>ทุกปีงบที่ STeP<br><span class="shine" style="white-space:nowrap">โตขึ้นทีละก้าว</span></h1>
     <div class="lic"><b>ปีงบประมาณ 2565 ถึง 2569</b> · อุทยานวิทยาศาสตร์และเทคโนโลยี มช. (STeP) · ทีม Infrastructure Quality Improvement</div>
     <div class="lic">สามัญวิศวกร ไฟฟ้ากำลัง · สฟก.7340</div>
@@ -485,6 +495,9 @@ section[hidden]{display:none!important}
   <div class="ptw"><div class="pt" id="pt"></div></div>
   <div class="lg2"><span><i style="background:rgba(253,111,0,.38)"></i>วางแผน ออกแบบ จัดซื้อจัดจ้าง</span><span><i style="background:var(--or)"></i>ติดตั้ง ก่อสร้าง ดำเนินงานหลัก</span><span><i style="background:#6e6e6e"></i>Operation และ PM</span><span><i style="background:none;border-left:2px solid #fff;border-radius:0;width:0"></i>วันนี้</span></div>
   <p class="src">ปีงบ 2565 ถึง 2568 แสดงช่วงเวลาโดยประมาณตามปีงบ ยกเว้นสัญญาติดตั้ง Solar Cell ที่ระบุวันที่ · ปีงบ 2569 ตามแผน KR ของทีม</p>
+  <h3 class="gl">ความเชี่ยวชาญที่สะสมจาก 5 ปี</h3>
+  <div class="cap" id="cap"></div>
+  <div class="licw"><b>เลื่อนระดับใบอนุญาตจากภาคีวิศวกรเป็นสามัญวิศวกร ไฟฟ้ากำลัง (สฟก.7340)</b><p>ใช้โครงการ Solar Rooftop อาคารอำนวยการเป็นผลงานหลัก ครบ 4 ด้าน: วางแผนงานวิศวกรรม · ออกแบบและคำนวณ · ควบคุมการสร้าง · พิจารณาตรวจสอบและทดสอบ อ้างอิงมาตรฐาน IEC 62109, IEC 61730, IEC 62548, IEEE 1547 และข้อกำหนดการเชื่อมต่อระบบของการไฟฟ้าส่วนภูมิภาค</p></div>
   <div class="gr2">
     <div class="pcd"><h4>จำนวนงานที่รับผิดชอบเพิ่มขึ้นทุกปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
     <div class="pcd"><h4>สัดส่วนงานตามบทบาท (ปีงบ 2567)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:20">20%</div><div class="c3" style="flex:30">30%</div></div>
@@ -654,15 +667,15 @@ const P=[
  ['bld','ปรับปรุงอาคาร CIMO','อาคาร CIMO','LES','3 เดือน',250000,'หัวหน้าโครงการ วิศวกรออกแบบ ผู้ควบคุมงาน','lead design sup','แก้ปัญหาไฟฟ้าขัดข้องแล้วไม่จ่ายไฟกลับอัตโนมัติ และปรับปรุงพื้นที่ปฏิบัติการ',['ระบบ Auto-Recloser ของ Main Circuit Breaker ใช้งานได้ 100%','แบบติดตั้งระบบระบายอากาศและผนังกระจก CAD และ PDF','ซ่อมรางระบายน้ำฝนของอาคาร'],0,null],
  ['it','บริหารทีม IT','บริหารทีม IT','IQI','ต่อเนื่อง',0,'วางแผน ควบคุมดูแล และบริหารทีมเทคโนโลยีสารสนเทศ','lead','ให้ทีม IT ทำงานเป็นระบบ มีแผนงานและเอกสารตามมาตรฐาน ISO',['แผนงานทีมบน MS Teams','วิเคราะห์ระบบเอกสาร ISO และ Workflow ของทีม IT','บริหารสัญญา AIS และตรวจทานรายได้ครบถ้วน'],1,[0,11]],
  ['bld','พิธีวางศิลาฤกษ์','พิธีวางศิลาฤกษ์','IQI','3 เดือน',13000,'ผู้ประสานงาน จัดทำป้ายชื่อแขก VIP และป้ายบอกทาง','coord','เตรียมระบบไฟฟ้า ระบบเสียง และป้ายต่าง ๆ ให้งานพิธีราบรื่น',['จัดซื้อจัดจ้างป้ายบอกทาง'],0,null],
- ['en','Solar Cell Carpark 50 kW','Solar Carpark 50 kW','IQI','1 ปี',1600000,'ผู้จัดการโครงการ วิศวกรออกแบบ','lead design','ศึกษาความเป็นไปได้และออกแบบโซลาร์คาร์พอร์ต เพื่อเสนอคณะกรรมการอนุมัติ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1,[0,11]],
+ ['en','Solar Carport อาคาร CIMO','Solar Carport CIMO','IQI','1 ปี',1600000,'ผู้จัดการโครงการ วิศวกรออกแบบ','lead design','ศึกษาความเป็นไปได้และออกแบบโซลาร์คาร์พอร์ตพื้นที่ 369.76 ตร.ม. เปรียบเทียบ 3 ทางเลือก 52.6, 79.2 และ 89.1 kWp พร้อมจัด String/MPPT, Zero Export และวิเคราะห์ ROI กับระยะคืนทุน เพื่อเสนอผู้บริหารตัดสินใจ',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1,[0,11]],
  ['ev','ขยายสถานีชาร์จ EV 2 ชุด','EV Charger 2 ชุด','IQI','1 ปี',150000,'ผู้จัดการโครงการ วิศวกรออกแบบ','lead design','ขยายบริการสถานีชาร์จ EV ด้วยการวางแผนระบบไฟฟ้าและออกแบบงานติดตั้ง',['รายงานความเป็นไปได้ นำเสนอคณะกรรมการ','แบบติดตั้ง CAD และ PDF','BOQ ราคากลาง','รายการคำนวณขนาดระบบ'],1,[0,11]],
  ['bld','ก่อสร้างอาคาร RSP BCG','ก่อสร้าง RSP BCG','IQI','4 ปี',491000000,'วิศวกรตรวจสอบการทำงานและแก้ไขแบบ ประสานงานผู้รับเหมา ผู้ควบคุมงาน และกรรมการ','check sup coord','ตรวจความถูกต้องของงานก่อสร้าง งวดงาน และเอกสารส่งมอบ ให้โครงการเดินหน้าได้',['สรุปการใช้วัสดุอุปกรณ์ไฟฟ้า','สรุปการแก้ไขจุดขัดแย้งในแบบก่อสร้าง'],1,[0,11]]
 ].map((r,i)=>({n:i+1,k:r[0],t:r[1],s:r[2],team:r[3],dur:r[4],b:r[5],r:r[6],rk:r[7].split(' '),g:r[8],o:r[9],on:!!r[10],tl:r[11]}));
 // [name, short, frequency, role, role keys, goal, result, icon]
 const OPS=[
  ['ระบบผลิตไฟฟ้าโซลาร์เซลล์','Operation โซลาร์','รายวัน','หัวหน้าโครงการ ตรวจสอบ วิเคราะห์ และแก้ไขความผิดปกติ','lead data','ระบบผลิตไฟฟ้าได้ต่อเนื่อง และเห็นผลผลิตจริงทุกวัน','รายงานผลผลิตด้วย Power BI ระบบทำงานต่อเนื่อง','sun'],
- ['สถานีชาร์จ EV','Operation EV','รายวัน','หัวหน้าโครงการ ควบคุมการให้บริการ วิเคราะห์รายได้','lead data','ให้บริการชาร์จได้สม่ำเสมอ พร้อมวิเคราะห์ข้อมูลรายได้','รายงานด้วย Power BI ให้บริการได้ 24 ชั่วโมง','plug'],
- ['PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB','PM ไฟฟ้า','รายปี','หัวหน้าโครงการ วางแผนและควบคุมการบำรุงรักษา','lead sup','หม้อแปลงและตู้ MDB พร้อมใช้งาน ผ่านการตรวจจากการไฟฟ้า','รายงาน PM ตรวจสอบแล้วโดยการไฟฟ้าส่วนภูมิภาค','bolt'],
+ ['สถานีชาร์จ EV','Operation EV','รายวัน','หัวหน้าโครงการ ควบคุมการให้บริการ วิเคราะห์รายได้','lead data','ให้บริการชาร์จได้สม่ำเสมอ พร้อมวิเคราะห์ข้อมูลรายได้','รายงานด้วย Power BI ให้บริการได้ 24 ชั่วโมง วางแผนหยุดซ่อมบำรุงพร้อมประกาศแจ้งผู้ใช้','plug'],
+ ['PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB','PM ไฟฟ้า','รายปี','หัวหน้าโครงการ วางแผนและควบคุมการบำรุงรักษา','lead sup','หม้อแปลงและตู้ MDB พร้อมใช้งาน ผ่านการตรวจจากการไฟฟ้า','รายงาน PM ตรวจสอบแล้วโดยการไฟฟ้าส่วนภูมิภาค พร้อมผลทดสอบความต้านทานฉนวนหม้อแปลง','bolt'],
  ['PM ระบบ CCTV ภายในอาคาร','PM CCTV','รายปี','หัวหน้าโครงการ ผู้ควบคุมงาน กรรมการตรวจรับ','lead sup check','กล้องวงจรปิดทุกจุดในอาคารใช้งานได้','รายงาน PM CCTV ประจำปี','cam'],
  ['แอปรักษาความปลอดภัยอาคาร','แอปความปลอดภัย','รายวัน','ผู้ประสานงาน บริหารและพัฒนาระบบ','coord','ติดตามการทำงานของยามและการเข้าออกอาคารได้ทุกวัน','เก็บข้อมูลต่อเนื่อง วิเคราะห์ย้อนหลังได้','shield'],
  ['บริการอินเทอร์เน็ต AIS','สัญญา AIS','รายปี','ประสานงานสัญญาการให้บริการ','coord','สัญญาบริการตรงเวลา และรายได้ครบถ้วน','รายได้ค่าเช่าพื้นที่ Rampsite ครบถ้วน','wifi']
@@ -705,7 +718,7 @@ const $=id=>document.getElementById(id);
 const kpis=(el,a)=>{$(el).innerHTML=a.map(([b,s,tbd])=>`<div class="${tbd?'tbd':''}"><b class="num">${b}</b><span>${s}</span></div>`).join('')};
 
 /* hero */
-$('stats').innerHTML=[['5 ปี','ที่ STeP ตั้งแต่ 1 ธ.ค. 2564'],['600 kW','โซลาร์ที่ส่งมอบ'],['16','งานในแผน KR ปี 69']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
+$('stats').innerHTML=[['5 ปี','ที่ STeP ตั้งแต่ 1 ธ.ค. 2564'],['603.84 kWp','โซลาร์ที่ส่งมอบ'],['16','งานในแผน KR ปี 69']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
 
 /* 01 roles */
 const all=[...P.map(p=>({s:p.s,rk:p.rk,op:0})),...OPS.map(o=>({s:o.s,rk:o.rk,op:1}))];
@@ -780,7 +793,7 @@ const TL=[
  ['EE CHARGER-03','ติดตั้งที่ชาร์จรถไฟฟ้า 2 หัว','PM',50,'WIP',11,11,'ต่อปีงบ 2570']
 ];
 const ST={DONE:'เสร็จ',WIP:'กำลังทำ',HOLD:'พักไว้'};
-window.TLN=[['2565','Solar Cell Proposal'],['2565','CIMO'],['2565','V-Farm'],['2565','Positive Pressure'],['2567','PV cell 24.64 ล้านบาท'],['2567','โรงงานรากฟันเทียม'],['2567','MATFABR'],['2568','Solar 600 kW ส่งมอบ'],['2568','EV Charger'],['2568','อาคาร BCG NEC'],...TL.map(t=>['2569',t[1]])];
+window.TLN=[['2565','Solar Cell Proposal'],['2565','CIMO'],['2565','V-Farm'],['2565','Positive Pressure'],['2567','PV cell 24.64 ล้านบาท'],['2567','โรงงานรากฟันเทียม'],['2567','MATFABR'],['2568','Solar Rooftop 603.84 kWp ส่งมอบ'],['2568','EV Charger'],['2568','อาคาร BCG NEC'],...TL.map(t=>['2569',t[1]])];
 const bar=(a,b,cls,lab)=>`<div class="bar ${cls}" style="left:${a/12*100}%;width:${(b-a+1)/12*100}%"><span>${esc(lab)}</span></div>`;
 const row=(lab,sub,b)=>`<div class="gl2"><b>${esc(lab)}</b><small>${esc(sub)}</small></div><div class="tr">${b}</div>`;
 $('gantt').innerHTML=`<div class="gh"></div><div class="gm"><div class="yr"><span>2568</span><span>2569</span></div>${MO.map(m=>`<span>${m}</span>`).join('')}</div>`+
@@ -832,12 +845,12 @@ const PT=[
  ['CIMO','อาคารและงานระบบไฟฟ้า',[[2,23,'m','วาง Timeline เอกสาร และควบคุมแปลนงานระบบไฟฟ้า']]],
  ['Positive Pressure','ผู้ควบคุมงาน ระบบ DDC',[[2,14,'m','ร่วมจัดทำ TOR และควบคุมการติดตั้งระบบ']]],
  ['V-Farm โรงเรือนปลูกพืชระบบปิด','BOQ และแผนก่อสร้าง',[[2,11,'m','สร้าง BOQ วางแผนก่อสร้าง วางแปลนไฟฟ้าและปรับอากาศ']]],
- ['Solar Cell อาคารอำนวยการ','24.64 ล้านบาท · 600 kW',[[2,32,'p','เขียน Proposal ออกแบบ Conceptual ทำ TOR และจัดซื้อจัดจ้าง'],[33,39.6,'m','ติดตั้งตามสัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568 เสร็จ 100% ล่าช้า 0 วัน'],[39.6,PTN,'o on','PM 2 ปี และ Operation ตรวจการผลิตไฟรายวัน']]],
+ ['Solar Rooftop อาคารอำนวยการ','24.64 ล้านบาท · 603.84 kWp',[[2,32,'p','เขียน Proposal ออกแบบ Conceptual ทำ TOR และจัดซื้อจัดจ้าง'],[33,39.6,'m','ติดตั้งตามสัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568 เสร็จ 100% ล่าช้า 0 วัน'],[39.6,PTN,'o on','PM 2 ปี และ Operation ตรวจการผลิตไฟรายวัน']]],
  ['EV Charger','ร่วมกับ EGAT EV',[[33,39.6,'m','ติดตั้งพร้อมโครงการ Solar Cell'],[42,PTN,'o on','เปิดให้บริการ เม.ย. 2568 รายได้ปีงบ 2569 รวม 76,457 บาท']]],
  ['ศูนย์ผลิตรากฟันเทียม (DIP)','ประมาณ 150 ล้านบาท',[[24,35,'m','กรรมการจัดซื้อจัดจ้าง และผู้ควบคุมงานโรงงานต้นแบบ'],[36,PTN,'o on','ดูแลสัญญาจ้างเหมาผลิตรากฟันเทียม 23 ล้านบาท 3 ปี']]],
  ['MATFABR','โรงงานต้นแบบนวัตกรรมวัสดุ',[[24,35,'m','ออกแบบระบบไฟฟ้า ควบคุมคุณภาพงานก่อสร้างและเสาเข็ม']]],
  ['อาคาร RSP BCG','491 ล้านบาท',[[36,47,'p','ออกแบบอาคาร BCG NEC: TOR งบราคากลาง ตรวจรับแบบ'],[48,55,'p','ตรวจแบบ QS และจัดซื้อจัดจ้าง'],[56,PTN,'m on','ตรวจงานก่อสร้าง ถึง เม.ย. 2572 · วางศิลาฤกษ์ ก.ย. 2569']]],
- ['Solar Carpark 50 kW','1.6 ล้านบาท',[[48,PTN,'m on','ศึกษาความเป็นไปได้และออกแบบ ต่อเนื่องปีงบ 2570']]],
+ ['Solar Carport อาคาร CIMO','1.6 ล้านบาท · สูงสุด 89.1 kWp',[[48,PTN,'m on','ศึกษา 3 ทางเลือกกำลังติดตั้ง วิเคราะห์ ROI และออกแบบ ต่อเนื่องปีงบ 2570']]],
  ['Rotation โรงงาน FoodFabr','ค่าไฟลดลง 17.4%',[[51,57,'m','6 เดือน: แผน PM, Energy Mapping, ต้นทุนไฟฟ้าต่อเครื่องจักร']]],
  ['ที่ปรึกษา CFO ในนาม ERDI','โรงงานผลิตเหล็กแผ่นรีดร้อน',[[53,58,'m','อบรมหลักสูตร TGO และตรวจประเมินคาร์บอนฟุตพริ้นท์องค์กร']]]
 ];
@@ -845,6 +858,13 @@ const FYS=[65,66,67,68,69,70];
 $('pt').style.setProperty('--y','0px');
 $('pt').innerHTML=`<div class="ph">โครงการ</div><div class="ax">${FYS.map((y,i)=>`<span style="left:${px(i*12)}%">25${y}<small>ปีงบ${y===70?' · ปัจจุบัน':''}</small></span>`).join('')}</div>`+
  PT.map(([n,s,segs],r)=>`<div class="nm"><b>${esc(n)}</b><small>${esc(s)}</small></div><div class="tr" style="--y:${100/PTN*12}%">${r===0?`<span class="st" style="left:${px(2)}%"></span><span class="tag" style="left:${px(2)}%;top:-24px">เริ่มงาน 1 ธ.ค. 64</span>`:''}${segs.map(([a,b,c,t])=>`<i class="${c}" style="left:${px(a)}%;width:${px(b-a)}%" title="${esc(t)}" aria-label="${esc(n)}: ${esc(t)}"></i>`).join('')}<span class="now" style="left:${px(PTNOW)}%"></span></div>`).join('');
+/* capabilities from 5 years */
+$('cap').innerHTML=[
+ ['sun','Solar PV และพลังงาน','ตั้งแต่เขียนข้อเสนอ วิเคราะห์ Load Profile ออกแบบทางเลือก จนถึงควบคุมงาน Commissioning และวางแผน PM ระบบโซลาร์',['Load Profile','Zero Export','String/MPPT','ROI และคืนทุน']],
+ ['bolt','ระบบไฟฟ้าและไฟฟ้าสำรอง','ตรวจและติดตาม Generator Full Load Bank Test ที่โหลด 0 ถึง 100% เส้นทาง Generator → ATS → Emergency MDB → Critical Load ทดสอบฉนวนหม้อแปลง และ Daily Electrical Inspection Checklist',['Load Bank Test','Insulation Test','MDB','PM']],
+ ['flag','บริหารโครงการและจัดซื้อจัดจ้าง','จัดทำและตรวจ TOR, BOQ ราคากลาง ตรวจ Shop Drawing และ As-Built ประสานผู้รับเหมา ติดตามความก้าวหน้า คุณภาพ และตรวจรับงาน',['TOR','BOQ','Shop Drawing','ตรวจรับ']],
+ ['chart','พลังงาน คาร์บอน และบริการ','วิเคราะห์การใช้ไฟและ Self-consumption ทำแนวทาง Carbon Management Plan ที่ปรึกษา CFO และดูแลสถานี EV ที่มีผู้ใช้จริง',['Energy Analysis','Carbon','CFO','EV']]
+].map(([i,h,p,l])=>`<div class="ra">${ico(i)}<h3>${h}</h3><p>${p}</p><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 /* 2566 */
 $('y66Img').src=img(66,11);
 $('g66').innerHTML=[
@@ -880,8 +900,8 @@ $('g67').innerHTML=[
 const EV=[3210.18,4222.68,5143.66,5980.94,4465.04];
 $('ev').innerHTML=EV.map(v=>`<i style="height:${v/6000*100}%"><span>${v.toLocaleString('en-US',{minimumFractionDigits:2})}</span></i>`).join('');
 $('f68').innerHTML=
- feat(68,2,'100%','ติดตั้งสำเร็จ · ล่าช้า 0 วัน','Completed · สัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568','จัดซื้อพร้อมติดตั้ง Solar Cell อาคารอำนวยการ','วางแผนก่อนเริ่มโครงการ และควบคุมงานในฐานะผู้ควบคุมงาน',
-  `<div class="cl"><span>Solar Cell 600 kW</span><span>โรงจอดรถพลังงานแสงอาทิตย์ 40 kW</span><span>แบตเตอรี่สำรอง 20 kWh</span><span>EV Charger AC 22 kW 2 เครื่อง</span></div><b class="rh" style="margin-top:14px">ผลการทำงานโครงการ</b>${ok(['ติดตั้งสำเร็จ 100% ไม่ล่าช้า','ได้รับการบำรุงรักษาระบบไฟฟ้าประจำปีของอาคาร 2 ปี','ได้สถานีชาร์จรถไฟฟ้าจากเงินเหลือของโครงการ','รายได้จากการผลิตไฟฟ้าประมาณ 300,000 บาทต่อเดือน'])}`)+
+ feat(68,2,'100%','ติดตั้งสำเร็จ · ล่าช้า 0 วัน','Completed · สัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568','จัดซื้อพร้อมติดตั้ง Solar Cell อาคารอำนวยการ','วิศวกรฝ่ายเจ้าของโครงการ ตั้งแต่วางแผน ตรวจแบบ ควบคุมงาน จนถึงทดสอบและตรวจรับ',
+  `<div class="cl"><span>603.84 kWp ตามแบบรายละเอียด</span><span>แผง 888 แผง</span><span>Inverter 50 kVA × 12 และ 15 kVA × 3</span><span>แบตเตอรี่ 20 kWh</span><span>Zero Export พร้อม HV CT/VT 2 ชุด</span><span>Rapid Shutdown</span><span>โรงจอดรถพลังงานแสงอาทิตย์</span><span>EV Charger AC 22 kW 2 เครื่อง</span></div><b class="rh" style="margin-top:14px">บทบาทวิศวกรฝ่ายเจ้าของโครงการ</b>${ok(['วิเคราะห์ Load Profile ให้การออกแบบสอดคล้องกับการใช้ไฟจริง','กำหนดระบบ Zero Export ไม่ให้จ่ายไฟย้อนเข้าระบบการไฟฟ้า','ตรวจ Shop Drawing และ Combined Drawing','ควบคุมการติดตั้งระบบ DC และ AC ตรวจอุปกรณ์ป้องกัน สายไฟ และ Grounding','ติดตามการทดสอบ Commissioning และร่วมตรวจรับในฐานะผู้แทนเจ้าของโครงการ'])}<b class="rh" style="margin-top:14px">ผลการทำงานโครงการ</b>${ok(['ติดตั้งสำเร็จ 100% ไม่ล่าช้า','ได้รับการบำรุงรักษาระบบไฟฟ้าประจำปีของอาคาร 2 ปี','ได้สถานีชาร์จรถไฟฟ้าจากเงินเหลือของโครงการ','รายได้จากการผลิตไฟฟ้าประมาณ 300,000 บาทต่อเดือน'])}`)+
  feat(68,3,'5,000','บาท/เดือน รายได้โดยประมาณ','Completed · ร่วมกับ EGAT EV','สถานีชาร์จรถไฟฟ้า EV Charger','วางแผน ควบคุมงาน และบริหารสถานีหลังเปิดใช้',
   ok(['ติดตั้งสำเร็จ 100% ล่าช้า 0 วัน','ตรวจความพร้อมใช้งานทุกวัน','ติดตามการใช้พลังงาน รายได้ และวิเคราะห์ข้อร้องเรียน']));
 $('o68').innerHTML=[
