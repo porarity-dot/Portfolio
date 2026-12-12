@@ -236,10 +236,10 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 .af{border:1.5px solid var(--or)}.af h4{color:var(--or)}.af li::before{content:"✓";position:absolute;left:0;color:var(--or);font-weight:900}
 .imp{margin:14px 0 0;color:#fff;font-weight:600}
 .mc{background:var(--card);border-radius:10px;padding:24px 26px;display:grid;gap:14px}
-.mr{display:grid;grid-template-columns:220px 1fr auto;gap:16px;align-items:center}
+.mr{display:grid;grid-template-columns:260px 1fr 150px;gap:16px;align-items:center}
 .mr b{display:block;font-size:17px}.mr small{color:var(--mute);font-size:13px}
 .mt2{height:18px;background:#333;border-radius:4px;overflow:hidden}.mt2 i{display:block;height:100%;background:var(--or)}
-.mr span{color:var(--or);font-weight:900;font-size:18px}
+.mr span{color:var(--or);font-weight:900;font-size:18px;text-align:right}
 .dj{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .dj li{background:var(--card2);border-radius:8px;padding:14px 16px;font-size:14px;color:#ddd}
 .dj li:last-child{background:#3a1d05;border:1px solid var(--or)}
@@ -250,13 +250,32 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 .pc dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 0}
 .pc dt{font-size:13px;color:var(--mute)}.pc dd{margin:0;color:var(--or);font-weight:900;font-size:18px}
 .pvn{grid-column:1/-1;margin:0}
-@media(max-width:760px){.ba,.pv{grid-template-columns:1fr}.dj{grid-template-columns:1fr 1fr}.mr{grid-template-columns:1fr;gap:6px}}
+@media(max-width:760px){.ba,.pv{grid-template-columns:1fr}.dj{grid-template-columns:1fr 1fr}.mr{grid-template-columns:1fr;gap:6px}.mr span{text-align:left}}
 .eimg{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;margin-top:20px}
 .eimg figure{margin:0;background:var(--card);border-radius:10px;overflow:hidden}
 .eimg button{display:block;width:100%;border:0;padding:0;background:#fff;cursor:zoom-in}
 .eimg img{display:block;width:100%;height:auto}
 .eimg figcaption{padding:12px 16px;font-size:14px;color:#cfcfcf}
 @media(max-width:760px){.eimg{grid-template-columns:1fr}}
+.pbi{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin-bottom:8px}
+.pcd{background:var(--card);border-radius:10px;padding:22px 24px}
+.pcd h4{margin:0 0 16px;font-size:17px}
+.mchw{overflow-x:auto}
+.mch{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;min-width:480px}
+.mcol{display:flex;flex-direction:column;min-width:0}
+.bars{height:200px;display:flex;align-items:flex-end;gap:2px;border-bottom:1px solid var(--line)}
+.bars i{flex:1;border-radius:2px 2px 0 0;min-width:0}
+.bars .nb{height:0}
+.mcol span{font-size:12px;color:var(--mute);text-align:center;padding-top:6px}
+.lg2{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13px;color:#ddd}
+.lg2 i,.zl i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.src{font-size:13px;color:var(--mute);margin:10px 0 0}
+.zb{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px}
+.zl{list-style:none;margin:16px 0 0;padding:0}
+.zl li{display:grid;grid-template-columns:auto 1fr auto;gap:2px 8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.zl b{color:var(--or);font-weight:900}
+.zl small{grid-column:2/4;color:var(--mute);font-size:13px}
+@media(max-width:900px){.pbi{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -305,6 +324,11 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
   <div class="ba">
     <div class="bf"><h4>ก่อน</h4><ul id="pmB"></ul></div>
     <div class="af"><h4>หลัง</h4><ul id="pmA"></ul><p class="imp">ลดความเสี่ยงไฟฟ้าลัดวงจร และยืดอายุการใช้งานเครื่องจักรหลัก</p></div>
+  </div>
+  <h3 class="gl">วิเคราะห์การใช้ไฟฟ้าของโรงงาน (Power BI)</h3>
+  <div class="pbi">
+    <div class="pcd"><h4>การใช้ไฟฟ้ารายเดือน (kWh) ปีงบ 2566 ถึง 2569</h4><div class="mchw"><div class="mch" id="mch"></div></div><div class="lg2" id="mlg"></div><p class="src">ปีงบ 2569 มาจาก Daily Check ที่เริ่มบันทึก 5 ม.ค. 2569 ถึง เม.ย. 2569</p></div>
+    <div class="pcd"><h4>ใช้ไฟส่วนไหนมากที่สุด ม.ค. ถึง เม.ย. 2569</h4><div class="zb" id="zb"></div><ul class="zl" id="zl"></ul><p class="src" id="zsrc"></p></div>
   </div>
   <h3 class="gl">ความคุ้มทุนค่าพลังงานรายเครื่อง</h3>
   <div class="mc" id="mcost"></div>
@@ -450,7 +474,20 @@ kpis('facKpi',[
 const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
 $('pmB').innerHTML=li(['แผน PM เดิมตั้งแต่ปี 2560','ไม่มีหลักฐานการทำตามแผน','เครื่องจักรบางรายการยังไม่อยู่ในแผน','ไม่มีบันทึก Root Cause Analysis','ซื้อ Spare Part เมื่อต้องใช้']);
 $('pmA').innerHTML=li(['ปรับแผนและรายการทำงานใหม่ อัปเดตรายการและเกรดเครื่อง','มีหลักฐานการทำงานชัดเจนทาง E-mail','สแกน QR Code ประจำเครื่อง บันทึก kW และปัญหาหน้างาน Real-time','วิเคราะห์ Root Cause ของการ Breakdown','มี Spare Part List']);
-$('mcost').innerHTML=[['Freeze Dryer','เครื่องทำแห้งแบบแช่แข็ง',132.13],['HPP','เครื่องแปรรูปด้วยแรงดันสูง',103.28]].map(([n,d,v])=>`<div class="mr"><div><b>${n}</b><small>${d}</small></div><div class="mt2"><i style="width:${v/132.13*100}%"></i></div><span class="num">${v.toFixed(2)} บาท/ชม.</span></div>`).join('')+`<p class="imp">ผลลัพธ์: โรงงานรู้จุดที่ต้องทำ Energy Reduction และจัดตารางเดินเครื่องจักร (Load Shifting) ได้อย่างแม่นยำ</p>`;
+/* Power BI kwh.pbix: tables Year, kWh (daily check), ต้นทุนไฟฟ้า */
+const FYK={66:[19062,15558,13236,13009,15828,16752,14077,14746,13734,15469,14744,27034],67:[18813,17509,14691,13282,10649,15546,13008,14769,12945,15816,18612,12364],68:[13546,12505,13420,15693,16072,19117,20195,19352,16832,21215,21813,16422],69:[null,null,null,13585,17033,15342,13351,null,null,null,null,null]};
+const FYC={66:'#4a4a4a',67:'#6e6e6e',68:'#a3a3a3',69:'var(--or)'};
+const MOS=['ต.ค.','พ.ย.','ธ.ค.','ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.'];
+const KMAX=28000;
+$('mch').innerHTML=MOS.map((m,i)=>`<div class="mcol"><div class="bars">${Object.keys(FYK).map(y=>{const v=FYK[y][i];return v==null?'<i class="nb"></i>':`<i style="height:${v/KMAX*100}%;background:${FYC[y]}" title="ปีงบ ${y} ${m} ${v.toLocaleString('th-TH')} kWh"></i>`}).join('')}</div><span>${m}</span></div>`).join('');
+$('mlg').innerHTML=Object.keys(FYK).map(y=>`<span><i style="background:${FYC[y]}"></i>ปีงบ 25${y}</span>`).join('');
+const ZN=[['พื้นที่สำนักงานและอื่น ๆ',25066,'#a3a3a3'],['ระบบปรับอากาศ',12882,'#6e6e6e'],['Plasma (รวมแอร์)',10930,'#ffb37a'],['ไลน์ผลิตอาหาร 4 ไลน์',10414,'var(--or)']];
+const ZT=ZN.reduce((a,z)=>a+z[1],0);
+$('zb').innerHTML=ZN.map(([n,v,c])=>`<i style="width:${v/ZT*100}%;background:${c}" title="${n}"></i>`).join('');
+$('zl').innerHTML=ZN.map(([n,v,c])=>`<li><i style="background:${c}"></i><span>${n}</span><b class="num">${(v/ZT*100).toFixed(1)}%</b><small class="num">${v.toLocaleString('th-TH')} kWh</small></li>`).join('');
+$('zsrc').textContent=`รวม ${ZT.toLocaleString('th-TH')} kWh คำนวณจากมิเตอร์ตู้ MDB และ DB ย่อยใน Daily Check`;
+const MC=[['Freeze Dryer','เครื่องทำแห้งแบบแช่แข็ง',26.43,132.13],['HPP','เครื่องแปรรูปด้วยแรงดันสูง',20.66,103.28],['Super Critical Fluid Extraction','เครื่องสกัดด้วย CO₂ เหนือจุดวิกฤต',15.22,76.10],['Bottle Rinsing Machine','เครื่องล้างขวดอัตโนมัติ',11.85,59.25],['Centrifuge','เครื่องปั่นเหวี่ยง',10.76,53.78],['Punch Tablet Machine','เครื่องตอกอัดเม็ด',5.5,27.5],['Centrifugal Separator','เครื่องปั่นเหวี่ยงแยกความเร็วสูง',4.68,23.41],['Extruder','เครื่อง Extruder (ติดตั้งใหม่)',4.15,20.77]];
+$('mcost').innerHTML=MC.map(([n,d,kw,v])=>`<div class="mr"><div><b>${n}</b><small>${d} · ${kw} kW</small></div><div class="mt2"><i style="width:${v/132.13*100}%"></i></div><span class="num">${v.toFixed(2)} บาท/ชม.</span></div>`).join('')+`<p class="src">ค่าไฟต่อชั่วโมงเดินเครื่อง = กำลังไฟฟ้าที่วัดจริง (kW) × 5 บาท/หน่วย จาก Power BI ตาราง ต้นทุนไฟฟ้า</p><p class="imp">ผลลัพธ์: โรงงานรู้จุดที่ต้องทำ Energy Reduction และจัดตารางเดินเครื่องจักร (Load Shifting) ได้อย่างแม่นยำ</p>`;
 $('eimg').innerHTML=[[3,'Energy Mapping และ Daily Check 2026 บน Power BI: การใช้ไฟแยกตามตู้ MDB โซน และปริมาณการใช้เครื่องจักรแต่ละเครื่อง','wide'],[1,'Energy Reduction: จาก Daily Check และ Energy Mapping สู่ Energy Analysis และราคาต้นทุนเครื่องจักร','']].map(([i,c,w])=>`<figure class="${w}"><button type="button" data-g="4" data-i="${i}" aria-label="ขยายรูป ${c}"><img src="${img(4,i)}" alt="${c}" loading="lazy"></button><figcaption>${c}</figcaption></figure>`).join('');
 $('dj').innerHTML=[['เดิม','เดินจดใส่กระดาษ'],['ขั้นที่ 1','พิมพ์ใส่ Excel แล้ววิเคราะห์'],['ขั้นที่ 2','Daily Check บน Google Sheet ข้อมูลอัปเดตตลอด'],['ต่อยอด','Power BI อัตโนมัติ: Energy Mapping, Peak Load, น้ำ, ระบบ RO']].map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('');
 $('kpis3').innerHTML=[['Energy Intensity','พลังงานต่อกิโลกรัมผลิตภัณฑ์','kWh / kg'],['Energy Cost / Product','ต้นทุนพลังงานต่อผลิตภัณฑ์','บาท / kg'],['CO₂e / Product','คาร์บอนต่อผลิตภัณฑ์ พร้อมฐานข้อมูล CFO/CFP สำหรับฉลากคาร์บอน','kgCO₂e / kg']].map(([h,p,u])=>`<div class="ra">${ico('chart')}<h3>${h}</h3><p>${p}</p><div class="tags"><span>${u}</span></div></div>`).join('');
