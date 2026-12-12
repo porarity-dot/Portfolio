@@ -321,6 +321,7 @@ mark.hl.on{background-size:100% 42%}
 .hb i{display:block;height:16px;background:#6e6e6e;border-radius:3px}.hb i.o{background:var(--or)}
 .hb b{text-align:right;color:#ddd}
 @media(max-width:860px){.yy{grid-template-columns:1fr}}
+.erdi{margin-top:4px}.erdi .fph img{object-position:center 40%}
 </style>
 </head>
 <body>
@@ -412,6 +413,17 @@ mark.hl.on{background-size:100% 42%}
   <div class="ra3" id="kpis3"></div>
   <h3 class="gl">ต่อยอด: ข้อเสนอโซลาร์รูฟท็อปให้โรงงาน</h3>
   <div class="pv" id="pv"></div>
+  <h3 class="gl">ต่อยอดนอกองค์กร: ที่ปรึกษา CFO ในนาม ERDI มช.</h3>
+  <div class="fac erdi beam">
+    <button type="button" class="fph" data-g="20" data-i="1" aria-label="ดูรูปทีมที่ปรึกษา CFO ที่โรงงานเหล็ก"><img id="erdiImg" alt="" loading="lazy"><span>ทีมที่ปรึกษา ERDI มช. ที่โรงงาน</span></button>
+    <div class="fbody">
+      <span class="k">ปีงบ 2569 · ที่ปรึกษา · สถาบันวิจัยและพัฒนาพลังงานนครพิงค์ (ERDI) มช.</span>
+      <h3>ที่ปรึกษาด้านคาร์บอนฟุตพริ้นท์องค์กร (CFO) ให้โรงงานผลิตเหล็กแผ่นรีดร้อน</h3>
+      <p>นำความรู้ CFO ที่เริ่มจากโรงงาน FoodFabr ไปเป็น<mark class="hl">ที่ปรึกษาในนาม ERDI มหาวิทยาลัยเชียงใหม่</mark> ให้กับโรงงานอุตสาหกรรมหนัก ประเมินการปล่อยก๊าซเรือนกระจกขององค์กรเพื่อเตรียมขอขึ้นทะเบียนกับ อบก.</p>
+      <ul class="ok"><li>ประเมินการปล่อยก๊าซเรือนกระจกครบ 3 ขอบเขต (Scope 1, 2 และ 3)</li><li>เทียบผลกับปีฐาน และเตรียมเอกสารขอขึ้นทะเบียนกับ อบก.</li><li>ผ่านการอบรมหลักสูตรประเมิน CFO (4 ถึง 5 มี.ค. 2569) และหลักสูตรทวนสอบข้อมูล CFO (11 ถึง 12 พ.ค. 2569) ของ อบก.</li></ul>
+      <div class="th" id="erdiTh"></div>
+    </div>
+  </div>
   <h3 class="gl">Rotation ด้านอื่นในปีนี้</h3>
   <div class="ra3" id="areas"></div>
   <p class="quote">Rotation ไม่ใช่การเริ่มต้นใหม่ <span class="shine">แต่คือการต่อยอด</span> ความรู้จากที่หนึ่งไปสร้างผลลัพธ์อีกที่หนึ่ง</p>
@@ -509,7 +521,7 @@ const ICON={
  up:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'
 };
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-const PH={1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
+const PH={20:3,1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
 const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
 const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
 const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้าง',1],[5,'100%','เครื่องจักรโรงงานใช้งานได้',1],[6,'4.88','ล้านบาท งบที่ได้รับอนุมัติ',1]];
@@ -531,6 +543,8 @@ $('rolesg').innerHTML=Object.entries(ROLE).map(([k,[t,d,ic]])=>{const w=all.filt
 
 /* 02 rotation */
 $('facImg').src=img(5,1);
+$('erdiImg').src=img(20,1);
+$('erdiTh').innerHTML=[2,3].map((i,k)=>`<button type="button" data-g="20" data-i="${i}" aria-label="ดูใบรับรอง ${k+1}" style="width:64px;height:88px"><img src="${img(20,i)}" alt="" loading="lazy"></button>`).join('');
 const FLOW=[
  ['cal','1. สร้างแผน PM ใหม่','ปรับแผนและรายการงานใหม่ อัปเดตรายการเครื่องและเกรดเครื่อง ทำระบบสแกน QR Code ประจำเครื่องจักร'],
  ['calc','2. คำนวณความคุ้มทุนค่าพลังงาน','ทำ Energy Mapping และวิเคราะห์ด้วย Power BI จนรู้ต้นทุนการเดินเครื่องจักรแต่ละเครื่องเป็นบาทต่อชั่วโมง'],
@@ -627,7 +641,7 @@ render();
 
 /* lightbox */
 const lb=$('lb'),lbi=$('lbimg'),lbc=$('lbcap');let G=0,I=1;
-const show=()=>{lbi.src=img(G,I);const t=G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
+const show=()=>{lbi.src=img(G,I);const t=G===20?'ที่ปรึกษา CFO ในนาม ERDI มช.':G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
 const open=(g,i)=>{G=g;I=i;show();lb.hidden=false;document.body.style.overflow='hidden';$('lbx').focus()};
 const close=()=>{lb.hidden=true;document.body.style.overflow=''};
 const step=d=>{I=(I-1+d+PH[G])%PH[G]+1;show()};
