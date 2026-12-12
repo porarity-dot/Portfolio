@@ -483,6 +483,35 @@ section[hidden]{display:none!important}
 .rc .rph .n{position:absolute;right:18px;bottom:12px;z-index:1}
 .rc .rph small.ai{position:absolute;left:12px;top:10px;z-index:1;font-size:11px;color:#ddd;background:rgba(0,0,0,.5);padding:2px 8px;border-radius:999px}
 .rc:hover .rph img{transform:scale(1.05)}
+/* FY66 Positive Pressure feature */
+.ppx{background:var(--card);border-radius:14px;padding:30px;margin:8px 0 40px;display:grid;gap:26px;border:1px solid rgba(255,255,255,.07)}
+.ppx .k{color:var(--or);font-size:13px;font-weight:700}
+.ppx h3{font-size:clamp(22px,2.4vw,30px);margin:6px 0 10px;color:#fff}
+.ppx .pph p{color:#cfcfcf;margin:0;max-width:880px}
+.ppk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ppk>div{border-left:2px solid var(--or);padding:2px 0 2px 14px}
+.ppk b{display:block;font-size:clamp(22px,2.2vw,30px);font-weight:900;color:#fff;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ppk span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.ppg{overflow-x:auto}
+.ppg .gi{min-width:720px;display:grid;grid-template-columns:200px 1fr;gap:6px 12px;align-items:center;font-size:13px}
+.ppg .mh{display:grid;grid-template-columns:repeat(15,1fr);font-size:11.5px;color:var(--mute);text-align:center;position:relative}
+.ppg .mh span{padding:4px 0;border-left:1px solid #333}.ppg .mh span.fy{color:#fff}
+.ppg .rl{color:#ddd;line-height:1.3}.ppg .rl small{display:block;color:var(--mute);font-size:11.5px}
+.ppg .tr{position:relative;height:22px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/15 - 1px),#2f2f2f calc(100%/15 - 1px) calc(100%/15))}
+.ppg .tr i{position:absolute;top:4px;bottom:4px;border-radius:4px;background:rgba(253,111,0,.38)}
+.ppg .tr i.m{background:var(--or)}
+.ppg .tr b{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:#fff;transform:rotate(45deg);border-radius:2px}
+.ppg .fyz{position:absolute;top:0;bottom:0;background:rgba(253,111,0,.07);border-left:1px dashed rgba(253,111,0,.6);pointer-events:none}
+.ppg .tw{position:relative}
+.ppp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ppp button{all:unset;cursor:pointer;display:block;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#111;position:relative}
+.ppp button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.ppp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.ppp button:hover img{transform:scale(1.05)}
+.ppp figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:12px;color:#eee;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75))}
+.ppd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:18px;border-top:1px solid var(--line)}.ppd b{color:#fff;font-size:14px;margin-right:6px}.ppd span{font-size:13px;color:#ddd;border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.ppc{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ppc h4{margin:0 0 10px;font-size:16px;color:#fff}
+@media(max-width:800px){.ppp{grid-template-columns:1fr 1fr}.ppg .gi{grid-template-columns:130px 1fr;min-width:600px}.ppk{grid-template-columns:1fr 1fr}.ppc{grid-template-columns:1fr}.ppx{padding:22px}}
 /* key results as charts */
 .krc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .kc{background:var(--card);border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column}
@@ -493,19 +522,26 @@ section[hidden]{display:none!important}
 .kv .t{position:relative;height:26px;display:flex;align-items:center;gap:10px}
 .kv .t i{display:block;height:100%;min-width:4px;border-radius:0 4px 4px 0;background:var(--or)}
 .kv .t b{font-size:clamp(18px,1.8vw,24px);font-weight:900;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
-.kb{display:flex;align-items:flex-end;gap:14px;height:150px;border-bottom:1px solid var(--line);padding-top:24px}
+.kpi4{border:1px solid rgba(255,255,255,.07);padding:20px 22px 16px}
+.kpi4 .kt{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin:0 0 8px}
+.kpi4 .kt h3{font-size:14px;min-height:2.7em;font-weight:600;color:#c9c9c9;margin:0;line-height:1.35}
+.kpi4 .kh{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.kpi4 .kh b{font-size:clamp(28px,2.5vw,36px);font-weight:900;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi4 .kh .u{font-size:13px;color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:5px;flex:none;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(74,222,128,.12);color:#4ade80;border:1px solid rgba(74,222,128,.28);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill svg{width:9px;height:9px;fill:currentColor}
+.kpi4 .ks{font-size:12px;color:var(--mute);margin:4px 0 0}
+.kb{position:relative;display:flex;align-items:flex-end;height:118px;margin:16px 0 30px;border-bottom:1px solid #444;padding-top:22px}
 .kb>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
-.kb i{display:block;width:100%;max-width:64px;border-radius:4px 4px 0 0;background:#6e6e6e;position:relative}
+.kb i{display:block;width:50%;border-radius:3px 3px 0 0;background:#5a5a5a;position:relative}
+.kb.k5{gap:8px}.kb.k5 i{width:100%;max-width:40px}
 .kb .o i{background:var(--or)}
-.kb i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:4px;font-style:normal;font-size:13px;font-weight:700;color:#fff;white-space:nowrap}
+.kb i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:4px;font-style:normal;font-size:12.5px;font-weight:700;color:#9a9a9a;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kb .o i span{color:#fff}
 .kb em{position:absolute;top:100%;padding-top:6px;font-style:normal;font-size:12px;color:var(--mute);white-space:nowrap}
-.kb.k5{gap:8px}
-.kd{margin:30px 0 0;font-size:13px;color:#cfcfcf;display:flex;align-items:center;flex-wrap:wrap;gap:2px 6px}.kd b{color:var(--or);font-size:22px;font-weight:900;margin-right:2px;font-variant-numeric:tabular-nums}
-.kd .ar{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(253,111,0,.16);color:var(--or)}.kd .ar svg{width:18px;height:18px}
-.kd .w{font-weight:700;color:#fff;margin-right:2px}.kd small{flex-basis:100%;font-size:12.5px;color:var(--mute);margin-top:4px}
-.kb .dl{flex:0 0 auto;width:auto;justify-content:center;align-self:stretch;color:var(--or);z-index:1}
-.kb .dl svg{width:44px;height:44px}.kb .dl b{font-size:13px;font-weight:900;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.kb .dl.dn{justify-content:flex-end;padding-bottom:18%}.kb .dl.up{justify-content:flex-start;padding-top:8%}
+.kb svg.cn{position:absolute;left:0;right:0;top:22px;bottom:0;width:100%;height:calc(100% - 22px);overflow:visible;pointer-events:none}
+.kb svg.cn line{stroke:#8a8a8a;stroke-width:1.25;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.kpi4 .kf{margin:auto 0 0;min-height:4.6em;box-sizing:border-box;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--mute);line-height:1.5}
 @media(max-width:1100px){.krc{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.krc{grid-template-columns:1fr}.kv{grid-template-columns:1fr}.kv .l{margin-top:6px}}
 </style>
@@ -536,10 +572,7 @@ section[hidden]{display:none!important}
     <h2 class="krt">ผลลัพธ์สำคัญตลอด <span class="shine">5 ปีงบ</span><small>ปีงบประมาณ 2565 ถึง 2569</small></h2>
     <div class="krc">
       <div class="kc kcw beam"><h3>มูลค่าโครงการที่รับผิดชอบ <small>ล้านบาท</small></h3><div id="krv"></div></div>
-      <div class="kc"><h3>ค่าไฟ NSP ทั้งปี <small>ล้านบาท</small></h3><div class="kb" id="kr1"></div><p class="kd" data-d="dn"><span class="w">ลดลง</span><b>3.88</b> ล้านบาท<small>ปีงบ 68 เทียบปีงบ 67</small></p></div>
-      <div class="kc"><h3>รายได้ EV เฉลี่ยต่อเดือน <small>บาท</small></h3><div class="kb" id="kr2"></div><p class="kd" data-d="up"><span class="w">เพิ่มขึ้น</span><b>38%</b><small>รวมปีงบ 69 76,457 บาท</small></p></div>
-      <div class="kc"><h3>ไฟฟ้า FoodFabr <small>kWh · ก.พ. ถึง เม.ย.</small></h3><div class="kb" id="kr3"></div><p class="kd" data-d="dn"><span class="w">ลดลง</span><b>17.4%</b><small>ช่วง Rotation ปีงบ 69</small></p></div>
-      <div class="kc"><h3>จำนวนงานที่รับผิดชอบต่อปี <small>งาน</small></h3><div class="kb k5" id="kr4"></div><p class="kd" data-d="up"><span class="w">เพิ่มขึ้น</span><b>9 → 26</b><small>เกือบ 3 เท่าใน 5 ปี</small></p></div>
+<div class="kc kpi4" id="kr1"></div><div class="kc kpi4" id="kr2"></div><div class="kc kpi4" id="kr3"></div><div class="kc kpi4" id="kr4"></div>
     </div>
   <div class="mq" aria-hidden="true"><div class="mqt" id="mqt"></div></div>
 </section>
@@ -555,7 +588,7 @@ section[hidden]{display:none!important}
   <div class="cap" id="cap"></div>
   <div class="licw"><b>เลื่อนระดับใบอนุญาตจากภาคีวิศวกรเป็นสามัญวิศวกร ไฟฟ้ากำลัง (สฟก.7340)</b><p>ใช้โครงการ Solar Rooftop อาคารอำนวยการเป็นผลงานหลัก ครบ 4 ด้าน: วางแผนงานวิศวกรรม · ออกแบบและคำนวณ · ควบคุมการสร้าง · พิจารณาตรวจสอบและทดสอบ อ้างอิงมาตรฐาน IEC 62109, IEC 61730, IEC 62548, IEEE 1547 และข้อกำหนดการเชื่อมต่อระบบของการไฟฟ้าส่วนภูมิภาค</p></div>
   <div class="gr2">
-    <div class="pcd"><h4>จำนวนงานที่รับผิดชอบในแต่ละปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022<small>ปีงบ 65</small></span><span>2023<small>ปีงบ 66</small></span><span>2024<small>ปีงบ 67</small></span><span>2025<small>ปีงบ 68 · ประมาณ</small></span><span>2026<small>ปีงบ 69</small></span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
+    <div class="pcd"><h4>จำนวนงานที่รับผิดชอบในแต่ละปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022<small>ปีงบ 65</small></span><span>2023<small>ปีงบ 66</small></span><span>2024<small>ปีงบ 67</small></span><span>2025<small>ปีงบ 68</small></span><span>2026<small>ปีงบ 69</small></span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
     <div class="pcd"><h4>สัดส่วนงานตามบทบาท ปีงบ 2569 (ล่าสุด)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:27">27%</div><div class="c3" style="flex:23">23%</div></div><p class="src" style="margin:-6px 0 12px">คิดจากจำนวนงาน 13 : 7 : 6 จากทั้งหมด 26 งาน · ปีงบ 2567 เคยเป็น 50 : 20 : 30 (สัดส่วนเวลา)</p>
       <ul class="sl"><li><i class="c1"></i><span><b>ดำเนินโครงการ/ควบคุมงาน</b><br>ควบคุมงานก่อสร้างและปรับปรุงพื้นที่ภายในและภายนอกอาคาร ให้เป็นไปตามสัญญาจ้างด้วยหลักวิศวกรรม</span></li><li><i class="c2"></i><span><b>ที่ปรึกษาโครงการ</b><br>ให้คำปรึกษาการปรับปรุงระบบไฟฟ้าและเครื่องจักร แก่ทีมที่ปรับปรุงพื้นที่ให้บริการ</span></li><li><i class="c3"></i><span><b>Operation</b><br>ตรวจสอบ เก็บข้อมูล และวิเคราะห์การใช้ไฟฟ้าในอาคาร รวมถึงหาสาเหตุปัญหาของอุปกรณ์</span></li></ul></div>
   </div>
@@ -669,7 +702,20 @@ section[hidden]{display:none!important}
 <section data-y="66" class="sec alt past" id="y66"><div class="wrap">
   <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2566</div><div><div class="k">ปีที่ 2 · ธ.ค. 2565 ถึง พ.ย. 2566</div><h2>Building &amp; Infrastructure Engineering</h2><p>จากปีแรกที่เรียนรู้ระบบ สู่การรับผิดชอบงานวิศวกรรมอาคาร งานระบบประกอบอาคาร และเอกสาร TOR กับ BOQ ของหลายโครงการพร้อมกัน พร้อมเริ่มเตรียมข้อมูลโครงการโซลาร์</p></div></div>
   <div class="y4" id="k66"></div>
-  <h3 class="gl">งานหลักในปีที่ 2</h3>
+  <article class="ppx beam" aria-labelledby="pph">
+    <div class="pph"><span class="k">งานหลักของปีงบ 2566 · ผู้ควบคุมงาน</span>
+      <h3 id="pph">ระบบปรับอากาศความดันบวก เพื่อลดฝุ่น PM 2.5</h3>
+      <p>เพิ่มระบบเติมอากาศสะอาดให้อาคารมีความดันบวก กันฝุ่นจากภายนอก โดย<mark class="hl">ให้ระบบใหม่ทำงานร่วมกับระบบปรับอากาศเดิม</mark> ร่วมจัดทำ TOR และราคากลาง แล้วควบคุมการติดตั้งระบบท่อปรับอากาศ ระบบไฟฟ้า และระบบควบคุม DDC จนทดสอบและตรวจรับ</p></div>
+    <div class="ppk"><div><b>150</b><span>วัน ระยะติดตั้งตามสัญญา</span></div><div><b>9 ก.ค. 65</b><span>ลงนามสัญญา</span></div><div><b>5 ธ.ค. 65</b><span>สิ้นสุดสัญญา ทดสอบและตรวจรับ</span></div><div><b>3 → 5</b><span>เดือน ปรับแผนติดตั้งให้ทำได้จริง</span></div></div>
+    <div class="ppp" id="ppp"></div>
+    <div class="ppg" id="ppg" role="img" aria-label="Timeline โครงการ ต.ค. 2564 ถึง ธ.ค. 2565"></div>
+    <div class="ppc">
+      <div><h4>งานออกแบบที่ต้องคิด</h4><ul class="ok"><li>จุดเชื่อมต่อกับระบบปรับอากาศเดิม</li><li>แนวท่อไฟและท่อส่งลมบนฝ้าเพดาน ไม่ให้กระทบโครงสร้างและระบบอื่น</li><li>สืบราคาเพื่อยืนยันว่าสิ่งที่ออกแบบและเขียนใน TOR ทำได้จริง</li></ul></div>
+      <div><h4>ปัญหาที่เจอ และการปรับแผน</h4><ul class="ok"><li>พื้นที่มีผู้ใช้งานอยู่ ส่งมอบพื้นที่ให้ผู้รับจ้างทั้งหมดพร้อมกันไม่ได้</li><li>ช่วง Covid และการขาดแคลนชิ้นส่วนการผลิต หาผู้รับจ้างที่ทำทันเวลาได้ยาก</li><li>ปรับแผนติดตั้งจาก 3 เป็น 5 เดือน และเลื่อนประกาศเชิญชวนจาก มี.ค. เป็น เม.ย. 65</li></ul></div>
+    </div>
+      <div class="ppd"><b>ส่งมอบครบชุด</b><span>แบบ As-Built รับรองแบบ ธ.ค. 65</span><span>คู่มือการใช้งาน</span><span>รายการอะไหล่</span><span>แผนการบำรุงรักษา</span></div>
+  </article>
+  <h3 class="gl">งานอื่นในปีที่ 2</h3>
   <div class="ra3" id="g66b"></div>
   <p class="src">สรุปจากบันทึกงานและไฟล์ในปีนั้น จำนวนงานจากสรุปผลงานปี 2567 (Job responsibility ปี 2023)</p>
 </div></section>
@@ -768,7 +814,7 @@ const ICON={
  up:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'
 };
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-const PH={66:12,67:9,68:6,20:3,1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
+const PH={21:4,66:12,67:9,68:6,20:3,1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
 const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
 const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
 const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้าง',1],[5,'100%','เครื่องจักรโรงงานใช้งานได้',1],[6,'4.88','ล้านบาท งบที่ได้รับอนุมัติ',1]];
@@ -905,20 +951,20 @@ const feat=(G,i,big,sub,k,t,p,body)=>`<article class="fr"><button type="button" 
 /* journey */
 $('jy').innerHTML=[
  ['2565','ปีแรก: เรียนรู้ระบบอาคาร','25M','บาท ข้อเสนอโครงการโซลาร์ที่เขียนเอง',['ดูแลหน้างาน Positive Pressure และ CIMO','PM ระบบไฟฟ้า UPS และ Chiller','วิเคราะห์ค่าไฟ NSP ด้วย Power BI']],
- ['2566','วิศวกรรมอาคารและงานระบบ','18','งานที่รับผิดชอบในปี 2023',['งานวิศวกรรมอาคาร CIMO','โรงปลูกพืชแนวตั้ง และอาคารผลิตรากฟันเทียม','งาน TOR และ BOQ']],
+ ['2566','วิศวกรรมอาคารและงานระบบ','18','งานที่รับผิดชอบในปี 2023',['งานหลัก: Positive Pressure ลดฝุ่น PM 2.5 ติดตั้งและตรวจรับ','งานวิศวกรรมอาคาร CIMO และโรงปลูกพืชแนวตั้ง','งาน TOR และ BOQ']],
  ['2567','รับผิดชอบโครงการใหญ่','150M','บาท โครงการโรงงานรากฟันเทียม (ประมาณ)',['PV cell 24.64 ล้านบาท ตั้งแต่ TOR ถึงติดตั้ง','กรรมการจัดซื้อจัดจ้างและผู้ควบคุมงาน','ออกแบบระบบไฟฟ้า MATFABR']],
  ['2568','ส่งมอบและสร้างรายได้','3.88M','บาท ค่าไฟ NSP ที่ลดลง',['Solar และ EV Charger เสร็จ 100% ล่าช้า 0 วัน','8 โครงการสำเร็จ 3 Proposal','รายได้ใหม่จาก EV Charger']],
  ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','16 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
 ].map(([y,h,b,s,l],i,a)=>`<li class="jn${i===a.length-1?' now':''}"><a href="#y${y.slice(2)}"><span class="yy">${y}${i===a.length-1?'<small>ปัจจุบัน</small>':''}</span><i class="dot" aria-hidden="true"></i><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a></li>`).join('');
 /* 2022-2024 from FY67 summary (Job responsibility); 2025 estimated from FY68 summary (8 projects done; BCG NEC design, DIP contract + 3 proposals; 3 ops); 2026 counted from FY69 work on this site */
-const JR=[[5,3,1],[8,9,1],[10,12,3],[8,5,3],[13,7,6]],JEST=3;
+const JR=[[5,3,1],[8,9,1],[10,12,3],[6,4,3],[13,7,6]],JEST=-1;
 $('gc').innerHTML=JR.map((r,j)=>`<div class="g${j===JEST?' est':''}">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`).join('');
-$('gcsrc').textContent='รวม 9 → 18 → 25 → 16 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2025 ประมาณจากสรุปปีงบ 2568 (โครงการสำเร็จ 8 · ข้อเสนอและงานที่กำลังทำ 5 · Operation 3) · 2026 นับจากงานปีงบ 2569 ในหน้านี้';
+$('gcsrc').textContent='รวม 9 → 18 → 25 → 13 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2025 นับจากสรุป JW Services 2025 (โครงการเสร็จ 7 · กำลังดำเนินการ 3 · Operation 3) · 2026 นับจากงานปีงบ 2569 ในหน้านี้';
 /* big-project timeline: month index 0 = ต.ค. 2564 (start of FY2565); domain 0..66 */
 const PTN=66,PTNOW=62.4,px=m=>m/PTN*100;
 const PT=[
  ['CIMO','อาคารและงานระบบไฟฟ้า',[[2,23,'m','วาง Timeline เอกสาร และควบคุมแปลนงานระบบไฟฟ้า']]],
- ['Positive Pressure','ผู้ควบคุมงาน ระบบ DDC',[[2,14,'m','ร่วมจัดทำ TOR และควบคุมการติดตั้งระบบ']]],
+ ['Positive Pressure ลดฝุ่น PM 2.5','ผู้ควบคุมงาน · ติดตั้ง 150 วัน',[[2,9.3,'p','ร่วมจัดทำ TOR ราคากลาง และจัดซื้อจัดจ้าง'],[9.3,14.2,'m','ควบคุมการติดตั้ง ทดสอบ และตรวจรับ ธ.ค. 65']]],
  ['V-Farm โรงปลูกพืชแนวตั้ง','BOQ และแผนก่อสร้าง',[[2,23,'m','สร้าง BOQ วางแผนก่อสร้าง วางแปลนไฟฟ้าและปรับอากาศ']]],
  ['Solar Rooftop อาคารอำนวยการ','24.64 ล้านบาท · 603.84 kWp',[[2,32,'p','เขียน Proposal ออกแบบ Conceptual ทำ TOR และจัดซื้อจัดจ้าง'],[33,39.6,'m','ติดตั้งตามสัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568 เสร็จ 100% ล่าช้า 0 วัน'],[39.6,PTN,'o on','PM 2 ปี และ Operation ตรวจการผลิตไฟรายวัน']]],
  ['EV Charger','ร่วมกับ EGAT EV',[[33,39.6,'m','ติดตั้งพร้อมโครงการ Solar Cell'],[42,PTN,'o on','เปิดให้บริการ เม.ย. 2568 รายได้ปีงบ 2569 รวม 76,457 บาท']]],
@@ -940,6 +986,12 @@ $('cap').innerHTML=[
  ['flag','บริหารโครงการและจัดซื้อจัดจ้าง','จัดทำและตรวจ TOR, BOQ ราคากลาง ตรวจ Shop Drawing และ As-Built ประสานผู้รับเหมา ติดตามความก้าวหน้า คุณภาพ และตรวจรับงาน',['TOR','BOQ','Shop Drawing','ตรวจรับ']],
  ['chart','พลังงาน คาร์บอน และบริการ','วิเคราะห์การใช้ไฟและ Self-consumption ทำแนวทาง Carbon Management Plan ที่ปรึกษา CFO และดูแลสถานี EV ที่มีผู้ใช้จริง',['Energy Analysis','Carbon','CFO','EV']]
 ].map(([i,h,p,l])=>`<div class="ra">${ico(i)}<h3>${h}</h3><p>${p}</p><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+/* FY66 Positive Pressure photos + timeline (idx 0 = ต.ค. 2564) */
+$('ppp').innerHTML=['งานท่อส่งลมและหัวจ่ายบนฝ้า','ติดตั้งท่อลมระหว่างใช้งานพื้นที่','ชุดกรองและพัดลมเติมอากาศ','ชุดเติมอากาศและท่อลมนอกอาคาร'].map((c,i)=>`<button type="button" data-g="21" data-i="${i+1}" aria-label="ดูรูป ${c}"><img src="${img(21,i+1)}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></button>`).join('');
+(()=>{const M=['ต.ค.','พ.ย.','ธ.ค.','ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'],N=15,pc=x=>x/N*100;
+ const R=[['ออกแบบละเอียด + TOR','ต.ค. ถึง ธ.ค. 64',[[0,3]]],['สืบราคาและราคากลาง','ม.ค. ถึง มี.ค. 65',[[3,6]]],['ประกาศเชิญชวน ยื่นเสนอราคา','เม.ย. 65 (เลื่อนจาก มี.ค.)',[[6,7.5]]],['พิจารณาผล ประกาศผู้ชนะ','15 มิ.ย. 65',[[7.5,8.5]],8.48],['ลงนามสัญญา','9 ก.ค. 65',[],9.29],['ติดตั้งระบบท่อปรับอากาศ ไฟฟ้า DDC','150 วัน',[[9.29,14.16,'m']]],['ทดสอบระบบและตรวจรับงาน','ต.ค. ถึง ธ.ค. 65',[[12,14.16,'m']],14.5]];
+ const hd=M.map((m,i)=>`<span class="${i>=12?'fy':''}">${m}<br>${i<3?'64':'65'}</span>`).join('');
+ $('ppg').innerHTML=`<div class="gi"><span></span><div class="mh">${hd}</div>${R.map(([l,s,bs,ms])=>`<div class="rl">${l}<small>${s}</small></div><div class="tr">${bs.map(([a,b,c])=>`<i class="${c||''}" style="left:${pc(a)}%;width:${pc(b-a)}%"></i>`).join('')}${ms!=null?`<b style="left:${pc(ms)}%"></b>`:''}<span class="fyz" style="left:${pc(12)}%;right:0"></span></div>`).join('')}<span></span><div class="lg2" style="margin-top:8px"><span><i style="background:rgba(253,111,0,.38)"></i>วางแผนและจัดซื้อจัดจ้าง</span><span><i style="background:var(--or)"></i>ติดตั้งและตรวจรับ</span><span><i style="background:#fff;transform:rotate(45deg);width:9px;height:9px"></i>หมุดหมายสำคัญ</span><span><i style="background:rgba(253,111,0,.15);border-left:1px dashed var(--or);border-radius:0"></i>ช่วงปีงบ 2566</span></div></div>`})();
 /* 2566 (year 2): from RZ's work record + Drive files; job counts from FY67 summary (2023) */
 $('k66').innerHTML=[['18','งาน','รับผิดชอบทั้งหมดในปี 2023'],['8','งาน','ดำเนินโครงการ/ควบคุมงาน'],['9','งาน','ที่ปรึกษาโครงการ'],['1','งาน','Operation']].map(([b,s,t])=>`<div><b>${b} <small>${s}</small></b><span>${t}</span></div>`).join('');
 $('g66b').innerHTML=[
@@ -1004,15 +1056,17 @@ $('gal68').innerHTML=gal(68,6);
 /* key results charts */
 const KV=[['ก่อสร้างอาคาร RSP BCG','ปีงบ 69 · ตรวจแบบและตรวจงาน',491],['โรงงานผลิตรากฟันเทียม','ปีงบ 67 · ประมาณ',150],['Solar Rooftop 603.84 kWp','ปีงบ 65 → 68 · ส่งมอบ 100% ล่าช้า 0 วัน',24.64],['เครื่องจักร FoodFabr','ปีงบ 69',16.5],['โซลาร์ อบต.แก่งคอย','ปีงบ 69 · ได้รับอนุมัติ',4.88],['Solar Carport อาคาร CIMO','ปีงบ 69 · ศึกษาและออกแบบ',1.6]];
 $('krv').innerHTML=`<div class="kv">${KV.map(([n,s,v])=>`<div class="l">${n}<small>${s}</small></div><div class="t"><i style="width:${Math.max(v/491*82,0.6)}%"></i><b>${v.toLocaleString('en-US')}</b></div>`).join('')}</div>`;
-const ARW={dn:'<path d="M5 6 L18 19"/><path d="M18 10 V19 H9"/>',up:'<path d="M5 18 L18 5"/><path d="M9 5 H18 V14"/>'};
-const arw=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ARW[d]}</svg>`;
-const kb=(id,rows,max,d)=>{const h=rows.map(([l,v,t,o])=>`<div class="${o?'o':''}"><i style="height:${v/max*100}%"><span>${t}</span></i><em>${l}</em></div>`);
- if(d&&h.length===2)h.splice(1,0,`<div class="dl ${d[0]}" aria-hidden="true">${arw(d[0])}<b>${d[1]}</b></div>`);$(id).innerHTML=h.join('')};
-document.querySelectorAll('.kd[data-d]').forEach(p=>p.insertAdjacentHTML('afterbegin',`<span class="ar" aria-hidden="true">${arw(p.dataset.d)}</span>`));
-kb('kr1',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.430,'5.43',1]],9.311,['dn','-41.7%']);
-kb('kr2',[['ปีงบ 68',4604,'4,604'],['ปีงบ 69',6371,'6,371',1]],6371,['up','+38%']);
-kb('kr3',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],55384,['dn','-17.4%']);
-kb('kr4',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',16,'16*'],['69',26,'26',1]],26);
+const TRI={dn:'<path d="M0 1h10L5 9z"/>',up:'<path d="M0 9h10L5 1z"/>'};
+const KRS=[
+ ['kr1','ค่าไฟฟ้า NSP ทั้งปี','−3.88','ล้านบาท','dn','41.7%',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.43,'5.43',1]],'9.31 → 5.43 ล้านบาท','ปีงบ 68 เทียบปีงบ 67'],
+ ['kr2','รายได้ EV เฉลี่ยต่อเดือน','6,371','บาท/เดือน','up','38%',[['ปีงบ 68',4604,'4,604'],['ปีงบ 69',6371,'6,371',1]],'จาก 4,604 บาท/เดือน','ปีงบ 69 เทียบปีงบ 68<br>รวมทั้งปีงบ 69 76,457 บาท'],
+ ['kr3','การใช้ไฟฟ้า FoodFabr','−9,658','kWh','dn','17.4%',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],'55,384 → 45,726 kWh','ก.พ. ถึง เม.ย. 69 เทียบปี 68<br>ช่วง Rotation ที่โรงงาน'],
+ ['kr4','งานที่รับผิดชอบต่อปี','26','งาน ปีงบ 69','up','2.9 เท่า',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',13,'13'],['69',26,'26',1]],'จาก 9 งานในปีงบ 65','ปีงบ 65 ถึง 67 จากสรุปปี 2567 · ปีงบ 68 จากสรุป JW Services 2025']
+];
+KRS.forEach(([id,t,big,u,d,p,rows,sub,f])=>{const max=Math.max(...rows.map(r=>r[1]));
+ const bars=rows.map(([l,v,tx,o])=>`<div class="${o?'o':''}"><i style="height:${v/max*100}%"><span>${tx}</span></i><em>${l}</em></div>`).join('');
+ const cn=rows.length===2?`<svg class="cn" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="37.5" y1="${100-rows[0][1]/max*100}" x2="62.5" y2="${100-rows[1][1]/max*100}"/></svg>`:'';
+ $(id).innerHTML=`<div class="kt"><h3>${t}</h3><span class="pill" aria-label="${d==='dn'?'ลดลง':'เพิ่มขึ้น'} ${p}"><svg viewBox="0 0 10 10" aria-hidden="true">${TRI[d]}</svg>${p}</span></div><div class="kh"><b>${big}</b><span class="u">${u}</span></div><p class="ks">${sub}</p><div class="kb${rows.length>2?' k5':''}">${bars}${cn}</div><p class="kf">${f}</p>`});
 /* operation analysis (FY69 results) */
 const fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const MTH=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
@@ -1064,7 +1118,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 
 /* lightbox */
 const lb=$('lb'),lbi=$('lbimg'),lbc=$('lbcap');let G=0,I=1;
-const show=()=>{lbi.src=img(G,I);const t=G===66?'ปีงบ 2565':G>=66?'ปีงบ 25'+G:G===20?'ที่ปรึกษา CFO ในนาม ERDI มช.':G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
+const show=()=>{lbi.src=img(G,I);const t=G===66?'ปีงบ 2565':G>=66?'ปีงบ 25'+G:G===20?'ที่ปรึกษา CFO ในนาม ERDI มช.':G===21?'Positive Pressure ลดฝุ่น PM 2.5':G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
 const open=(g,i)=>{G=g;I=i;show();lb.hidden=false;document.body.style.overflow='hidden';$('lbx').focus()};
 const close=()=>{lb.hidden=true;document.body.style.overflow=''};
 const step=d=>{I=(I-1+d+PH[G])%PH[G]+1;show()};
