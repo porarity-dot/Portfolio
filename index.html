@@ -493,19 +493,26 @@ section[hidden]{display:none!important}
 .kv .t{position:relative;height:26px;display:flex;align-items:center;gap:10px}
 .kv .t i{display:block;height:100%;min-width:4px;border-radius:0 4px 4px 0;background:var(--or)}
 .kv .t b{font-size:clamp(18px,1.8vw,24px);font-weight:900;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
-.kb{display:flex;align-items:flex-end;gap:14px;height:150px;border-bottom:1px solid var(--line);padding-top:24px}
+.kpi4{border:1px solid rgba(255,255,255,.07);padding:20px 22px 16px}
+.kpi4 .kt{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin:0 0 8px}
+.kpi4 .kt h3{font-size:14px;min-height:2.7em;font-weight:600;color:#c9c9c9;margin:0;line-height:1.35}
+.kpi4 .kh{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.kpi4 .kh b{font-size:clamp(28px,2.5vw,36px);font-weight:900;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi4 .kh .u{font-size:13px;color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:5px;flex:none;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(74,222,128,.12);color:#4ade80;border:1px solid rgba(74,222,128,.28);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill svg{width:9px;height:9px;fill:currentColor}
+.kpi4 .ks{font-size:12px;color:var(--mute);margin:4px 0 0}
+.kb{position:relative;display:flex;align-items:flex-end;height:118px;margin:16px 0 30px;border-bottom:1px solid #444;padding-top:22px}
 .kb>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
-.kb i{display:block;width:100%;max-width:64px;border-radius:4px 4px 0 0;background:#6e6e6e;position:relative}
+.kb i{display:block;width:50%;border-radius:3px 3px 0 0;background:#5a5a5a;position:relative}
+.kb.k5{gap:8px}.kb.k5 i{width:100%;max-width:40px}
 .kb .o i{background:var(--or)}
-.kb i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:4px;font-style:normal;font-size:13px;font-weight:700;color:#fff;white-space:nowrap}
+.kb i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:4px;font-style:normal;font-size:12.5px;font-weight:700;color:#9a9a9a;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kb .o i span{color:#fff}
 .kb em{position:absolute;top:100%;padding-top:6px;font-style:normal;font-size:12px;color:var(--mute);white-space:nowrap}
-.kb.k5{gap:8px}
-.kd{margin:30px 0 0;font-size:13px;color:#cfcfcf;display:flex;align-items:center;flex-wrap:wrap;gap:2px 6px}.kd b{color:var(--or);font-size:22px;font-weight:900;margin-right:2px;font-variant-numeric:tabular-nums}
-.kd .ar{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(253,111,0,.16);color:var(--or)}.kd .ar svg{width:18px;height:18px}
-.kd .w{font-weight:700;color:#fff;margin-right:2px}.kd small{flex-basis:100%;font-size:12.5px;color:var(--mute);margin-top:4px}
-.kb .dl{flex:0 0 auto;width:auto;justify-content:center;align-self:stretch;color:var(--or);z-index:1}
-.kb .dl svg{width:44px;height:44px}.kb .dl b{font-size:13px;font-weight:900;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.kb .dl.dn{justify-content:flex-end;padding-bottom:18%}.kb .dl.up{justify-content:flex-start;padding-top:8%}
+.kb svg.cn{position:absolute;left:0;right:0;top:22px;bottom:0;width:100%;height:calc(100% - 22px);overflow:visible;pointer-events:none}
+.kb svg.cn line{stroke:#8a8a8a;stroke-width:1.25;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.kpi4 .kf{margin:auto 0 0;min-height:4.6em;box-sizing:border-box;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--mute);line-height:1.5}
 @media(max-width:1100px){.krc{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.krc{grid-template-columns:1fr}.kv{grid-template-columns:1fr}.kv .l{margin-top:6px}}
 </style>
@@ -536,10 +543,7 @@ section[hidden]{display:none!important}
     <h2 class="krt">ผลลัพธ์สำคัญตลอด <span class="shine">5 ปีงบ</span><small>ปีงบประมาณ 2565 ถึง 2569</small></h2>
     <div class="krc">
       <div class="kc kcw beam"><h3>มูลค่าโครงการที่รับผิดชอบ <small>ล้านบาท</small></h3><div id="krv"></div></div>
-      <div class="kc"><h3>ค่าไฟ NSP ทั้งปี <small>ล้านบาท</small></h3><div class="kb" id="kr1"></div><p class="kd" data-d="dn"><span class="w">ลดลง</span><b>3.88</b> ล้านบาท<small>ปีงบ 68 เทียบปีงบ 67</small></p></div>
-      <div class="kc"><h3>รายได้ EV เฉลี่ยต่อเดือน <small>บาท</small></h3><div class="kb" id="kr2"></div><p class="kd" data-d="up"><span class="w">เพิ่มขึ้น</span><b>38%</b><small>รวมปีงบ 69 76,457 บาท</small></p></div>
-      <div class="kc"><h3>ไฟฟ้า FoodFabr <small>kWh · ก.พ. ถึง เม.ย.</small></h3><div class="kb" id="kr3"></div><p class="kd" data-d="dn"><span class="w">ลดลง</span><b>17.4%</b><small>ช่วง Rotation ปีงบ 69</small></p></div>
-      <div class="kc"><h3>จำนวนงานที่รับผิดชอบต่อปี <small>งาน</small></h3><div class="kb k5" id="kr4"></div><p class="kd" data-d="up"><span class="w">เพิ่มขึ้น</span><b>9 → 26</b><small>เกือบ 3 เท่าใน 5 ปี</small></p></div>
+<div class="kc kpi4" id="kr1"></div><div class="kc kpi4" id="kr2"></div><div class="kc kpi4" id="kr3"></div><div class="kc kpi4" id="kr4"></div>
     </div>
   <div class="mq" aria-hidden="true"><div class="mqt" id="mqt"></div></div>
 </section>
@@ -1004,15 +1008,17 @@ $('gal68').innerHTML=gal(68,6);
 /* key results charts */
 const KV=[['ก่อสร้างอาคาร RSP BCG','ปีงบ 69 · ตรวจแบบและตรวจงาน',491],['โรงงานผลิตรากฟันเทียม','ปีงบ 67 · ประมาณ',150],['Solar Rooftop 603.84 kWp','ปีงบ 65 → 68 · ส่งมอบ 100% ล่าช้า 0 วัน',24.64],['เครื่องจักร FoodFabr','ปีงบ 69',16.5],['โซลาร์ อบต.แก่งคอย','ปีงบ 69 · ได้รับอนุมัติ',4.88],['Solar Carport อาคาร CIMO','ปีงบ 69 · ศึกษาและออกแบบ',1.6]];
 $('krv').innerHTML=`<div class="kv">${KV.map(([n,s,v])=>`<div class="l">${n}<small>${s}</small></div><div class="t"><i style="width:${Math.max(v/491*82,0.6)}%"></i><b>${v.toLocaleString('en-US')}</b></div>`).join('')}</div>`;
-const ARW={dn:'<path d="M5 6 L18 19"/><path d="M18 10 V19 H9"/>',up:'<path d="M5 18 L18 5"/><path d="M9 5 H18 V14"/>'};
-const arw=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ARW[d]}</svg>`;
-const kb=(id,rows,max,d)=>{const h=rows.map(([l,v,t,o])=>`<div class="${o?'o':''}"><i style="height:${v/max*100}%"><span>${t}</span></i><em>${l}</em></div>`);
- if(d&&h.length===2)h.splice(1,0,`<div class="dl ${d[0]}" aria-hidden="true">${arw(d[0])}<b>${d[1]}</b></div>`);$(id).innerHTML=h.join('')};
-document.querySelectorAll('.kd[data-d]').forEach(p=>p.insertAdjacentHTML('afterbegin',`<span class="ar" aria-hidden="true">${arw(p.dataset.d)}</span>`));
-kb('kr1',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.430,'5.43',1]],9.311,['dn','-41.7%']);
-kb('kr2',[['ปีงบ 68',4604,'4,604'],['ปีงบ 69',6371,'6,371',1]],6371,['up','+38%']);
-kb('kr3',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],55384,['dn','-17.4%']);
-kb('kr4',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',16,'16*'],['69',26,'26',1]],26);
+const TRI={dn:'<path d="M0 1h10L5 9z"/>',up:'<path d="M0 9h10L5 1z"/>'};
+const KRS=[
+ ['kr1','ค่าไฟฟ้า NSP ทั้งปี','−3.88','ล้านบาท','dn','41.7%',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.43,'5.43',1]],'9.31 → 5.43 ล้านบาท','ปีงบ 68 เทียบปีงบ 67'],
+ ['kr2','รายได้ EV เฉลี่ยต่อเดือน','6,371','บาท/เดือน','up','38%',[['ปีงบ 68',4604,'4,604'],['ปีงบ 69',6371,'6,371',1]],'จาก 4,604 บาท/เดือน','ปีงบ 69 เทียบปีงบ 68<br>รวมทั้งปีงบ 69 76,457 บาท'],
+ ['kr3','การใช้ไฟฟ้า FoodFabr','−9,658','kWh','dn','17.4%',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],'55,384 → 45,726 kWh','ก.พ. ถึง เม.ย. 69 เทียบปี 68<br>ช่วง Rotation ที่โรงงาน'],
+ ['kr4','งานที่รับผิดชอบต่อปี','26','งาน ปีงบ 69','up','2.9 เท่า',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',16,'16*'],['69',26,'26',1]],'จาก 9 งานในปีงบ 65','* ปีงบ 68 เป็นค่าประมาณ']
+];
+KRS.forEach(([id,t,big,u,d,p,rows,sub,f])=>{const max=Math.max(...rows.map(r=>r[1]));
+ const bars=rows.map(([l,v,tx,o])=>`<div class="${o?'o':''}"><i style="height:${v/max*100}%"><span>${tx}</span></i><em>${l}</em></div>`).join('');
+ const cn=rows.length===2?`<svg class="cn" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="37.5" y1="${100-rows[0][1]/max*100}" x2="62.5" y2="${100-rows[1][1]/max*100}"/></svg>`:'';
+ $(id).innerHTML=`<div class="kt"><h3>${t}</h3><span class="pill" aria-label="${d==='dn'?'ลดลง':'เพิ่มขึ้น'} ${p}"><svg viewBox="0 0 10 10" aria-hidden="true">${TRI[d]}</svg>${p}</span></div><div class="kh"><b>${big}</b><span class="u">${u}</span></div><p class="ks">${sub}</p><div class="kb${rows.length>2?' k5':''}">${bars}${cn}</div><p class="kf">${f}</p>`});
 /* operation analysis (FY69 results) */
 const fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const MTH=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
