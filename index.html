@@ -503,9 +503,14 @@ section[hidden]{display:none!important}
 .ppg .tr b{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:#fff;transform:rotate(45deg);border-radius:2px}
 .ppg .fyz{position:absolute;top:0;bottom:0;background:rgba(253,111,0,.07);border-left:1px dashed rgba(253,111,0,.6);pointer-events:none}
 .ppg .tw{position:relative}
+.ppp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ppp button{all:unset;cursor:pointer;display:block;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#111;position:relative}
+.ppp button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.ppp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.ppp button:hover img{transform:scale(1.05)}
+.ppp figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:12px;color:#eee;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75))}
 .ppc{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .ppc h4{margin:0 0 10px;font-size:16px;color:#fff}
-@media(max-width:800px){.ppg .gi{grid-template-columns:130px 1fr;min-width:600px}.ppk{grid-template-columns:1fr 1fr}.ppc{grid-template-columns:1fr}.ppx{padding:22px}}
+@media(max-width:800px){.ppp{grid-template-columns:1fr 1fr}.ppg .gi{grid-template-columns:130px 1fr;min-width:600px}.ppk{grid-template-columns:1fr 1fr}.ppc{grid-template-columns:1fr}.ppx{padding:22px}}
 /* key results as charts */
 .krc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .kc{background:var(--card);border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column}
@@ -701,6 +706,7 @@ section[hidden]{display:none!important}
       <h3 id="pph">ระบบปรับอากาศความดันบวก เพื่อลดฝุ่น PM 2.5</h3>
       <p>เพิ่มระบบเติมอากาศสะอาดให้อาคารมีความดันบวก กันฝุ่นจากภายนอก โดย<mark class="hl">ให้ระบบใหม่ทำงานร่วมกับระบบปรับอากาศเดิม</mark> ร่วมจัดทำ TOR และราคากลาง แล้วควบคุมการติดตั้งระบบท่อปรับอากาศ ระบบไฟฟ้า และระบบควบคุม DDC จนทดสอบและตรวจรับ</p></div>
     <div class="ppk"><div><b>150</b><span>วัน ระยะติดตั้งตามสัญญา</span></div><div><b>9 ก.ค. 65</b><span>ลงนามสัญญา</span></div><div><b>5 ธ.ค. 65</b><span>สิ้นสุดสัญญา ทดสอบและตรวจรับ</span></div><div><b>3 → 5</b><span>เดือน ปรับแผนติดตั้งให้ทำได้จริง</span></div></div>
+    <div class="ppp" id="ppp"></div>
     <div class="ppg" id="ppg" role="img" aria-label="Timeline โครงการ ต.ค. 2564 ถึง ธ.ค. 2565"></div>
     <div class="ppc">
       <div><h4>งานออกแบบที่ต้องคิด</h4><ul class="ok"><li>จุดเชื่อมต่อกับระบบปรับอากาศเดิม</li><li>แนวท่อไฟและท่อส่งลมบนฝ้าเพดาน ไม่ให้กระทบโครงสร้างและระบบอื่น</li><li>สืบราคาเพื่อยืนยันว่าสิ่งที่ออกแบบและเขียนใน TOR ทำได้จริง</li></ul></div>
@@ -806,7 +812,7 @@ const ICON={
  up:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'
 };
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-const PH={66:12,67:9,68:6,20:3,1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
+const PH={21:4,66:12,67:9,68:6,20:3,1:4,2:20,3:2,4:3,5:2,6:1,7:2,8:7,9:1,10:3,11:2,12:2,13:3,14:1,15:1,16:5,18:2};
 const ORD={2:[13,14,15,16,17,18,19,20,9,10,11,12,1,2,3,4,5,6,7,8]};
 const img=(nn,i)=>`img/${String(nn).padStart(2,'0')}/${ORD[nn]?ORD[nn][i-1]:i}.jpg`;
 const FEAT=[[13,'491','ล้านบาท มูลค่าโครงการก่อสร้าง',1],[5,'100%','เครื่องจักรโรงงานใช้งานได้',1],[6,'4.88','ล้านบาท งบที่ได้รับอนุมัติ',1]];
@@ -978,7 +984,8 @@ $('cap').innerHTML=[
  ['flag','บริหารโครงการและจัดซื้อจัดจ้าง','จัดทำและตรวจ TOR, BOQ ราคากลาง ตรวจ Shop Drawing และ As-Built ประสานผู้รับเหมา ติดตามความก้าวหน้า คุณภาพ และตรวจรับงาน',['TOR','BOQ','Shop Drawing','ตรวจรับ']],
  ['chart','พลังงาน คาร์บอน และบริการ','วิเคราะห์การใช้ไฟและ Self-consumption ทำแนวทาง Carbon Management Plan ที่ปรึกษา CFO และดูแลสถานี EV ที่มีผู้ใช้จริง',['Energy Analysis','Carbon','CFO','EV']]
 ].map(([i,h,p,l])=>`<div class="ra">${ico(i)}<h3>${h}</h3><p>${p}</p><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
-/* FY66 Positive Pressure timeline (idx 0 = ต.ค. 2564) */
+/* FY66 Positive Pressure photos + timeline (idx 0 = ต.ค. 2564) */
+$('ppp').innerHTML=['งานท่อส่งลมและหัวจ่ายบนฝ้า','ติดตั้งท่อลมระหว่างใช้งานพื้นที่','ชุดกรองและพัดลมเติมอากาศ','ชุดเติมอากาศและท่อลมนอกอาคาร'].map((c,i)=>`<button type="button" data-g="21" data-i="${i+1}" aria-label="ดูรูป ${c}"><img src="${img(21,i+1)}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></button>`).join('');
 (()=>{const M=['ต.ค.','พ.ย.','ธ.ค.','ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'],N=15,pc=x=>x/N*100;
  const R=[['ออกแบบละเอียด + TOR','ต.ค. ถึง ธ.ค. 64',[[0,3]]],['สืบราคาและราคากลาง','ม.ค. ถึง มี.ค. 65',[[3,6]]],['ประกาศเชิญชวน ยื่นเสนอราคา','เม.ย. 65 (เลื่อนจาก มี.ค.)',[[6,7.5]]],['พิจารณาผล ประกาศผู้ชนะ','15 มิ.ย. 65',[[7.5,8.5]],8.48],['ลงนามสัญญา','9 ก.ค. 65',[],9.29],['ติดตั้งระบบท่อปรับอากาศ ไฟฟ้า DDC','150 วัน',[[9.29,14.16,'m']]],['ทดสอบระบบและตรวจรับงาน','ต.ค. ถึง ธ.ค. 65',[[12,14.16,'m']],14.5]];
  const hd=M.map((m,i)=>`<span class="${i>=12?'fy':''}">${m}<br>${i<3?'64':'65'}</span>`).join('');
@@ -1109,7 +1116,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 
 /* lightbox */
 const lb=$('lb'),lbi=$('lbimg'),lbc=$('lbcap');let G=0,I=1;
-const show=()=>{lbi.src=img(G,I);const t=G===66?'ปีงบ 2565':G>=66?'ปีงบ 25'+G:G===20?'ที่ปรึกษา CFO ในนาม ERDI มช.':G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
+const show=()=>{lbi.src=img(G,I);const t=G===66?'ปีงบ 2565':G>=66?'ปีงบ 25'+G:G===20?'ที่ปรึกษา CFO ในนาม ERDI มช.':G===21?'Positive Pressure ลดฝุ่น PM 2.5':G<=13?P[G-1].t:OPS[G-14].t;lbc.textContent=`${t} · ${I} / ${PH[G]}`};
 const open=(g,i)=>{G=g;I=i;show();lb.hidden=false;document.body.style.overflow='hidden';$('lbx').focus()};
 const close=()=>{lb.hidden=true;document.body.style.overflow=''};
 const step=d=>{I=(I-1+d+PH[G])%PH[G]+1;show()};
