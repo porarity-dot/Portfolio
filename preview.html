@@ -305,12 +305,29 @@ mark.hl.on{background-size:100% 42%}
 .kpi b,.rc .n,.pc dd{text-shadow:0 0 24px rgba(253,111,0,.25)}
 @media(max-width:900px){.krg{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.shine,.beam::before,.mqt{animation:none}.fx{opacity:1;filter:none;transform:none;transition:none}mark.hl{transition:none;background-size:100% 42%}}
+.yy{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.yc{background:var(--card);border-radius:14px;padding:30px 28px}
+.yc.now{background:linear-gradient(160deg,#2f1c0d,var(--card) 55%)}
+.yt{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:#3a3a3a;padding:3px 12px;border-radius:999px;margin-bottom:12px}
+.now .yt{background:var(--or)}
+.yc h3{font-size:clamp(20px,2vw,26px);margin-bottom:20px}
+.yk{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-bottom:22px}
+.yk b{display:block;font-size:clamp(32px,3.4vw,46px);font-weight:900;line-height:1;color:var(--or);font-variant-numeric:tabular-nums}
+.yc:not(.now) .yk b{color:#e8e8e8}
+.yk small{font-weight:700;font-size:14px;color:#fff}
+.yk span{display:block;font-size:14px;color:#cfcfcf;margin-top:6px}
+.yb h4{margin:0 0 10px;font-size:15px;color:#ddd}
+.hb{display:grid;grid-template-columns:44px 1fr 90px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.hb i{display:block;height:16px;background:#6e6e6e;border-radius:3px}.hb i.o{background:var(--or)}
+.hb b{text-align:right;color:#ddd}
+@media(max-width:860px){.yy{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top">JIRAWAT</a>
   <div class="links">
+    <a href="#yoy">ปีก่อน → ปีนี้</a>
     <a href="#roles">บทบาทหน้าที่</a>
     <a href="#rotation">Rotation</a>
     <a href="#timeline">Timeline</a>
@@ -344,6 +361,21 @@ mark.hl.on{background-size:100% 42%}
   </div>
   <div class="mq" aria-hidden="true"><div class="mqt" id="mqt"></div></div>
 </section>
+
+<section class="sec" id="yoy"><div class="wrap">
+  <div class="hd"><h2>ต่อยอดจาก<span class="shine">ปีงบ 2568</span></h2><p>ปีก่อนวางรากฐานงานพลังงานของอาคาร RSP ปีนี้นำประสบการณ์นั้นไปใช้กับโรงงานและโครงการใหม่</p></div>
+  <div class="yy">
+    <div class="yc"><span class="yt">ปีงบ 2568</span><h3>วางรากฐานพลังงานอาคาร</h3>
+      <div class="yk"><div><b class="tick">8</b><span>โครงการสำเร็จ</span></div><div><b class="tick">3</b><span>Proposal ที่เสนอ</span></div><div><b class="tick">3.88</b><small>ล้านบาท</small><span>ลดค่าไฟอาคาร RSP North</span></div><div><b class="tick">100%</b><span>ติดตั้ง Solar และ EV Charger สำเร็จ ล่าช้า 0 วัน</span></div></div>
+      <div class="yb"><h4>ค่าไฟฟ้า NSP รวมทั้งปี (บาท)</h4><div class="hb"><span>2567</span><i style="width:100%"></i><b class="num">9,311,255</b></div><div class="hb"><span>2568</span><i class="o" style="width:58.3%"></i><b class="num">5,429,822</b></div></div>
+    </div>
+    <div class="yc now beam"><span class="yt">ปีงบ 2569</span><h3>ต่อยอดสู่โรงงานและโครงการใหม่</h3>
+      <div class="yk"><div><b class="tick">16</b><span>รายการในแผน KR ของทีม</span></div><div><b class="tick">-17.4%</b><span>ใช้ไฟโรงงาน FoodFabr ลดลง</span></div><div><b class="tick">4.88</b><small>ล้านบาท</small><span>Proposal อบต.แก่งคอย ได้รับอนุมัติ</span></div><div><b class="tick">3</b><span>KPI พลังงานและคาร์บอนใหม่ของโรงงาน</span></div></div>
+      <ul class="ok"><li>นำวิธีวิเคราะห์ค่าไฟของอาคาร RSP ไปใช้กับโรงงาน FoodFabr</li><li>จาก Proposal ปีก่อน สู่งบที่ได้รับอนุมัติจริงปีนี้</li><li>ดูแลระบบ Solar และ EV ที่ติดตั้งปีก่อนต่อเนื่องทุกวัน</li></ul>
+    </div>
+  </div>
+  <p class="note">ข้อมูลปีงบ 2568 จากสรุปผลงานปีก่อน</p>
+</div></section>
 
 <section class="sec alt" id="roles"><div class="wrap">
   <div class="hd"><span class="no">01</span><h2>บทบาทหน้าที่</h2><p>ปีนี้รับหลายบทบาทตามความต้องการของแต่ละงาน ตั้งแต่วางแผน ออกแบบ ควบคุมงาน จนถึงตรวจรับ</p></div>
@@ -613,9 +645,9 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $q=(q)=>[...document.querySelectorAll(q)];
 document.getElementById('mqt').innerHTML=(h=>h+h)(window.TLN.map(([c,n])=>`<span><b>${c}</b>${n}</span>`).join(''));
 const tick=el=>{const t=el.textContent;const m=t.match(/-?\d[\d,]*(\.\d+)?/);if(!m||rm)return;const raw=m[0],v=parseFloat(raw.replace(/,/g,'')),dec=(m[1]||'').length?m[1].length-1:0,com=raw.includes(',');const pre=t.slice(0,m.index),post=t.slice(m.index+raw.length);const f=x=>{let s=Math.abs(x).toFixed(dec);if(com)s=Number(s).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});return (x<0||raw.startsWith('-')?'-':'')+s};const t0=performance.now(),D=1600;el.textContent=pre+f(0)+post;const st=n=>{const p=Math.min(1,(n-t0)/D),e=1-Math.pow(1-p,4);el.textContent=pre+f(v*e)+post;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
-const T=$q('.krg b,.stats b,.kpi b,.rc .n,.fm .big b,.pc dd,.mr span,.zl b').filter(e=>/\d/.test(e.textContent));
+const T=$q('.yk b,.krg b,.stats b,.kpi b,.rc .n,.fm .big b,.pc dd,.mr span,.zl b').filter(e=>/\d/.test(e.textContent));
 T.forEach(e=>{const n=e.firstChild;if(e.classList.contains('n'))e.dataset.only=1});
-const FX='.hd,.rc,.flow li,.kpi>div,.ba>div,.pcd,.mc,.dj li,.ra,.fr,.sv,.pc,.eimg figure,.krg>div,.quote,.fac,.gw';
+const FX='.yc,.hd,.rc,.flow li,.kpi>div,.ba>div,.pcd,.mc,.dj li,.ra,.fr,.sv,.pc,.eimg figure,.krg>div,.quote,.fac,.gw';
 $q(FX).forEach(e=>{e.classList.add('fx');e.style.setProperty('--i',[...e.parentElement.children].indexOf(e)%6)});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const e=x.target;io.unobserve(e);
  if(e.classList.contains('fx'))e.classList.add('on');
