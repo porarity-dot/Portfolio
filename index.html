@@ -348,11 +348,11 @@ mark.hl.on{background-size:100% 42%}
 .jc .ok{font-size:14px}
 .jc .go{margin-top:auto;padding-top:10px;color:var(--or);font-weight:700;font-size:14px}
 .gr2{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-top:24px}
-.gc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;height:220px;border-bottom:1px solid var(--line);padding-top:24px}
+.gc{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;height:220px;border-bottom:1px solid var(--line);padding-top:24px}
 .gc .g{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:100%}
-.gc i{display:block;width:30%;max-width:42px;border-radius:4px 4px 0 0;position:relative;font-style:normal}
+.gc i{display:block;width:28%;max-width:34px;border-radius:4px 4px 0 0;position:relative;font-style:normal}
 .gc i span{position:absolute;top:-22px;left:-10px;right:-10px;text-align:center;font-size:13px;color:#fff;font-weight:700}
-.gcx{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;font-size:14px;color:#ddd;padding-top:8px}
+.gcx{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;text-align:center;font-size:14px;color:#ddd;padding-top:8px}
 .c1{background:var(--or)}.c2{background:#a3a3a3}.c3{background:#5a5a5a}
 .split{display:flex;height:44px;border-radius:8px;overflow:hidden;gap:2px;margin:6px 0 16px}
 .split div{display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;color:#fff}
@@ -387,6 +387,34 @@ mark.hl.on{background-size:100% 42%}
 @media(max-width:760px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .past .grid{margin-top:4px}
 .past .gl,.past .gl:first-of-type{margin:56px 0 18px}
+/* operation analysis charts */
+.opa{display:grid;gap:20px}
+.opa .pcd{padding:26px 26px 22px}
+.okp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 22px}
+.okp div{background:var(--card2);border-radius:8px;padding:14px 16px}
+.okp b{display:block;font-size:clamp(22px,2.4vw,30px);font-weight:900;color:var(--or);line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.okp b small{font-size:13px;color:#fff;font-weight:700;margin-left:4px}
+.okp span{display:block;font-size:13px;color:#cfcfcf;margin-top:4px}
+.ocw{overflow-x:auto;position:relative;padding-top:26px}
+.oc,.ocx{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;min-width:600px}
+.oc{height:220px;align-items:end;border-bottom:1px solid var(--line);position:relative}
+.oc button{all:unset;box-sizing:border-box;height:100%;display:flex;align-items:flex-end;justify-content:center;position:relative;cursor:default}
+.oc button:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:4px}
+.oc i{display:block;width:74%;max-width:30px;border-radius:4px 4px 0 0;background:#6e6e6e;transition:filter .2s}
+.oc .o i{background:var(--or)}
+.oc button:hover i,.oc button:focus-visible i{filter:brightness(1.25)}
+.oc .na i{height:100%!important;background:repeating-linear-gradient(135deg,#3a3a3a 0 3px,transparent 3px 8px);border-radius:4px 4px 0 0}
+.oc em{position:absolute;bottom:calc(var(--h) + 4px);left:-20px;right:-20px;text-align:center;font-style:normal;font-size:12px;color:#fff;font-weight:700;white-space:nowrap;pointer-events:none}
+.oc .avg{position:absolute;left:0;right:0;border-top:1px dashed #9c9c9c;pointer-events:none}
+.oc .avg span{position:absolute;right:0;top:-20px;font-size:12px;color:#cfcfcf;background:var(--card);padding:0 4px}
+.ocx{font-size:11px;color:var(--mute);text-align:center;padding-top:6px;line-height:1.35}
+.ocx b{display:block;color:#cfcfcf;font-weight:700}
+.ott{position:absolute;z-index:3;pointer-events:none;background:#0f0f0f;border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13px;color:#ddd;line-height:1.5;white-space:nowrap;transform:translateY(-100%)}
+.ott b{color:#fff}
+.lg2 i.na{background:repeating-linear-gradient(135deg,#6e6e6e 0 2px,transparent 2px 5px)}
+.opa .ok{margin-top:18px}
+@media(max-width:780px){.okp{grid-template-columns:1fr 1fr}}
+.gc .g.na{border:1px dashed #555;border-bottom:0;border-radius:6px 6px 0 0;align-items:center;color:var(--mute);font-size:12px;margin:30% 8px 0}
 </style>
 </head>
 <body>
@@ -431,7 +459,7 @@ mark.hl.on{background-size:100% 42%}
   <div class="hd"><span class="no">ภาพรวม</span><h2>เส้นทาง <span class="shine">4 ปีงบ</span> ที่ STeP</h2><p>แต่ละปีรับผิดชอบงานที่ใหญ่ขึ้น จากการเรียนรู้ระบบอาคาร สู่โครงการหลักสิบล้าน และต่อยอดไปสร้างผลลัพธ์ให้โรงงาน</p></div>
   <div class="jy" id="jy"></div>
   <div class="gr2">
-    <div class="pcd"><h4>จำนวนงานที่รับผิดชอบเพิ่มขึ้นทุกปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022</span><span>2023</span><span>2024</span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src">ข้อมูลจากสรุปผลงานปี 2567 (Job responsibility)</p></div>
+    <div class="pcd"><h4>จำนวนงานที่รับผิดชอบเพิ่มขึ้นทุกปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
     <div class="pcd"><h4>สัดส่วนงานตามบทบาท (ปีงบ 2567)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:20">20%</div><div class="c3" style="flex:30">30%</div></div>
       <ul class="sl"><li><i class="c1"></i><span><b>ดำเนินโครงการ/ควบคุมงาน</b><br>ควบคุมงานก่อสร้างและปรับปรุงพื้นที่ภายในและภายนอกอาคาร ให้เป็นไปตามสัญญาจ้างด้วยหลักวิศวกรรม</span></li><li><i class="c2"></i><span><b>ที่ปรึกษาโครงการ</b><br>ให้คำปรึกษาการปรับปรุงระบบไฟฟ้าและเครื่องจักร แก่ทีมที่ปรับปรุงพื้นที่ให้บริการ</span></li><li><i class="c3"></i><span><b>Operation</b><br>ตรวจสอบ เก็บข้อมูล และวิเคราะห์การใช้ไฟฟ้าในอาคาร รวมถึงหาสาเหตุปัญหาของอุปกรณ์</span></li></ul></div>
   </div>
@@ -468,7 +496,7 @@ mark.hl.on{background-size:100% 42%}
   <div class="y4"><div class="beam"><b class="tick">3,881,432</b><small>บาท</small><span>ลดค่าใช้จ่ายค่าไฟฟ้าอาคาร RSP North</span></div><div><b class="tick">23,022.50</b><small>บาท</small><span>รายได้จากสถานี EV Charger เม.ย. ถึง ส.ค. 68</span></div><div><b class="tick">8</b><span>โครงการสำเร็จ</span></div><div><b class="tick">3</b><span>Proposal ที่เสนอ</span></div></div>
   <div class="pbi" style="margin-top:20px">
     <div class="pcd"><h4>ค่าไฟฟ้า NSP รวมทั้งปี (บาท)</h4><div class="hb"><span>2567</span><i style="width:100%"></i><b class="num">9,311,255</b></div><div class="hb"><span>2568</span><i class="o" style="width:58.3%"></i><b class="num">5,429,822</b></div><p class="src">ลดลง 3,881,432.45 บาท</p></div>
-    <div class="pcd"><h4>รายได้สถานี EV Charger รายเดือน (บาท)</h4><div class="hbv" id="ev"></div><div class="hbx"><span>เม.ย. 68</span><span>พ.ค. 68</span><span>มิ.ย. 68</span><span>ก.ค. 68</span><span>ส.ค. 68</span></div></div>
+    <div class="pcd"><h4>รายได้สถานี EV Charger รายเดือน (บาท)</h4><div class="hbv" id="ev"></div><div class="hbx"><span>เม.ย. 68</span><span>พ.ค. 68</span><span>มิ.ย. 68</span><span>ก.ค. 68</span><span>ส.ค. 68</span></div><p class="src">รวม 23,022.50 บาท · เฉลี่ย 4,604 บาท/เดือน ในเดือนแรกที่เปิดให้บริการ</p></div>
   </div>
   <h3 class="gl">โครงการที่ส่งมอบ</h3>
   <div class="feat" id="f68"></div>
@@ -552,7 +580,12 @@ mark.hl.on{background-size:100% 42%}
   <div class="chips" id="chips" role="group" aria-label="กรองตามประเภทงาน"></div>
   <div class="grid" id="grid"></div>
   <p class="note">งบประมาณคือมูลค่าโครงการทั้งหมด ไม่ใช่ค่าจ้างส่วนบุคคล</p>
-  <h3 class="gl">งาน Operation</h3>
+  <h3 class="gl" id="opan">งาน Operation: ผลวิเคราะห์จากข้อมูลจริง</h3>
+  <div class="opa">
+    <div class="pcd"><h4>รายได้สถานีชาร์จ EV รายเดือน (บาท)</h4><div class="okp" id="evk"></div><div class="ocw" id="evw"><div class="oc" id="evc"></div><div class="ocx" id="evx"></div></div><div class="lg2"><span><i style="background:#6e6e6e"></i>ปีงบ 2568</span><span><i style="background:var(--or)"></i>ปีงบ 2569</span><span><i class="na"></i>ไม่มีข้อมูล</span><span><i style="background:none;border-top:2px dashed #9c9c9c;height:0;border-radius:0"></i>ค่าเฉลี่ยปีงบ 2569</span></div><div id="evi"></div><p class="src">ยอดตามเดือนที่ใช้บริการ จากใบแจ้ง Pre-Payment Advice รายเดือน (ก.ย. 2568 ไม่มีใบแจ้งในระบบ)</p></div>
+    <div class="pcd"><h4>การใช้ไฟฟ้าอาคาร RSP จากการไฟฟ้า รายเดือน (kWh)</h4><div class="okp" id="rsk"></div><div class="ocw" id="rsw"><div class="oc" id="rsc"></div><div class="ocx" id="rsx"></div></div><div class="lg2"><span><i style="background:#6e6e6e"></i>ปีงบ 2568</span><span><i style="background:var(--or)"></i>ปีงบ 2569</span></div><div id="rsi"></div><p class="src">จากใบแจ้งค่าไฟฟ้า PEA (TOU 22 ถึง 33 kV) หน่วยหลังหักมิเตอร์ย่อย · ต.ค. 2568 และเดือนก่อน ก.ย. 2568 ใช้หน่วยจากประวัติการใช้ไฟในบิลถัดไป</p></div>
+  </div>
+  <h3 class="gl">งาน Operation ทั้งหมด</h3>
   <div class="svc" id="opsg"></div>
 </div></section>
 
@@ -760,8 +793,10 @@ $('jy').innerHTML=[
  ['2568','ส่งมอบและสร้างรายได้','3.88M','บาท ค่าไฟ NSP ที่ลดลง',['Solar และ EV Charger เสร็จ 100% ล่าช้า 0 วัน','8 โครงการสำเร็จ 3 Proposal','รายได้ใหม่จาก EV Charger']],
  ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','16 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
 ].map(([y,h,b,s,l],i)=>`<a class="jc${i===3?' now beam':''}" href="#y${y.slice(2)}"><span class="yt">ปีงบ ${y}</span><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a>`).join('');
-const JR=[[5,3,1],[8,9,1],[10,12,3]];
-$('gc').innerHTML=JR.map(r=>`<div class="g">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/12*100}%"><span>${v}</span></i>`).join('')}</div>`).join('');
+/* 2022-2024 from FY67 summary (Job responsibility); 2025 waiting for RZ's count; 2026 counted from FY69 work on this site */
+const JR=[[5,3,1],[8,9,1],[10,12,3],null,[13,7,6]];
+$('gc').innerHTML=JR.map(r=>r?`<div class="g">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`:'<div class="g na">รอข้อมูล</div>').join('');
+$('gcsrc').textContent='รวม 9 → 18 → 25 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2026 นับจากงานปีงบ 2569 ในหน้านี้ (โครงการ 13 ที่ปรึกษาและประสานงาน 7 Operation 6) · 2025 รอตัวเลขยืนยัน';
 /* 2566 */
 $('y66Img').src=img(66,11);
 $('g66').innerHTML=[
@@ -794,7 +829,7 @@ $('g67').innerHTML=[
  [67,3,'หน้างานโรงงานรากฟันเทียม','ภาพจากหน้างาน DIP','ภาพหน้างานตั้งแต่ขึ้นโครงอาคาร จนถึงงานระบบและห้องผลิตภายใน']
 ].map(a=>card(...a)).join('');
 /* 2568 */
-const EV=[3210.18,4222.00,5143.66,5980.94,4465.04];
+const EV=[3210.18,4222.68,5143.66,5980.94,4465.04];
 $('ev').innerHTML=EV.map(v=>`<i style="height:${v/6000*100}%"><span>${v.toLocaleString('en-US',{minimumFractionDigits:2})}</span></i>`).join('');
 $('f68').innerHTML=
  feat(68,2,'100%','ติดตั้งสำเร็จ · ล่าช้า 0 วัน','Completed · สัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568','จัดซื้อพร้อมติดตั้ง Solar Cell อาคารอำนวยการ','วางแผนก่อนเริ่มโครงการ และควบคุมงานในฐานะผู้ควบคุมงาน',
@@ -813,6 +848,41 @@ $('p68').innerHTML=[
 ].map(([i,h,l,g])=>`<div class="ra">${ico(i)}<h3>${h}</h3>${ok(l)}${g?`<div class="th"><button type="button" data-g="68" data-i="${g}" aria-label="ดูภาพอาคาร" style="width:132px"><img src="${img(68,g)}" alt="" loading="lazy"></button></div>`:''}</div>`).join('');
 $('c68').innerHTML=['PV cell ปีงบ 67','EV Charger','วิเคราะห์ค่าไฟฟ้า Client (RSP)','โรงเก็บของ Plasma','Renovate A5','การตรวจสอบ สตง.','Proposal อบต.แก่งคอย'].map(x=>`<span>${x}</span>`).join('');
 $('gal68').innerHTML=gal(68,6);
+/* operation analysis (FY69 results) */
+const fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const MTH=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
+/* series item: [yy, month 1-12, value|null, extra tooltip html] ; fiscal year = yy+1 when month>=10 */
+const fyOf=(y,m)=>m>=10?y+1:y;
+function bars(id,xid,rows,max,unit,dec,labelIdx,avg){
+  $(id).innerHTML=rows.map(([y,m,v,x],i)=>{
+    const fy=fyOf(y,m),lab=`${MTH[m-1]} ${y}`;
+    if(v==null)return`<button type="button" class="na" data-tip="<b>${lab}</b><br>ไม่มีข้อมูล" aria-label="${lab} ไม่มีข้อมูล"><i></i></button>`;
+    const hh=v/max*100;
+    return`<button type="button" class="${fy===69?'o':''}" style="--h:${hh}%" data-tip="<b>${lab}</b><br>${fmt(v,dec)} ${unit}${x||''}" aria-label="${lab} ${fmt(v,dec)} ${unit}"><i style="height:${hh}%"></i>${labelIdx.includes(i)?`<em>${fmt(v,0)}</em>`:''}</button>`}).join('')+(avg?`<div class="avg" style="bottom:${avg[0]/max*100}%"><span>${avg[1]}</span></div>`:'');
+  $(xid).innerHTML=rows.map(([y,m],i)=>`<span>${MTH[m-1]}${i===0||m===1?`<b>${y}</b>`:''}</span>`).join('');
+  const w=$(id).parentElement;let tt=w.querySelector('.ott');if(!tt){tt=document.createElement('div');tt.className='ott';tt.hidden=true;w.appendChild(tt)}
+  const on=e=>{const b=e.target.closest('button[data-tip]');if(!b){tt.hidden=true;return}tt.innerHTML=b.dataset.tip;const r=b.getBoundingClientRect(),R=w.getBoundingClientRect(),bi=b.querySelector('i').getBoundingClientRect();tt.hidden=false;const tw=tt.offsetWidth,x=Math.min(Math.max(r.left-R.left+w.scrollLeft+r.width/2-tw/2,w.scrollLeft+2),w.scrollLeft+w.clientWidth-tw-2);tt.style.left=x+'px';tt.style.top=Math.max(bi.top-R.top-8,tt.offsetHeight)+'px'};
+  requestAnimationFrame(()=>w.scrollLeft=w.scrollWidth);w.addEventListener('mouseover',on);w.addEventListener('focusin',on);w.addEventListener('mouseleave',()=>tt.hidden=true);w.addEventListener('focusout',()=>tt.hidden=true);
+}
+const kp=(id,a)=>$(id).innerHTML=a.map(([b,s,t])=>`<div><b class="num">${b}<small>${s}</small></b><span>${t}</span></div>`).join('');
+/* EV charger income by usage month (SCB Pre-Payment Advice) */
+const EVM=[[68,4,3210.18],[68,5,4222.68],[68,6,5143.66],[68,7,5980.94],[68,8,4465.04],[68,9,null],
+ [68,10,4659.32],[68,11,4303.67],[68,12,5296.17],[69,1,4596.32],[69,2,4541.99],[69,3,4940.60],[69,4,5761.40],[69,5,5399.55],[69,6,6502.73],[69,7,9451.41],[69,8,8915.02],[69,9,12089.22]];
+const e69=EVM.filter(([y,m,v])=>fyOf(y,m)===69).map(r=>r[2]),e68=EVM.filter(([y,m,v])=>fyOf(y,m)===68&&v!=null).map(r=>r[2]);
+const sum=a=>a.reduce((s,v)=>s+v,0),E69=sum(e69),A69=E69/e69.length,A68=sum(e68)/e68.length,H1=sum(e69.slice(0,6)),H2=sum(e69.slice(6));
+kp('evk',[[fmt(E69),'บาท','รายได้รวมปีงบ 2569'],[fmt(A69),'บาท','เฉลี่ยต่อเดือน ปีงบ 2569'],['+'+Math.round((A69/A68-1)*100)+'%','','ค่าเฉลี่ยต่อเดือน เทียบปีงบ 2568'],[(e69[11]/e69[0]).toFixed(1),'เท่า','ก.ย. 69 เทียบ ต.ค. 68']]);
+bars('evc','evx',EVM,13000,'บาท',2,[0,6,17],[A69,'เฉลี่ย '+fmt(A69)]);
+$('evi').innerHTML=ok([`ครึ่งปีหลัง (เม.ย. ถึง ก.ย. 69) ได้ ${fmt(H2)} บาท มากกว่าครึ่งปีแรก ${Math.round((H2/H1-1)*100)}%`,`ก.ย. 69 รายได้ ${fmt(e69[11])} บาท สูงสุดตั้งแต่เปิดให้บริการ`,'ติดตามรายได้ทุกเดือนควบคู่กับการตรวจความพร้อมของหัวชาร์จ สอดคล้องกับโครงการขยายสถานีชาร์จอีก 2 ชุดที่ต่อเนื่องไปปีงบ 2570'])+`<p class="imp">ผลลัพธ์: <mark class="hl">รายได้ EV ต่อเดือนโตขึ้นต่อเนื่อง ปีงบ 2569 เฉลี่ยสูงกว่าปีแรก ${Math.round((A69/A68-1)*100)}%</mark></p>`;
+/* RSP building grid electricity (PEA bills): [yy,m,kWh,baht,peak kW] */
+const RS=[[68,3,98014.31],[68,4,101124.50],[68,5,119342.66],[68,6,128457.23],[68,7,141605.00],[68,8,129772.56],[68,9,127115.55,597741.23,629.61],
+ [68,10,122189.91],[68,11,108712.42,499287.75,521.82],[68,12,96190.04,437485.25,457.79],[69,1,80285.76,355691.01,378.51],[69,2,90779.09,415105.91,473.82],[69,3,93068.36,421368.15,478.76],[69,4,104926.43,476635.89,537.53],[69,5,126184.77,590567.97,701.93],[69,6,127111.54,580535.23,558.00],[69,7,131702.97,598189.92,588.83]];
+const billed=RS.filter(r=>r[3]),UC=sum(billed.map(r=>r[3]))/sum(billed.map(r=>r[2]));
+const r69=RS.filter(([y,m])=>fyOf(y,m)===69),K69=sum(r69.map(r=>r[2]));
+const mj=(y)=>sum(RS.filter(r=>r[0]===y&&r[1]>=3&&r[1]<=7).map(r=>r[2])),YoY=mj(69)/mj(68)-1;
+const pk=billed.reduce((a,r)=>r[4]>a[4]?r:a),lo=r69.reduce((a,r)=>r[2]<a[2]?r:a),hi=r69.reduce((a,r)=>r[2]>a[2]?r:a);
+kp('rsk',[[fmt(K69),'kWh','ใช้ไฟ ต.ค. 68 ถึง ก.ค. 69 (10 เดือน)'],[UC.toFixed(2),'บาท/หน่วย','ต้นทุนเฉลี่ยจากบิล 10 เดือน'],[(YoY*100).toFixed(1)+'%','','มี.ค. ถึง ก.ค. เทียบปีก่อน'],[fmt(pk[4],0),'kW','Peak Demand สูงสุด ('+MTH[pk[1]-1]+' '+pk[0]+')']]);
+bars('rsc','rsx',RS.map(([y,m,k,b,p])=>[y,m,k,b?`<br>ค่าไฟ ${fmt(b,2)} บาท<br>Peak ${fmt(p,2)} kW`:'']),150000,'kWh',0,[4,RS.indexOf(lo),RS.length-1]);
+$('rsi').innerHTML=ok([`การใช้ไฟมีฤดูกาลชัดเจน ต่ำสุด ${MTH[lo[1]-1]} ${lo[0]} (${fmt(lo[2])} kWh) และสูงขึ้นช่วงหน้าร้อน ${MTH[hi[1]-1]} ${hi[0]} สูงกว่าเดือนต่ำสุด ${(hi[2]/lo[2]).toFixed(1)} เท่า`,`ช่วง มี.ค. ถึง ก.ค. 69 ใช้ไฟ ${fmt(mj(69))} kWh ใกล้เคียงปีก่อน (${(YoY*100).toFixed(1)}%)`,`ต้นทุนต่อหน่วยคงที่ราว ${UC.toFixed(2)} บาท ค่าไฟต่อเดือนจึงแปรตามหน่วยที่ใช้และ Peak Demand`,'ใช้ข้อมูลนี้ติดตามการใช้ไฟรายเดือนในงาน PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB'])+`<p class="imp">ผลลัพธ์: <mark class="hl">หน้าร้อนปีนี้ใช้ไฟใกล้เคียงปีก่อน และรู้ต้นทุนไฟฟ้าต่อหน่วยของอาคาร</mark></p>`;
 /* year highlight in nav */
 const yl=[...document.querySelectorAll('#ylinks a')];
 const yo=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;yl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
