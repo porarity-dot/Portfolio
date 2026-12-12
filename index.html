@@ -476,6 +476,30 @@ section[hidden]{display:none!important}
 .krg em{display:inline-block;font-style:normal;font-size:12px;font-weight:700;color:#ddd;background:var(--card2);border-radius:999px;padding:3px 10px;margin-bottom:12px}
 .krg b{font-size:clamp(38px,4.2vw,60px)!important}
 .kr h2.krt{font-size:clamp(28px,3.4vw,44px);font-weight:900;color:#fff;text-align:center;letter-spacing:0;margin:0 0 32px;text-transform:none}.kr h2.krt small{display:block;font-size:14px;font-weight:400;color:var(--mute);margin-top:8px;letter-spacing:.05em}
+.rc .rib{display:grid;place-items:center;width:88px;height:88px;border-radius:22px;background:radial-gradient(circle at 30% 25%,rgba(253,111,0,.28),rgba(253,111,0,.08));border:1px solid rgba(253,111,0,.4);color:var(--or)}
+.rc .rib svg{width:54px;height:54px}
+.rc .top{align-items:flex-start;margin-bottom:12px}
+.rc:hover .rib{background:radial-gradient(circle at 30% 25%,rgba(253,111,0,.4),rgba(253,111,0,.12))}
+/* key results as charts */
+.krc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.kc{background:var(--card);border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column}
+.kcw{grid-column:1/-1}
+.kc h3{font-size:16px;margin:0 0 16px;color:#fff}.kc h3 small{font-size:12px;color:var(--mute);font-weight:400;margin-left:6px}
+.kv{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:6px 16px;align-items:center}
+.kv .l{font-size:14px;color:#ddd;line-height:1.3}.kv .l small{display:block;font-size:12px;color:var(--mute)}
+.kv .t{position:relative;height:26px;display:flex;align-items:center;gap:10px}
+.kv .t i{display:block;height:100%;min-width:4px;border-radius:0 4px 4px 0;background:var(--or)}
+.kv .t b{font-size:clamp(18px,1.8vw,24px);font-weight:900;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kb{display:flex;align-items:flex-end;gap:14px;height:150px;border-bottom:1px solid var(--line);padding-top:24px}
+.kb>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
+.kb i{display:block;width:100%;max-width:64px;border-radius:4px 4px 0 0;background:#6e6e6e;position:relative}
+.kb .o i{background:var(--or)}
+.kb i span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:4px;font-style:normal;font-size:13px;font-weight:700;color:#fff;white-space:nowrap}
+.kb em{position:absolute;top:100%;padding-top:6px;font-style:normal;font-size:12px;color:var(--mute);white-space:nowrap}
+.kb.k5{gap:8px}
+.kd{margin:30px 0 0;font-size:13px;color:#cfcfcf}.kd b{color:var(--or);font-size:22px;font-weight:900;margin-right:4px;font-variant-numeric:tabular-nums}
+@media(max-width:1100px){.krc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.krc{grid-template-columns:1fr}.kv{grid-template-columns:1fr}.kv .l{margin-top:6px}}
 </style>
 </head>
 <body>
@@ -502,15 +526,12 @@ section[hidden]{display:none!important}
 <section class="kr" aria-label="ผลลัพธ์สำคัญ">
   <div class="wrap">
     <h2 class="krt">ผลลัพธ์สำคัญตลอด <span class="shine">5 ปีงบ</span><small>ปีงบประมาณ 2565 ถึง 2569</small></h2>
-    <div class="krg">
-      <div class="beam"><em>ปีงบ 65 → 68</em><b class="tick">24.64</b><small>ล้านบาท</small><span>Solar Rooftop 603.84 kWp จากข้อเสนอที่เขียนเอง สู่ส่งมอบ 100% ล่าช้า 0 วัน</span></div>
-      <div><em>ปีงบ 67</em><b class="tick">150</b><small>ล้านบาท (ประมาณ)</small><span>โรงงานผลิตรากฟันเทียม กรรมการจัดซื้อจัดจ้างและผู้ควบคุมงาน</span></div>
-      <div><em>ปีงบ 68</em><b class="tick">3.88</b><small>ล้านบาท</small><span>ค่าไฟ NSP ที่ลดลงทั้งปี เทียบปีก่อน</span></div>
-      <div><em>ปีงบ 69</em><b class="tick">76,457</b><small>บาท</small><span>รายได้สถานีชาร์จ EV ทั้งปี เฉลี่ยต่อเดือนสูงขึ้น 38%</span></div>
-      <div><em>ปีงบ 69</em><b class="tick">-17.4%</b><small>kWh</small><span>การใช้ไฟฟ้าโรงงาน FoodFabr ช่วง ก.พ. ถึง เม.ย. เทียบปีก่อน</span></div>
-      <div><em>ปีงบ 69</em><b class="tick">491</b><small>ล้านบาท</small><span>ตรวจแบบและตรวจงานก่อสร้างอาคาร RSP BCG</span></div>
-      <div><em>ปีงบ 69</em><b class="tick">4.88</b><small>ล้านบาท</small><span>ข้อเสนอโซลาร์ อบต.แก่งคอย ได้รับอนุมัติ</span></div>
-      <div><em>2022 → 2026</em><b class="tick">9 → 26</b><small>งาน</small><span>จำนวนงานที่รับผิดชอบต่อปี เพิ่มเกือบ 3 เท่า</span></div>
+    <div class="krc">
+      <div class="kc kcw beam"><h3>มูลค่าโครงการที่รับผิดชอบ <small>ล้านบาท</small></h3><div id="krv"></div></div>
+      <div class="kc"><h3>ค่าไฟ NSP ทั้งปี <small>ล้านบาท</small></h3><div class="kb" id="kr1"></div><p class="kd"><b>-3.88</b> ล้านบาท · ปีงบ 68</p></div>
+      <div class="kc"><h3>รายได้ EV เฉลี่ยต่อเดือน <small>บาท</small></h3><div class="kb" id="kr2"></div><p class="kd"><b>+38%</b> · รวมปีงบ 69 76,457 บาท</p></div>
+      <div class="kc"><h3>ไฟฟ้า FoodFabr <small>kWh · ก.พ. ถึง เม.ย.</small></h3><div class="kb" id="kr3"></div><p class="kd"><b>-17.4%</b> · Rotation ปีงบ 69</p></div>
+      <div class="kc"><h3>จำนวนงานที่รับผิดชอบต่อปี <small>งาน</small></h3><div class="kb k5" id="kr4"></div><p class="kd"><b>9 → 26</b> · เกือบ 3 เท่า</p></div>
     </div>
   <div class="mq" aria-hidden="true"><div class="mqt" id="mqt"></div></div>
 </section>
@@ -757,7 +778,17 @@ $('stats').innerHTML=[['5 ปี','ที่ STeP ตั้งแต่ 1 ธ.�
 
 /* 01 roles */
 const all=[...P.map(p=>({s:p.s,rk:p.rk,op:0})),...OPS.map(o=>({s:o.s,rk:o.rk,op:1}))];
-$('rolesg').innerHTML=Object.entries(ROLE).map(([k,[t,d,ic]])=>{const w=all.filter(x=>x.rk.includes(k));return `<div class="rc"><div class="top">${ico(ic)}<span class="n num">${w.length}<small>งาน</small></span></div><h3>${t}</h3><p>${d}</p><div class="tags">${w.map(x=>`<span class="${x.op?'op':''}">${esc(x.s)}</span>`).join('')}</div></div>`}).join('');
+/* large role pictograms: recognisable at a glance */
+const RICON={
+ lead:'<circle cx="8" cy="6.5" r="3"/><path d="M2.5 21v-2.5a5.5 5.5 0 0 1 11 0V21"/><path d="M17 21V3"/><path d="M17 3.5h4.5l-1.5 2.5 1.5 2.5H17"/>',
+ design:'<rect x="2.5" y="3" width="19" height="18" rx="2"/><circle cx="12" cy="7.5" r="1.4"/><path d="M12 9 8.2 18M12 9l3.8 9M9.4 15h5.2"/>',
+ sup:'<path d="M2 18.5h20"/><path d="M4 18.5V16a8 8 0 0 1 16 0v2.5"/><path d="M10 8.3V5.5h4v2.8"/><path d="M8.2 9.6 9 15M15.8 9.6 15 15"/>',
+ check:'<path d="M9 3.5h6v3H9z"/><path d="M15 5h2a2 2 0 0 1 2 2v4M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.5"/><path d="m8.5 12.5 2 2 3.5-4"/><circle cx="17" cy="17" r="3"/><path d="m19.2 19.2 2.3 2.3"/>',
+ coord:'<circle cx="12" cy="5" r="2.5"/><circle cx="4.5" cy="17.5" r="2.5"/><circle cx="19.5" cy="17.5" r="2.5"/><path d="M10.7 7.2 5.8 15.3M13.3 7.2l4.9 8.1M7 17.5h10"/>',
+ data:'<path d="M3 3v18h18"/><path d="M7 17v-4M11 17v-7M15 17v-3"/><circle cx="17" cy="7" r="3"/><path d="m19.2 9.2 2.3 2.3"/>'
+};
+const rico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${RICON[k]}</svg>`;
+$('rolesg').innerHTML=Object.entries(ROLE).map(([k,[t,d,ic]])=>{const w=all.filter(x=>x.rk.includes(k));return `<div class="rc"><div class="top"><span class="rib">${rico(k)}</span><span class="n num">${w.length}<small>งาน</small></span></div><h3>${t}</h3><p>${d}</p><div class="tags">${w.map(x=>`<span class="${x.op?'op':''}">${esc(x.s)}</span>`).join('')}</div></div>`}).join('');
 
 /* 02 rotation */
 $('facImg').src=img(5,1);
@@ -962,6 +993,14 @@ $('p68').innerHTML=[
 ].map(([i,h,l,g])=>`<div class="ra">${ico(i)}<h3>${h}</h3>${ok(l)}${g?`<div class="th"><button type="button" data-g="68" data-i="${g}" aria-label="ดูภาพอาคาร" style="width:132px"><img src="${img(68,g)}" alt="" loading="lazy"></button></div>`:''}</div>`).join('');
 $('c68').innerHTML=['PV cell ปีงบ 67','EV Charger','วิเคราะห์ค่าไฟฟ้า Client (RSP)','โรงเก็บของ Plasma','Renovate A5','การตรวจสอบ สตง.','Proposal อบต.แก่งคอย'].map(x=>`<span>${x}</span>`).join('');
 $('gal68').innerHTML=gal(68,6);
+/* key results charts */
+const KV=[['ก่อสร้างอาคาร RSP BCG','ปีงบ 69 · ตรวจแบบและตรวจงาน',491],['โรงงานผลิตรากฟันเทียม','ปีงบ 67 · ประมาณ',150],['Solar Rooftop 603.84 kWp','ปีงบ 65 → 68 · ส่งมอบ 100% ล่าช้า 0 วัน',24.64],['เครื่องจักร FoodFabr','ปีงบ 69',16.5],['โซลาร์ อบต.แก่งคอย','ปีงบ 69 · ได้รับอนุมัติ',4.88],['Solar Carport อาคาร CIMO','ปีงบ 69 · ศึกษาและออกแบบ',1.6]];
+$('krv').innerHTML=`<div class="kv">${KV.map(([n,s,v])=>`<div class="l">${n}<small>${s}</small></div><div class="t"><i style="width:${Math.max(v/491*82,0.6)}%"></i><b>${v.toLocaleString('en-US')}</b></div>`).join('')}</div>`;
+const kb=(id,rows,max)=>$(id).innerHTML=rows.map(([l,v,t,o])=>`<div class="${o?'o':''}"><i style="height:${v/max*100}%"><span>${t}</span></i><em>${l}</em></div>`).join('');
+kb('kr1',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.430,'5.43',1]],9.311);
+kb('kr2',[['ปีงบ 68',4604,'4,604'],['ปีงบ 69',6371,'6,371',1]],6371);
+kb('kr3',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],55384);
+kb('kr4',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',16,'16*'],['69',26,'26',1]],26);
 /* operation analysis (FY69 results) */
 const fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const MTH=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
@@ -1033,7 +1072,7 @@ document.getElementById('mqt').innerHTML=(h=>h+h)(window.TLN.map(([c,n])=>`<span
 const tick=el=>{const t=el.textContent;const m=t.match(/-?\d[\d,]*(\.\d+)?/);if(!m||rm)return;const raw=m[0],v=parseFloat(raw.replace(/,/g,'')),dec=(m[1]||'').length?m[1].length-1:0,com=raw.includes(',');const pre=t.slice(0,m.index),post=t.slice(m.index+raw.length);const f=x=>{let s=Math.abs(x).toFixed(dec);if(com)s=Number(s).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});return (x<0||raw.startsWith('-')?'-':'')+s};const t0=performance.now(),D=1600;el.textContent=pre+f(0)+post;const st=n=>{const p=Math.min(1,(n-t0)/D),e=1-Math.pow(1-p,4);el.textContent=pre+f(v*e)+post;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
 const T=$q('.yk b,.y4 b,.jc .big,.jn .big,.krg b,.stats b,.kpi b,.rc .n,.fm .big b,.pc dd,.mr span,.zl b').filter(e=>/\d/.test(e.textContent));
 T.forEach(e=>{const n=e.firstChild;if(e.classList.contains('n'))e.dataset.only=1});
-const FX='.jc,.ch,.y4>div,.gr2>div,.past .cd,.past .sk>div,.ra,.yc,.hd,.rc,.flow li,.kpi>div,.ba>div,.pcd,.mc,.dj li,.ra,.fr,.sv,.pc,.eimg figure,.krg>div,.quote,.fac,.gw';
+const FX='.jc,.ch,.y4>div,.kc,.gr2>div,.past .cd,.past .sk>div,.ra,.yc,.hd,.rc,.flow li,.kpi>div,.ba>div,.pcd,.mc,.dj li,.ra,.fr,.sv,.pc,.eimg figure,.krg>div,.quote,.fac,.gw';
 $q(FX).forEach(e=>{e.classList.add('fx');e.style.setProperty('--i',[...e.parentElement.children].indexOf(e)%6)});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const e=x.target;io.unobserve(e);
  if(e.classList.contains('fx'))e.classList.add('on');
