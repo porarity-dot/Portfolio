@@ -194,7 +194,7 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 .quote{text-align:center;font-size:clamp(20px,2.4vw,30px);font-weight:700;margin:64px auto 0;max-width:30ch;text-wrap:balance}
 .quote span{color:var(--or)}
 .gw{overflow-x:auto;background:var(--card);border-radius:12px;padding:20px 24px}
-.gt{min-width:860px;display:grid;grid-template-columns:200px 1fr;row-gap:6px;align-items:center}
+.gt{min-width:900px;display:grid;grid-template-columns:260px 1fr;row-gap:6px;align-items:center}
 .gm{display:grid;grid-template-columns:repeat(12,1fr);font-size:13px;color:var(--mute);text-align:center;position:relative;padding-top:22px;border-bottom:1px solid var(--line);padding-bottom:6px}
 .gm .yr{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:3fr 9fr;font-weight:700;color:#ddd;text-align:left}
 .gm .yr span+span{border-left:1px solid var(--line);padding-left:6px}
@@ -206,11 +206,15 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 .bar{position:absolute;top:5px;bottom:5px;border-radius:6px;background:var(--or);display:flex;align-items:center;overflow:hidden}
 .bar span{font-size:12px;color:#fff;padding:0 10px;white-space:nowrap;font-weight:600}
 .bar.op{background:#7a3700}
+.bar.wip{background:repeating-linear-gradient(135deg,var(--or) 0 10px,#e06200 10px 20px)}
+.bar.hold{background:none;border:1.5px dashed #6a6a6a}.bar.hold span{color:var(--mute)}
+.lg .b4{background:repeating-linear-gradient(135deg,var(--or) 0 4px,#e06200 4px 8px)}
+.bar{min-width:56px}
 .bar.tbd{left:0;right:0;background:none;border:1.5px dashed #5a5a5a}
 .bar.tbd span{color:var(--mute);font-weight:400}
 .lg{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;margin-top:18px;font-size:14px;color:var(--mute)}
 .lg i{display:inline-block;width:22px;height:10px;border-radius:3px;margin-right:8px;vertical-align:middle}
-.lg .b1{background:var(--or)}.lg .b2{background:#7a3700}.lg .b3{border:1.5px dashed #5a5a5a}
+.lg .b1{background:var(--or)}.lg .b2{background:#7a3700}.lg .b3{border:1.5px dashed #6a6a6a}
 .goal{background:var(--card2);border-left:3px solid var(--or);padding:10px 14px;border-radius:4px;font-size:15px;color:#ddd;margin:10px 0}
 .goal b{display:block;font-size:13px;color:var(--or);font-weight:700}
 .rh{display:block;font-size:13px;color:var(--or);margin-top:4px}
@@ -309,9 +313,10 @@ footer .fl{border-top:1px solid var(--line);padding-top:20px;font-size:14px;colo
 </div></section>
 
 <section class="sec alt" id="timeline"><div class="wrap">
-  <div class="hd"><span class="no">03</span><h2>Timeline งานทั้งหมด</h2><p>ทุกงานโปรเจคและงาน Operation ตลอดปีงบประมาณ 2569</p></div>
+  <div class="hd"><span class="no">03</span><h2>Timeline งานทั้งหมด</h2><p>ทุกโครงการที่ได้รับมอบหมายในแผน KR ปีงบ 2569 ของทีม IQI พร้อมบทบาทและสัดส่วนเวลาที่ลงในแต่ละงาน</p></div>
   <div class="gw" tabindex="0" role="region" aria-label="Timeline งานทั้งปี เลื่อนซ้ายขวาได้"><div class="gt" id="gantt"></div></div>
-  <div class="lg"><span><i class="b1"></i>ช่วงเวลาทำงาน</span><span><i class="b2"></i>ดูแลต่อเนื่องทั้งปี</span><span><i class="b3"></i>รอระบุเดือนเริ่มและจบ</span></div>
+  <div class="lg"><span><i class="b1"></i>เสร็จ</span><span><i class="b4"></i>กำลังทำ</span><span><i class="b3"></i>พักไว้</span><span><i class="b2"></i>Operation ทั้งปี</span></div>
+  <p class="note" id="tlSum"></p>
 </div></section>
 
 <section class="sec" id="results"><div class="wrap">
@@ -449,13 +454,34 @@ const AREAS=[
 ];
 $('areas').innerHTML=AREAS.map(([i,h,p,l])=>`<div class="ra">${ico(i)}<h3>${h}</h3><p>${p}</p><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 
-/* 03 timeline */
+/* 03 timeline: from IQI KR sheet FY2569, Project (80%), JW rows; month idx 0 = ต.ค. 68 */
 const MO=['ต.ค.','พ.ย.','ธ.ค.','ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.'];
-const bar=(tl,on,dur,cls)=>tl?`<div class="bar ${cls||''}" style="left:${tl[0]/12*100}%;width:${(tl[1]-tl[0]+1)/12*100}%"><span>${esc(dur)}${on&&dur!=='ต่อเนื่อง'?' · ต่อเนื่อง →':on?' →':''}</span></div>`:`<div class="bar tbd"><span>${esc(dur)} · รอระบุเดือน</span></div>`;
+// [code, name, role, share %, status, start, end, note]
+const TL=[
+ ['RSP BCG-01','ออกแบบและ QS อาคาร RSP BCG','Staff ENG',15,'DONE',0,1],
+ ['NEXTATE-01','Nextate Safety Application','PM',100,'WIP',0,11],
+ ['RSP BCG-02','จัดซื้อจัดจ้างอาคาร RSP BCG','Staff ENG',5,'DONE',1,7],
+ ['Synchotron-01','ศึกษาความเหมาะสม CMU Synchrotron Center','Staff ENG',10,'HOLD',3,3],
+ ['FF-01 ถึง 03','ลดการใช้พลังงานโรงงาน FoodFabr','PM',100,'WIP',3,8],
+ ['FF-04','FoodFabr CFO','PM',100,'WIP',3,8],
+ ['FF-05','ติดตั้งเครื่องจักร 16.5 ล้านบาท FoodFabr','Staff ENG',50,'DONE',3,5],
+ ['GSTAR-02','ออกแบบปรับปรุงห้องปฏิบัติการ GiSTAR','PM',100,'DONE',3,5],
+ ['GSTAR-03','ปรับปรุงห้องปฏิบัติการ GiSTAR','PM',50,'DONE',3,8],
+ ['GSTAR-01','จัดซื้อวัสดุฟอกอากาศ','PM',50,'DONE',4,4],
+ ['Student Training-01','ฝึกประสบการณ์นักศึกษา','Support',17,'DONE',5,10],
+ ['RSP BCG-03','ก่อสร้างอาคาร RSP BCG','Staff ENG',15,'WIP',8,11,'ถึง เม.ย. 2572'],
+ ['EE-04','PM ระบบไฟฟ้าอาคาร RSP','PM',70,'DONE',10,10],
+ ['EE-03','พัฒนาศักยภาพพลังงานไฟฟ้าอาคาร CIMO','PM',100,'HOLD',10,10],
+ ['RSP BCG-04','พิธีวางศิลาฤกษ์','Staff Gen.',13,'WIP',11,11],
+ ['EE CHARGER-03','ติดตั้งที่ชาร์จรถไฟฟ้า 2 หัว','PM',50,'WIP',11,11,'ต่อปีงบ 2570']
+];
+const ST={DONE:'เสร็จ',WIP:'กำลังทำ',HOLD:'พักไว้'};
+const bar=(a,b,cls,lab)=>`<div class="bar ${cls}" style="left:${a/12*100}%;width:${(b-a+1)/12*100}%"><span>${esc(lab)}</span></div>`;
 const row=(lab,sub,b)=>`<div class="gl2"><b>${esc(lab)}</b><small>${esc(sub)}</small></div><div class="tr">${b}</div>`;
 $('gantt').innerHTML=`<div class="gh"></div><div class="gm"><div class="yr"><span>2568</span><span>2569</span></div>${MO.map(m=>`<span>${m}</span>`).join('')}</div>`+
- `<div class="gg">งานโปรเจค · ${P.length} งาน</div>`+P.map(p=>row(p.s,cats[p.k],bar(p.tl,p.on,p.dur))).join('')+
- `<div class="gg">งาน Operation · ${OPS.length} งาน</div>`+OPS.map(o=>row(o.s,'ตรวจสอบ'+o.f,bar([0,11],0,o.f==='รายวัน'?'ทุกวัน ทั้งปี':'รายปี ทั้งปี','op'))).join('');
+ `<div class="gg">งานโปรเจค · ${TL.length} รายการ ตามแผน KR ของทีม IQI</div>`+TL.map(([c,n,r,p,st,a,b,nt])=>row(n,`${c} · ${r} ${p}%${nt?' · '+nt:''}`,bar(a,b,st.toLowerCase(),ST[st]))).join('')+
+ `<div class="gg">งาน Operation · ${OPS.length} งาน</div>`+OPS.map(o=>row(o.s,'ตรวจสอบ'+o.f,bar(0,11,'op',o.f==='รายวัน'?'ทุกวัน ทั้งปี':'รายปี ทั้งปี'))).join('');
+$('tlSum').textContent=`เป็น PM ${TL.filter(t=>t[2]==='PM').length} รายการ · เสร็จแล้ว ${TL.filter(t=>t[4]==='DONE').length} · กำลังทำ ${TL.filter(t=>t[4]==='WIP').length} · พักไว้ ${TL.filter(t=>t[4]==='HOLD').length}`;
 
 /* 04 results */
 kpis('kpi',[
