@@ -415,19 +415,24 @@ mark.hl.on{background-size:100% 42%}
 .opa .ok{margin-top:18px}
 @media(max-width:780px){.okp{grid-template-columns:1fr 1fr}}
 .gc .g.na{border:1px dashed #555;border-bottom:0;border-radius:6px 6px 0 0;align-items:center;color:var(--mute);font-size:12px;margin:30% 8px 0}
+/* year switcher */
+.nlk{text-decoration:none;font-size:15px;color:#ddd;margin-left:auto}.nlk:hover{color:var(--or)}
+.ysel{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:999px;padding:4px}
+.ysel span{font-size:13px;color:var(--mute);padding:0 8px 0 12px}
+.ysel button{min-height:36px;padding:4px 16px;border:0;border-radius:999px;background:none;color:#ddd;font:inherit;font-size:15px;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums}
+.ysel button:hover{color:#fff;background:var(--card2)}
+.ysel button[aria-pressed="true"]{background:var(--or);color:#fff}
+.ysel button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ypg{padding:24px 0 72px}.ypg .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+section[hidden]{display:none!important}
+@media(max-width:600px){nav .wrap{gap:8px 12px;min-height:60px;padding-top:8px;padding-bottom:8px}.nlk{display:none}.ysel{margin-left:0;width:100%;justify-content:space-between}.ysel span{display:none}.ysel button{flex:1;padding:4px 6px}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top">JIRAWAT</a>
-  <div class="links" id="ylinks">
-    <a href="#journey">ภาพรวม</a>
-    <a href="#y66">ปีงบ 2566</a>
-    <a href="#y67">2567</a>
-    <a href="#y68">2568</a>
-    <a href="#y69">2569</a>
-  </div>
-  <a class="btn" href="#y69">ปีล่าสุด</a>
+  <a class="nlk" href="#journey">ภาพรวม</a>
+  <div class="ysel" id="ysel" role="group" aria-label="เลือกปีงบประมาณ"><span>ปีงบ</span><button type="button" data-y="69" aria-pressed="true">2569</button><button type="button" data-y="68" aria-pressed="false">2568</button><button type="button" data-y="67" aria-pressed="false">2567</button><button type="button" data-y="66" aria-pressed="false">2566</button></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -465,61 +470,17 @@ mark.hl.on{background-size:100% 42%}
   </div>
 </div></section>
 
-<section class="sec alt past" id="y66"><div class="wrap">
-  <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2566</div><div><div class="k">ปีแรกที่ STeP</div><h2>เรียนรู้ระบบอาคาร และเริ่มโครงการพลังงาน</h2><p>สรุปจากการประเมิน 9 เดือนแรกในตำแหน่งวิศวกร ฝ่าย Infrastructure and Facility ได้ลงหน้างานจริงตั้งแต่ระบบไฟฟ้า ปรับอากาศ จนถึงงานก่อสร้าง และเขียนข้อเสนอโครงการแรก</p></div></div>
-  <div class="fac beam">
-    <button type="button" class="fph" data-g="66" data-i="11" aria-label="ดูรูปงานโซลาร์"><img id="y66Img" alt="" loading="lazy"><span>Challenge: Project Solar Cell</span></button>
-    <div class="fbody">
-      <span class="k">Challenge · ข้อเสนอโครงการสำหรับงบประมาณปี 2567</span>
-      <h3>เขียน Proposal โครงการ Solar Cell อาคารอำนวยการ</h3>
-      <p>ศึกษาการใช้ไฟฟ้าของอาคาร เทียบข้อเสนอ Solar PPA จากผู้ให้บริการ 3 ราย แล้ว<mark class="hl">เขียนข้อเสนอและ Executive Summary</mark> จนโครงการได้งบประมาณ และกลายเป็นโครงการ PV cell 24.64 ล้านบาทในปีถัดไป</p>
-      <div class="yk"><div><b class="tick">25M</b><span>เงินลงทุน แผง Inverter และโครงสร้าง</span></div><div><b class="tick">534 kW</b><span>กำลังผลิตสูงสุด</span></div><div><b class="tick">49%</b><span>ของไฟฟ้าที่อาคารใช้ต่อปี (ข้อมูลปี 2564)</span></div><div><b class="tick">ปีที่ 9</b><span>จุดคุ้มทุน</span></div></div>
-    </div>
-  </div>
-  <h3 class="gl">ความท้าทายและผลงานในปีแรก</h3>
-  <div class="grid" id="g66"></div>
-  <div class="sk" style="margin-top:24px" id="x66"></div>
-  <h3 class="gl">ทักษะที่ได้จากการทำงาน</h3>
-  <div class="skc" id="s66"></div>
-  <div class="gal" id="gal66"></div>
-</div></section>
-
-<section class="sec past" id="y67"><div class="wrap">
-  <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2567</div><div><div class="k">Summary 2024</div><h2>รับผิดชอบโครงการใหญ่ ตั้งแต่ TOR ถึงหน้างาน</h2><p>ปีที่งานดำเนินโครงการและที่ปรึกษาเพิ่มขึ้นชัดเจน ดูแลโครงการโซลาร์ 24.64 ล้านบาท โรงงานรากฟันเทียมประมาณ 150 ล้านบาท และโรงงานต้นแบบ MATFABR</p></div></div>
-  <div class="feat" id="f67"></div>
-  <h3 class="gl">โครงการอื่นในปีงบ 2567</h3>
-  <div class="grid" id="g67"></div>
-</div></section>
-
-<section class="sec alt past" id="y68"><div class="wrap">
-  <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2568</div><div><div class="k">JW Services 2025</div><h2>ส่งมอบงาน สร้างรายได้ และลดค่าไฟ</h2><p>โครงการโซลาร์และสถานีชาร์จรถไฟฟ้าติดตั้งเสร็จ 100% ไม่ล่าช้าแม้แต่วันเดียว แล้วต่อด้วยการดูแลระบบทุกสัปดาห์ เดือน และปี</p></div></div>
-  <div class="y4"><div class="beam"><b class="tick">3,881,432</b><small>บาท</small><span>ลดค่าใช้จ่ายค่าไฟฟ้าอาคาร RSP North</span></div><div><b class="tick">23,022.50</b><small>บาท</small><span>รายได้จากสถานี EV Charger เม.ย. ถึง ส.ค. 68</span></div><div><b class="tick">8</b><span>โครงการสำเร็จ</span></div><div><b class="tick">3</b><span>Proposal ที่เสนอ</span></div></div>
-  <div class="pbi" style="margin-top:20px">
-    <div class="pcd"><h4>ค่าไฟฟ้า NSP รวมทั้งปี (บาท)</h4><div class="hb"><span>2567</span><i style="width:100%"></i><b class="num">9,311,255</b></div><div class="hb"><span>2568</span><i class="o" style="width:58.3%"></i><b class="num">5,429,822</b></div><p class="src">ลดลง 3,881,432.45 บาท</p></div>
-    <div class="pcd"><h4>รายได้สถานี EV Charger รายเดือน (บาท)</h4><div class="hbv" id="ev"></div><div class="hbx"><span>เม.ย. 68</span><span>พ.ค. 68</span><span>มิ.ย. 68</span><span>ก.ค. 68</span><span>ส.ค. 68</span></div><p class="src">รวม 23,022.50 บาท · เฉลี่ย 4,604 บาท/เดือน ในเดือนแรกที่เปิดให้บริการ</p></div>
-  </div>
-  <h3 class="gl">โครงการที่ส่งมอบ</h3>
-  <div class="feat" id="f68"></div>
-  <h3 class="gl">งาน Operation ประจำ ทุกสัปดาห์ เดือน และปี</h3>
-  <div class="ra3" id="o68"></div>
-  <h3 class="gl">งานที่กำลังดำเนินการและข้อเสนอใหม่</h3>
-  <div class="ra3" id="p68"></div>
-  <h3 class="gl">โครงการที่สำเร็จในปีงบ 2568</h3>
-  <div class="cl" id="c68"></div>
-  <div class="gal" id="gal68"></div>
-</div></section>
-
-<section class="chap" id="y69"><div class="wrap">
+<section data-y="69" class="chap" id="y69"><div class="wrap">
   <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2569</div><div><div class="k">ปีล่าสุด · 1 ต.ค. 2568 ถึง 30 ก.ย. 2569</div><h2>จากอาคาร สู่โรงงาน <span class="shine">ต่อยอดเป็นผลลัพธ์</span></h2><p>สัดส่วนงาน STeP : มช. = 90 : 10 · ปีที่ได้ Rotation ไปทำงานในโรงงาน และนำประสบการณ์จากอาคารไปสร้างผลลัพธ์ที่วัดได้</p>
   <div class="sub"><a href="#roles">01 บทบาทหน้าที่</a><a href="#rotation">02 Rotation</a><a href="#timeline">03 Timeline</a><a href="#results">04 เป้าหมายและผลลัพธ์</a></div></div></div>
 </div></section>
 
-<section class="sec alt" id="roles"><div class="wrap">
+<section data-y="69" class="sec alt" id="roles"><div class="wrap">
   <div class="hd"><span class="no">2569 · 01</span><h2>บทบาทหน้าที่</h2><p>ปีนี้รับหลายบทบาทตามความต้องการของแต่ละงาน ตั้งแต่วางแผน ออกแบบ ควบคุมงาน จนถึงตรวจรับ</p></div>
   <div class="roles" id="rolesg"></div>
 </div></section>
 
-<section class="sec" id="rotation"><div class="wrap">
+<section data-y="69" class="sec" id="rotation"><div class="wrap">
   <div class="hd"><span class="no">2569 · 02</span><h2>Rotation คือ<span class="shine">โอกาส</span></h2><p>การหมุนเวียนไปทำงานที่โรงงาน ทำให้ได้ใช้ความรู้วิศวกรรมอาคารกับเครื่องจักรจริง และสร้างผลลัพธ์ที่วัดได้ให้โรงงาน</p></div>
   <div class="fac beam">
     <button type="button" class="fph" data-g="5" data-i="1" aria-label="ดูรูปงานโรงงาน FoodFabr"><img id="facImg" alt="" loading="lazy"><span>โรงงาน FoodFabr</span></button>
@@ -565,14 +526,14 @@ mark.hl.on{background-size:100% 42%}
   <p class="quote">Rotation ไม่ใช่การเริ่มต้นใหม่ <span class="shine">แต่คือการต่อยอด</span> ความรู้จากที่หนึ่งไปสร้างผลลัพธ์อีกที่หนึ่ง</p>
 </div></section>
 
-<section class="sec alt" id="timeline"><div class="wrap">
+<section data-y="69" class="sec alt" id="timeline"><div class="wrap">
   <div class="hd"><span class="no">2569 · 03</span><h2>Timeline งานทั้งปี</h2><p>ทุกโครงการที่ได้รับมอบหมายในแผน KR ปีงบ 2569 ของทีม IQI ตั้งแต่เริ่มจนถึงสถานะล่าสุด</p></div>
   <div class="gw" tabindex="0" role="region" aria-label="Timeline งานทั้งปี เลื่อนซ้ายขวาได้"><div class="gt" id="gantt"></div></div>
   <div class="lg"><span><i class="b1"></i>เสร็จ</span><span><i class="b4"></i>กำลังทำ</span><span><i class="b3"></i>พักไว้</span><span><i class="b2"></i>Operation ทั้งปี</span></div>
   <p class="note" id="tlSum"></p>
 </div></section>
 
-<section class="sec" id="results"><div class="wrap">
+<section data-y="69" class="sec" id="results"><div class="wrap">
   <div class="hd"><span class="no">2569 · 04</span><h2>เป้าหมายและผลลัพธ์</h2><p>ทุกงานมีเป้าหมายตั้งแต่เริ่ม และวัดผลจากหลักฐานการทำงานจริง</p></div>
   <div class="kpi" id="kpi"></div>
   <div class="feat" id="feat"></div>
@@ -589,9 +550,55 @@ mark.hl.on{background-size:100% 42%}
   <div class="svc" id="opsg"></div>
 </div></section>
 
+<section data-y="68" class="sec alt past" id="y68"><div class="wrap">
+  <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2568</div><div><div class="k">JW Services 2025</div><h2>ส่งมอบงาน สร้างรายได้ และลดค่าไฟ</h2><p>โครงการโซลาร์และสถานีชาร์จรถไฟฟ้าติดตั้งเสร็จ 100% ไม่ล่าช้าแม้แต่วันเดียว แล้วต่อด้วยการดูแลระบบทุกสัปดาห์ เดือน และปี</p></div></div>
+  <div class="y4"><div class="beam"><b class="tick">3,881,432</b><small>บาท</small><span>ลดค่าใช้จ่ายค่าไฟฟ้าอาคาร RSP North</span></div><div><b class="tick">23,022.50</b><small>บาท</small><span>รายได้จากสถานี EV Charger เม.ย. ถึง ส.ค. 68</span></div><div><b class="tick">8</b><span>โครงการสำเร็จ</span></div><div><b class="tick">3</b><span>Proposal ที่เสนอ</span></div></div>
+  <div class="pbi" style="margin-top:20px">
+    <div class="pcd"><h4>ค่าไฟฟ้า NSP รวมทั้งปี (บาท)</h4><div class="hb"><span>2567</span><i style="width:100%"></i><b class="num">9,311,255</b></div><div class="hb"><span>2568</span><i class="o" style="width:58.3%"></i><b class="num">5,429,822</b></div><p class="src">ลดลง 3,881,432.45 บาท</p></div>
+    <div class="pcd"><h4>รายได้สถานี EV Charger รายเดือน (บาท)</h4><div class="hbv" id="ev"></div><div class="hbx"><span>เม.ย. 68</span><span>พ.ค. 68</span><span>มิ.ย. 68</span><span>ก.ค. 68</span><span>ส.ค. 68</span></div><p class="src">รวม 23,022.50 บาท · เฉลี่ย 4,604 บาท/เดือน ในเดือนแรกที่เปิดให้บริการ</p></div>
+  </div>
+  <h3 class="gl">โครงการที่ส่งมอบ</h3>
+  <div class="feat" id="f68"></div>
+  <h3 class="gl">งาน Operation ประจำ ทุกสัปดาห์ เดือน และปี</h3>
+  <div class="ra3" id="o68"></div>
+  <h3 class="gl">งานที่กำลังดำเนินการและข้อเสนอใหม่</h3>
+  <div class="ra3" id="p68"></div>
+  <h3 class="gl">โครงการที่สำเร็จในปีงบ 2568</h3>
+  <div class="cl" id="c68"></div>
+  <div class="gal" id="gal68"></div>
+</div></section>
+
+<section data-y="67" class="sec past" id="y67"><div class="wrap">
+  <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2567</div><div><div class="k">Summary 2024</div><h2>รับผิดชอบโครงการใหญ่ ตั้งแต่ TOR ถึงหน้างาน</h2><p>ปีที่งานดำเนินโครงการและที่ปรึกษาเพิ่มขึ้นชัดเจน ดูแลโครงการโซลาร์ 24.64 ล้านบาท โรงงานรากฟันเทียมประมาณ 150 ล้านบาท และโรงงานต้นแบบ MATFABR</p></div></div>
+  <div class="feat" id="f67"></div>
+  <h3 class="gl">โครงการอื่นในปีงบ 2567</h3>
+  <div class="grid" id="g67"></div>
+</div></section>
+
+<section data-y="66" class="sec alt past" id="y66"><div class="wrap">
+  <div class="ch"><div class="yr"><small>ปีงบประมาณ</small>2566</div><div><div class="k">ปีแรกที่ STeP</div><h2>เรียนรู้ระบบอาคาร และเริ่มโครงการพลังงาน</h2><p>สรุปจากการประเมิน 9 เดือนแรกในตำแหน่งวิศวกร ฝ่าย Infrastructure and Facility ได้ลงหน้างานจริงตั้งแต่ระบบไฟฟ้า ปรับอากาศ จนถึงงานก่อสร้าง และเขียนข้อเสนอโครงการแรก</p></div></div>
+  <div class="fac beam">
+    <button type="button" class="fph" data-g="66" data-i="11" aria-label="ดูรูปงานโซลาร์"><img id="y66Img" alt="" loading="lazy"><span>Challenge: Project Solar Cell</span></button>
+    <div class="fbody">
+      <span class="k">Challenge · ข้อเสนอโครงการสำหรับงบประมาณปี 2567</span>
+      <h3>เขียน Proposal โครงการ Solar Cell อาคารอำนวยการ</h3>
+      <p>ศึกษาการใช้ไฟฟ้าของอาคาร เทียบข้อเสนอ Solar PPA จากผู้ให้บริการ 3 ราย แล้ว<mark class="hl">เขียนข้อเสนอและ Executive Summary</mark> จนโครงการได้งบประมาณ และกลายเป็นโครงการ PV cell 24.64 ล้านบาทในปีถัดไป</p>
+      <div class="yk"><div><b class="tick">25M</b><span>เงินลงทุน แผง Inverter และโครงสร้าง</span></div><div><b class="tick">534 kW</b><span>กำลังผลิตสูงสุด</span></div><div><b class="tick">49%</b><span>ของไฟฟ้าที่อาคารใช้ต่อปี (ข้อมูลปี 2564)</span></div><div><b class="tick">ปีที่ 9</b><span>จุดคุ้มทุน</span></div></div>
+    </div>
+  </div>
+  <h3 class="gl">ความท้าทายและผลงานในปีแรก</h3>
+  <div class="grid" id="g66"></div>
+  <div class="sk" style="margin-top:24px" id="x66"></div>
+  <h3 class="gl">ทักษะที่ได้จากการทำงาน</h3>
+  <div class="skc" id="s66"></div>
+  <div class="gal" id="gal66"></div>
+</div></section>
+
+<section class="ypg" id="ypg" aria-label="เลือกปีงบอื่น"><div class="wrap" id="ypgw"></div></section>
+
 <footer><div class="wrap">
   <a class="logo" href="#top">JIRAWAT</a>
-  <div class="links"><a href="#journey">ภาพรวม</a><a href="#y66">ปีงบ 2566</a><a href="#y67">ปีงบ 2567</a><a href="#y68">ปีงบ 2568</a><a href="#y69">ปีงบ 2569</a></div>
+  <div class="links"><a href="#journey">ภาพรวม</a><a href="#y69">ปีงบ 2569</a><a href="#y68">ปีงบ 2568</a><a href="#y67">ปีงบ 2567</a><a href="#y66">ปีงบ 2566</a></div>
   <div class="fl"><span>รวมผลงานที่ STeP ปีงบประมาณ 2566 ถึง 2569 · จิระวัฒน์ เกษจรัล</span><span>สามัญวิศวกร ไฟฟ้ากำลัง สฟก.7340</span></div>
 </div></footer>
 
@@ -792,7 +799,7 @@ $('jy').innerHTML=[
  ['2567','รับผิดชอบโครงการใหญ่','150M','บาท โครงการโรงงานรากฟันเทียม (ประมาณ)',['PV cell 24.64 ล้านบาท ตั้งแต่ TOR ถึงติดตั้ง','กรรมการจัดซื้อจัดจ้างและผู้ควบคุมงาน','ออกแบบระบบไฟฟ้า MATFABR']],
  ['2568','ส่งมอบและสร้างรายได้','3.88M','บาท ค่าไฟ NSP ที่ลดลง',['Solar และ EV Charger เสร็จ 100% ล่าช้า 0 วัน','8 โครงการสำเร็จ 3 Proposal','รายได้ใหม่จาก EV Charger']],
  ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','16 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
-].map(([y,h,b,s,l],i)=>`<a class="jc${i===3?' now beam':''}" href="#y${y.slice(2)}"><span class="yt">ปีงบ ${y}</span><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a>`).join('');
+].reverse().map(([y,h,b,s,l],i)=>`<a class="jc${i===0?' now beam':''}" href="#y${y.slice(2)}"><span class="yt">ปีงบ ${y}</span><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a>`).join('');
 /* 2022-2024 from FY67 summary (Job responsibility); 2025 waiting for RZ's count; 2026 counted from FY69 work on this site */
 const JR=[[5,3,1],[8,9,1],[10,12,3],null,[13,7,6]];
 $('gc').innerHTML=JR.map(r=>r?`<div class="g">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`:'<div class="g na">รอข้อมูล</div>').join('');
@@ -883,11 +890,18 @@ const pk=billed.reduce((a,r)=>r[4]>a[4]?r:a),lo=r69.reduce((a,r)=>r[2]<a[2]?r:a)
 kp('rsk',[[fmt(K69),'kWh','ใช้ไฟ ต.ค. 68 ถึง ก.ค. 69 (10 เดือน)'],[UC.toFixed(2),'บาท/หน่วย','ต้นทุนเฉลี่ยจากบิล 10 เดือน'],[(YoY*100).toFixed(1)+'%','','มี.ค. ถึง ก.ค. เทียบปีก่อน'],[fmt(pk[4],0),'kW','Peak Demand สูงสุด ('+MTH[pk[1]-1]+' '+pk[0]+')']]);
 bars('rsc','rsx',RS.map(([y,m,k,b,p])=>[y,m,k,b?`<br>ค่าไฟ ${fmt(b,2)} บาท<br>Peak ${fmt(p,2)} kW`:'']),150000,'kWh',0,[4,RS.indexOf(lo),RS.length-1]);
 $('rsi').innerHTML=ok([`การใช้ไฟมีฤดูกาลชัดเจน ต่ำสุด ${MTH[lo[1]-1]} ${lo[0]} (${fmt(lo[2])} kWh) และสูงขึ้นช่วงหน้าร้อน ${MTH[hi[1]-1]} ${hi[0]} สูงกว่าเดือนต่ำสุด ${(hi[2]/lo[2]).toFixed(1)} เท่า`,`ช่วง มี.ค. ถึง ก.ค. 69 ใช้ไฟ ${fmt(mj(69))} kWh ใกล้เคียงปีก่อน (${(YoY*100).toFixed(1)}%)`,`ต้นทุนต่อหน่วยคงที่ราว ${UC.toFixed(2)} บาท ค่าไฟต่อเดือนจึงแปรตามหน่วยที่ใช้และ Peak Demand`,'ใช้ข้อมูลนี้ติดตามการใช้ไฟรายเดือนในงาน PM ระบบไฟฟ้า หม้อแปลงและตู้ MDB'])+`<p class="imp">ผลลัพธ์: <mark class="hl">หน้าร้อนปีนี้ใช้ไฟใกล้เคียงปีก่อน และรู้ต้นทุนไฟฟ้าต่อหน่วยของอาคาร</mark></p>`;
-/* year highlight in nav */
-const yl=[...document.querySelectorAll('#ylinks a')];
-const yo=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;yl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
-['journey','y66','y67','y68','y69','roles','rotation','timeline','results'].forEach(id=>{const el=$(id);if(el)yo.observe(el)});
-document.querySelectorAll('#roles,#rotation,#timeline,#results').forEach(s=>s.dataset.y='y69');
+/* fiscal-year switcher: show one year at a time, newest first */
+const YRS=['69','68','67','66'];
+function setYear(y,scroll){
+  document.querySelectorAll('section[data-y]').forEach(s=>s.hidden=s.dataset.y!==y);
+  document.querySelectorAll('#ysel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.y===y));
+  const i=YRS.indexOf(y),nb=i<YRS.length-1?YRS[i+1]:null,pv=i>0?YRS[i-1]:null;
+  $('ypgw').innerHTML=(pv?`<a class="btn" href="#y${pv}">← ปีงบ 25${pv}</a>`:'<span></span>')+(nb?`<a class="btn o" href="#y${nb}">ปีงบ 25${nb} →</a>`:`<a class="btn" href="#journey">กลับไปภาพรวม</a>`);
+  if(scroll)$('y'+y).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+$('ysel').addEventListener('click',e=>{const b=e.target.closest('button[data-y]');if(b){setYear(b.dataset.y,true);history.replaceState(null,'','#y'+b.dataset.y)}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1),el=document.getElementById(id),s=el&&el.closest('section[data-y]');if(s&&s.hidden){e.preventDefault();setYear(s.dataset.y,false);el.scrollIntoView({behavior:'auto'});history.replaceState(null,'','#'+id)}});
+{const id=location.hash.slice(1),el=id&&document.getElementById(id),s=el&&el.closest('section[data-y]');setYear(s?s.dataset.y:'69',false);if(s)requestAnimationFrame(()=>el.scrollIntoView())}
 }
 
 /* lightbox */
