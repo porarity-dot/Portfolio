@@ -471,6 +471,8 @@ section[hidden]{display:none!important}
 .jn .ok{margin:6px 0 0;font-size:14px}
 .jn .go{margin-top:auto;padding-top:10px;color:var(--or);font-weight:700;font-size:14px}
 .jn a:hover .go{text-decoration:underline}
+.gcx span small{display:block;font-size:11px;color:var(--mute);font-weight:400}
+.gc .g.est i{opacity:.55;background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.35) 0 3px,transparent 3px 7px)}
 </style>
 </head>
 <body>
@@ -517,8 +519,8 @@ section[hidden]{display:none!important}
   <div class="cap" id="cap"></div>
   <div class="licw"><b>เลื่อนระดับใบอนุญาตจากภาคีวิศวกรเป็นสามัญวิศวกร ไฟฟ้ากำลัง (สฟก.7340)</b><p>ใช้โครงการ Solar Rooftop อาคารอำนวยการเป็นผลงานหลัก ครบ 4 ด้าน: วางแผนงานวิศวกรรม · ออกแบบและคำนวณ · ควบคุมการสร้าง · พิจารณาตรวจสอบและทดสอบ อ้างอิงมาตรฐาน IEC 62109, IEC 61730, IEC 62548, IEEE 1547 และข้อกำหนดการเชื่อมต่อระบบของการไฟฟ้าส่วนภูมิภาค</p></div>
   <div class="gr2">
-    <div class="pcd"><h4>จำนวนงานที่รับผิดชอบเพิ่มขึ้นทุกปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
-    <div class="pcd"><h4>สัดส่วนงานตามบทบาท (ปีงบ 2567)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:20">20%</div><div class="c3" style="flex:30">30%</div></div>
+    <div class="pcd"><h4>จำนวนงานที่รับผิดชอบในแต่ละปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022<small>ปีงบ 65</small></span><span>2023<small>ปีงบ 66</small></span><span>2024<small>ปีงบ 67</small></span><span>2025<small>ปีงบ 68 · ประมาณ</small></span><span>2026<small>ปีงบ 69</small></span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
+    <div class="pcd"><h4>สัดส่วนงานตามบทบาท ปีงบ 2569 (ล่าสุด)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:27">27%</div><div class="c3" style="flex:23">23%</div></div><p class="src" style="margin:-6px 0 12px">คิดจากจำนวนงาน 13 : 7 : 6 จากทั้งหมด 26 งาน · ปีงบ 2567 เคยเป็น 50 : 20 : 30 (สัดส่วนเวลา)</p>
       <ul class="sl"><li><i class="c1"></i><span><b>ดำเนินโครงการ/ควบคุมงาน</b><br>ควบคุมงานก่อสร้างและปรับปรุงพื้นที่ภายในและภายนอกอาคาร ให้เป็นไปตามสัญญาจ้างด้วยหลักวิศวกรรม</span></li><li><i class="c2"></i><span><b>ที่ปรึกษาโครงการ</b><br>ให้คำปรึกษาการปรับปรุงระบบไฟฟ้าและเครื่องจักร แก่ทีมที่ปรับปรุงพื้นที่ให้บริการ</span></li><li><i class="c3"></i><span><b>Operation</b><br>ตรวจสอบ เก็บข้อมูล และวิเคราะห์การใช้ไฟฟ้าในอาคาร รวมถึงหาสาเหตุปัญหาของอุปกรณ์</span></li></ul></div>
   </div>
 </div></section>
@@ -862,10 +864,10 @@ $('jy').innerHTML=[
  ['2568','ส่งมอบและสร้างรายได้','3.88M','บาท ค่าไฟ NSP ที่ลดลง',['Solar และ EV Charger เสร็จ 100% ล่าช้า 0 วัน','8 โครงการสำเร็จ 3 Proposal','รายได้ใหม่จาก EV Charger']],
  ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','16 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
 ].map(([y,h,b,s,l],i,a)=>`<li class="jn${i===a.length-1?' now':''}"><a href="#y${y.slice(2)}"><span class="yy">${y}${i===a.length-1?'<small>ปัจจุบัน</small>':''}</span><i class="dot" aria-hidden="true"></i><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a></li>`).join('');
-/* 2022-2024 from FY67 summary (Job responsibility); 2025 waiting for RZ's count; 2026 counted from FY69 work on this site */
-const JR=[[5,3,1],[8,9,1],[10,12,3],null,[13,7,6]];
-$('gc').innerHTML=JR.map(r=>r?`<div class="g">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`:'<div class="g na">รอข้อมูล</div>').join('');
-$('gcsrc').textContent='รวม 9 → 18 → 25 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2026 นับจากงานปีงบ 2569 ในหน้านี้ (โครงการ 13 ที่ปรึกษาและประสานงาน 7 Operation 6) · 2025 รอตัวเลขยืนยัน';
+/* 2022-2024 from FY67 summary (Job responsibility); 2025 estimated from FY68 summary (8 projects done; BCG NEC design, DIP contract + 3 proposals; 3 ops); 2026 counted from FY69 work on this site */
+const JR=[[5,3,1],[8,9,1],[10,12,3],[8,5,3],[13,7,6]],JEST=3;
+$('gc').innerHTML=JR.map((r,j)=>`<div class="g${j===JEST?' est':''}">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`).join('');
+$('gcsrc').textContent='รวม 9 → 18 → 25 → 16 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2025 ประมาณจากสรุปปีงบ 2568 (โครงการสำเร็จ 8 · ข้อเสนอและงานที่กำลังทำ 5 · Operation 3) · 2026 นับจากงานปีงบ 2569 ในหน้านี้';
 /* big-project timeline: month index 0 = ต.ค. 2564 (start of FY2565); domain 0..66 */
 const PTN=66,PTNOW=62.4,px=m=>m/PTN*100;
 const PT=[
