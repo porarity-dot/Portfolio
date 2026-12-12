@@ -426,6 +426,24 @@ mark.hl.on{background-size:100% 42%}
 .ypg{padding:24px 0 72px}.ypg .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 section[hidden]{display:none!important}
 @media(max-width:600px){nav .wrap{gap:8px 12px;min-height:60px;padding-top:8px;padding-bottom:8px}.nlk{display:none}.ysel{margin-left:0;width:100%;justify-content:space-between}.ysel span{display:none}.ysel button{flex:1;padding:4px 6px}}
+/* big-project timeline (5 years) */
+.ptw{overflow-x:auto;background:var(--card);border-radius:12px;padding:22px 24px 18px;margin-bottom:6px}
+.pt{min-width:920px;display:grid;grid-template-columns:250px 1fr;row-gap:10px;align-items:center}
+.pt .ph{font-size:12px;color:var(--mute)}
+.pt .ax{position:relative;height:34px;border-bottom:1px solid var(--line)}
+.pt .ax span{position:absolute;top:0;bottom:0;border-left:1px solid var(--line);padding:2px 0 0 8px;font-size:13px;color:#ddd;font-weight:700;white-space:nowrap}
+.pt .ax span small{display:block;font-weight:400;color:var(--mute);font-size:11px}
+.pt .nm{display:flex;flex-direction:column;gap:2px;line-height:1.3;margin:0;padding:0}.pt .nm b{display:block;font-size:15px;font-weight:600;line-height:1.3;margin:0}
+.pt .nm small{font-size:12px;color:var(--or2)}
+.pt .tr{position:relative;height:30px;background:repeating-linear-gradient(90deg,transparent 0 calc(var(--y) - 1px),#333 calc(var(--y) - 1px) var(--y))}
+.pt .tr i{position:absolute;top:6px;height:18px;border-radius:4px;background:var(--or)}
+.pt .tr i.p{background:rgba(253,111,0,.38)}.pt .tr i.o{background:#6e6e6e}
+.pt .tr i.on{border-radius:4px 0 0 4px}
+.pt .tr i.on::after{content:"";position:absolute;right:-9px;top:0;border:9px solid transparent;border-left-color:inherit;border-right:0}
+.pt .tr i.on.o::after{border-left-color:#6e6e6e}.pt .tr i.on.m::after{border-left-color:var(--or)}
+.pt .now,.pt .st{position:absolute;top:-6px;bottom:-6px;border-left:2px solid #fff;z-index:1;pointer-events:none}
+.pt .st{border-left:2px dashed var(--or2)}
+.pt .tag{position:absolute;top:-2px;font-size:11px;color:#fff;background:#0f0f0f;border:1px solid var(--line);border-radius:4px;padding:0 5px;white-space:nowrap;transform:translateX(-50%)}
 </style>
 </head>
 <body>
@@ -461,8 +479,12 @@ section[hidden]{display:none!important}
 </section>
 
 <section class="sec" id="journey"><div class="wrap">
-  <div class="hd"><span class="no">ภาพรวม</span><h2>เส้นทาง <span class="shine">4 ปีงบ</span> ที่ STeP</h2><p>แต่ละปีรับผิดชอบงานที่ใหญ่ขึ้น จากการเรียนรู้ระบบอาคาร สู่โครงการหลักสิบล้าน และต่อยอดไปสร้างผลลัพธ์ให้โรงงาน</p></div>
+  <div class="hd"><span class="no">ภาพรวม</span><h2>เส้นทาง <span class="shine">5 ปี</span> ที่ STeP</h2><p>แต่ละปีรับผิดชอบงานที่ใหญ่ขึ้น จากการเรียนรู้ระบบอาคาร สู่โครงการหลักสิบล้าน และต่อยอดไปสร้างผลลัพธ์ให้โรงงาน</p></div>
   <div class="jy" id="jy"></div>
+  <h3 class="gl" id="bigtl">Timeline โปรเจคใหญ่ตลอด 5 ปี · 1 ธ.ค. 2564 ถึงปัจจุบัน</h3>
+  <div class="ptw"><div class="pt" id="pt"></div></div>
+  <div class="lg2"><span><i style="background:rgba(253,111,0,.38)"></i>วางแผน ออกแบบ จัดซื้อจัดจ้าง</span><span><i style="background:var(--or)"></i>ติดตั้ง ก่อสร้าง ดำเนินงานหลัก</span><span><i style="background:#6e6e6e"></i>Operation และ PM</span><span><i style="background:none;border-left:2px solid #fff;border-radius:0;width:0"></i>วันนี้</span></div>
+  <p class="src">ปีงบ 2565 ถึง 2568 แสดงช่วงเวลาโดยประมาณตามปีงบ ยกเว้นสัญญาติดตั้ง Solar Cell ที่ระบุวันที่ · ปีงบ 2569 ตามแผน KR ของทีม</p>
   <div class="gr2">
     <div class="pcd"><h4>จำนวนงานที่รับผิดชอบเพิ่มขึ้นทุกปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
     <div class="pcd"><h4>สัดส่วนงานตามบทบาท (ปีงบ 2567)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:20">20%</div><div class="c3" style="flex:30">30%</div></div>
@@ -683,7 +705,7 @@ const $=id=>document.getElementById(id);
 const kpis=(el,a)=>{$(el).innerHTML=a.map(([b,s,tbd])=>`<div class="${tbd?'tbd':''}"><b class="num">${b}</b><span>${s}</span></div>`).join('')};
 
 /* hero */
-$('stats').innerHTML=[['4','ปีงบประมาณที่ STeP'],['600 kW','โซลาร์ที่ส่งมอบ'],['16','งานในแผน KR ปี 69']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
+$('stats').innerHTML=[['5 ปี','ที่ STeP ตั้งแต่ 1 ธ.ค. 2564'],['600 kW','โซลาร์ที่ส่งมอบ'],['16','งานในแผน KR ปี 69']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
 
 /* 01 roles */
 const all=[...P.map(p=>({s:p.s,rk:p.rk,op:0})),...OPS.map(o=>({s:o.s,rk:o.rk,op:1}))];
@@ -804,6 +826,25 @@ $('jy').innerHTML=[
 const JR=[[5,3,1],[8,9,1],[10,12,3],null,[13,7,6]];
 $('gc').innerHTML=JR.map(r=>r?`<div class="g">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`:'<div class="g na">รอข้อมูล</div>').join('');
 $('gcsrc').textContent='รวม 9 → 18 → 25 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2026 นับจากงานปีงบ 2569 ในหน้านี้ (โครงการ 13 ที่ปรึกษาและประสานงาน 7 Operation 6) · 2025 รอตัวเลขยืนยัน';
+/* big-project timeline: month index 0 = ต.ค. 2564 (start of FY2565); domain 0..66 */
+const PTN=66,PTNOW=62.4,px=m=>m/PTN*100;
+const PT=[
+ ['CIMO','อาคารและงานระบบไฟฟ้า',[[2,23,'m','วาง Timeline เอกสาร และควบคุมแปลนงานระบบไฟฟ้า']]],
+ ['Positive Pressure','ผู้ควบคุมงาน ระบบ DDC',[[2,14,'m','ร่วมจัดทำ TOR และควบคุมการติดตั้งระบบ']]],
+ ['V-Farm โรงเรือนปลูกพืชระบบปิด','BOQ และแผนก่อสร้าง',[[2,11,'m','สร้าง BOQ วางแผนก่อสร้าง วางแปลนไฟฟ้าและปรับอากาศ']]],
+ ['Solar Cell อาคารอำนวยการ','24.64 ล้านบาท · 600 kW',[[2,32,'p','เขียน Proposal ออกแบบ Conceptual ทำ TOR และจัดซื้อจัดจ้าง'],[33,39.6,'m','ติดตั้งตามสัญญา 24 ก.ค. 2567 ถึง 19 ม.ค. 2568 เสร็จ 100% ล่าช้า 0 วัน'],[39.6,PTN,'o on','PM 2 ปี และ Operation ตรวจการผลิตไฟรายวัน']]],
+ ['EV Charger','ร่วมกับ EGAT EV',[[33,39.6,'m','ติดตั้งพร้อมโครงการ Solar Cell'],[42,PTN,'o on','เปิดให้บริการ เม.ย. 2568 รายได้ปีงบ 2569 รวม 76,457 บาท']]],
+ ['ศูนย์ผลิตรากฟันเทียม (DIP)','ประมาณ 150 ล้านบาท',[[24,35,'m','กรรมการจัดซื้อจัดจ้าง และผู้ควบคุมงานโรงงานต้นแบบ'],[36,PTN,'o on','ดูแลสัญญาจ้างเหมาผลิตรากฟันเทียม 23 ล้านบาท 3 ปี']]],
+ ['MATFABR','โรงงานต้นแบบนวัตกรรมวัสดุ',[[24,35,'m','ออกแบบระบบไฟฟ้า ควบคุมคุณภาพงานก่อสร้างและเสาเข็ม']]],
+ ['อาคาร RSP BCG','491 ล้านบาท',[[36,47,'p','ออกแบบอาคาร BCG NEC: TOR งบราคากลาง ตรวจรับแบบ'],[48,55,'p','ตรวจแบบ QS และจัดซื้อจัดจ้าง'],[56,PTN,'m on','ตรวจงานก่อสร้าง ถึง เม.ย. 2572 · วางศิลาฤกษ์ ก.ย. 2569']]],
+ ['Solar Carpark 50 kW','1.6 ล้านบาท',[[48,PTN,'m on','ศึกษาความเป็นไปได้และออกแบบ ต่อเนื่องปีงบ 2570']]],
+ ['Rotation โรงงาน FoodFabr','ค่าไฟลดลง 17.4%',[[51,57,'m','6 เดือน: แผน PM, Energy Mapping, ต้นทุนไฟฟ้าต่อเครื่องจักร']]],
+ ['ที่ปรึกษา CFO ในนาม ERDI','โรงงานผลิตเหล็กแผ่นรีดร้อน',[[53,58,'m','อบรมหลักสูตร TGO และตรวจประเมินคาร์บอนฟุตพริ้นท์องค์กร']]]
+];
+const FYS=[65,66,67,68,69,70];
+$('pt').style.setProperty('--y','0px');
+$('pt').innerHTML=`<div class="ph">โครงการ</div><div class="ax">${FYS.map((y,i)=>`<span style="left:${px(i*12)}%">25${y}<small>ปีงบ${y===70?' · ปัจจุบัน':''}</small></span>`).join('')}</div>`+
+ PT.map(([n,s,segs],r)=>`<div class="nm"><b>${esc(n)}</b><small>${esc(s)}</small></div><div class="tr" style="--y:${100/PTN*12}%">${r===0?`<span class="st" style="left:${px(2)}%"></span><span class="tag" style="left:${px(2)}%;top:-24px">เริ่มงาน 1 ธ.ค. 64</span>`:''}${segs.map(([a,b,c,t])=>`<i class="${c}" style="left:${px(a)}%;width:${px(b-a)}%" title="${esc(t)}" aria-label="${esc(n)}: ${esc(t)}"></i>`).join('')}<span class="now" style="left:${px(PTNOW)}%"></span></div>`).join('');
 /* 2566 */
 $('y66Img').src=img(66,11);
 $('g66').innerHTML=[
