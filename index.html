@@ -454,6 +454,23 @@ section[hidden]{display:none!important}
 .licw b{font-size:16px}.licw p{margin:6px 0 0;color:#cfcfcf;font-size:15px}
 @media(max-width:1100px){.cap{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.cap{grid-template-columns:1fr}}
+/* journey as one horizontal timeline with year nodes */
+.jtw{overflow-x:auto;padding:10px 0 6px 2px}
+.jtl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-width:1040px;position:relative}
+.jtl::before{content:"";position:absolute;left:9px;right:0;top:61px;height:3px;border-radius:2px;background:linear-gradient(90deg,#4a4a4a,var(--or))}
+.jn a{display:flex;flex-direction:column;gap:6px;height:100%;padding:0 22px 8px 0;text-decoration:none;color:inherit}
+.jn .yy{font-size:30px;font-weight:900;line-height:1;color:#fff;height:44px;font-variant-numeric:tabular-nums}
+.jn .yy{display:flex;align-items:center;gap:10px}.jn .yy small{all:unset;font-size:12px;font-weight:700;line-height:1;color:#fff;background:var(--or);border-radius:999px;padding:5px 10px;white-space:nowrap}
+.jn .dot{display:block;width:22px;height:22px;border-radius:50%;background:var(--bg);border:3px solid var(--or);margin:0 0 18px;position:relative;z-index:1;transition:transform .2s}
+.jn.now .dot{background:var(--or);box-shadow:0 0 0 7px rgba(253,111,0,.22)}
+.jn a:hover .dot,.jn a:focus-visible .dot{transform:scale(1.25)}
+.jn a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:6px}
+.jn h3{margin:0;font-size:18px;line-height:1.35}
+.jn .big{color:var(--or);font-size:clamp(30px,2.8vw,42px);font-weight:900;line-height:1.05;font-variant-numeric:tabular-nums;margin-top:4px}
+.jn .bs{font-size:13px;color:#cfcfcf}
+.jn .ok{margin:6px 0 0;font-size:14px}
+.jn .go{margin-top:auto;padding-top:10px;color:var(--or);font-weight:700;font-size:14px}
+.jn a:hover .go{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -491,7 +508,7 @@ section[hidden]{display:none!important}
 
 <section class="sec" id="journey"><div class="wrap">
   <div class="hd"><span class="no">ภาพรวม</span><h2>เส้นทาง <span class="shine">5 ปี</span> ที่ STeP</h2><p>แต่ละปีรับผิดชอบงานที่ใหญ่ขึ้น จากการเรียนรู้ระบบอาคาร สู่โครงการหลักสิบล้าน และต่อยอดไปสร้างผลลัพธ์ให้โรงงาน</p></div>
-  <div class="jy" id="jy"></div>
+  <div class="jtw"><ol class="jtl" id="jy"></ol></div>
   <h3 class="gl" id="bigtl">Timeline โปรเจคใหญ่ตลอด 5 ปี · 1 ธ.ค. 2564 ถึงปัจจุบัน</h3>
   <div class="ptw"><div class="pt" id="pt"></div></div>
   <div class="lg2"><span><i style="background:rgba(253,111,0,.38)"></i>วางแผน ออกแบบ จัดซื้อจัดจ้าง</span><span><i style="background:var(--or)"></i>ติดตั้ง ก่อสร้าง ดำเนินงานหลัก</span><span><i style="background:#6e6e6e"></i>Operation และ PM</span><span><i style="background:none;border-left:2px solid #fff;border-radius:0;width:0"></i>วันนี้</span></div>
@@ -844,7 +861,7 @@ $('jy').innerHTML=[
  ['2567','รับผิดชอบโครงการใหญ่','150M','บาท โครงการโรงงานรากฟันเทียม (ประมาณ)',['PV cell 24.64 ล้านบาท ตั้งแต่ TOR ถึงติดตั้ง','กรรมการจัดซื้อจัดจ้างและผู้ควบคุมงาน','ออกแบบระบบไฟฟ้า MATFABR']],
  ['2568','ส่งมอบและสร้างรายได้','3.88M','บาท ค่าไฟ NSP ที่ลดลง',['Solar และ EV Charger เสร็จ 100% ล่าช้า 0 วัน','8 โครงการสำเร็จ 3 Proposal','รายได้ใหม่จาก EV Charger']],
  ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','16 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
-].reverse().map(([y,h,b,s,l],i)=>`<a class="jc${i===0?' now beam':''}" href="#y${y.slice(2)}"><span class="yt">ปีงบ ${y}</span><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a>`).join('');
+].map(([y,h,b,s,l],i,a)=>`<li class="jn${i===a.length-1?' now':''}"><a href="#y${y.slice(2)}"><span class="yy">${y}${i===a.length-1?'<small>ปัจจุบัน</small>':''}</span><i class="dot" aria-hidden="true"></i><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a></li>`).join('');
 /* 2022-2024 from FY67 summary (Job responsibility); 2025 waiting for RZ's count; 2026 counted from FY69 work on this site */
 const JR=[[5,3,1],[8,9,1],[10,12,3],null,[13,7,6]];
 $('gc').innerHTML=JR.map(r=>r?`<div class="g">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`:'<div class="g na">รอข้อมูล</div>').join('');
@@ -1005,7 +1022,7 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $q=(q)=>[...document.querySelectorAll(q)];
 document.getElementById('mqt').innerHTML=(h=>h+h)(window.TLN.map(([c,n])=>`<span><b>${c}</b>${n}</span>`).join(''));
 const tick=el=>{const t=el.textContent;const m=t.match(/-?\d[\d,]*(\.\d+)?/);if(!m||rm)return;const raw=m[0],v=parseFloat(raw.replace(/,/g,'')),dec=(m[1]||'').length?m[1].length-1:0,com=raw.includes(',');const pre=t.slice(0,m.index),post=t.slice(m.index+raw.length);const f=x=>{let s=Math.abs(x).toFixed(dec);if(com)s=Number(s).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});return (x<0||raw.startsWith('-')?'-':'')+s};const t0=performance.now(),D=1600;el.textContent=pre+f(0)+post;const st=n=>{const p=Math.min(1,(n-t0)/D),e=1-Math.pow(1-p,4);el.textContent=pre+f(v*e)+post;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
-const T=$q('.yk b,.y4 b,.jc .big,.krg b,.stats b,.kpi b,.rc .n,.fm .big b,.pc dd,.mr span,.zl b').filter(e=>/\d/.test(e.textContent));
+const T=$q('.yk b,.y4 b,.jc .big,.jn .big,.krg b,.stats b,.kpi b,.rc .n,.fm .big b,.pc dd,.mr span,.zl b').filter(e=>/\d/.test(e.textContent));
 T.forEach(e=>{const n=e.firstChild;if(e.classList.contains('n'))e.dataset.only=1});
 const FX='.jc,.ch,.y4>div,.gr2>div,.past .cd,.past .sk>div,.ra,.yc,.hd,.rc,.flow li,.kpi>div,.ba>div,.pcd,.mc,.dj li,.ra,.fr,.sv,.pc,.eimg figure,.krg>div,.quote,.fac,.gw';
 $q(FX).forEach(e=>{e.classList.add('fx');e.style.setProperty('--i',[...e.parentElement.children].indexOf(e)%6)});
