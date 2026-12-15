@@ -669,7 +669,7 @@ section[hidden]{display:none!important}
   <p class="note">งบประมาณคือมูลค่าโครงการทั้งหมด ไม่ใช่ค่าจ้างส่วนบุคคล</p>
   <h3 class="gl" id="opan">งาน Operation: ผลวิเคราะห์จากข้อมูลจริง</h3>
   <div class="opa">
-    <div class="pcd"><h4>รายได้สถานีชาร์จ EV รายเดือน (บาท)</h4><div class="okp" id="evk"></div><div class="ocw" id="evw"><div class="oc" id="evc"></div><div class="ocx" id="evx"></div></div><div class="lg2"><span><i style="background:#6e6e6e"></i>ปีงบ 2568</span><span><i style="background:var(--or)"></i>ปีงบ 2569</span><span><i class="na"></i>ไม่มีข้อมูล</span><span><i style="background:none;border-top:2px dashed #9c9c9c;height:0;border-radius:0"></i>ค่าเฉลี่ยปีงบ 2569</span></div><div id="evi"></div><p class="src">ยอดตามเดือนที่ใช้บริการ จากใบแจ้ง Pre-Payment Advice รายเดือน (ก.ย. 2568 ไม่มีใบแจ้งในระบบ)</p></div>
+    <div class="pcd"><h4>รายได้สถานีชาร์จ EV รายเดือน (บาท)</h4><div class="okp" id="evk"></div><div class="ocw" id="evw"><div class="oc" id="evc"></div><div class="ocx" id="evx"></div></div><div class="lg2"><span><i style="background:#6e6e6e"></i>ปีงบ 2568</span><span><i style="background:var(--or)"></i>ปีงบ 2569</span><span><i style="background:none;border-top:2px dashed #9c9c9c;height:0;border-radius:0"></i>ค่าเฉลี่ยปีงบ 2569</span></div><div id="evi"></div><p class="src">ยอดตามเดือนที่ใช้บริการ จากใบแจ้ง Pre-Payment Advice รายเดือน</p></div>
     <div class="pcd"><h4>การใช้ไฟฟ้าอาคาร RSP จากการไฟฟ้า รายเดือน (kWh)</h4><div class="okp" id="rsk"></div><div class="ocw" id="rsw"><div class="oc" id="rsc"></div><div class="ocx" id="rsx"></div></div><div class="lg2"><span><i style="background:#6e6e6e"></i>ปีงบ 2568</span><span><i style="background:var(--or)"></i>ปีงบ 2569</span></div><div id="rsi"></div><p class="src">จากใบแจ้งค่าไฟฟ้า PEA (TOU 22 ถึง 33 kV) หน่วยหลังหักมิเตอร์ย่อย · ต.ค. 2568 และเดือนก่อน ก.ย. 2568 ใช้หน่วยจากประวัติการใช้ไฟในบิลถัดไป</p></div>
   </div>
   <h3 class="gl">งาน Operation ทั้งหมด</h3>
@@ -1061,7 +1061,7 @@ $('krv').innerHTML=`<div class="kv">${KV.map(([n,s,v])=>`<div class="l">${n}<sma
 const TRI={dn:'<path d="M0 1h10L5 9z"/>',up:'<path d="M0 9h10L5 1z"/>'};
 const KRS=[
  ['kr1','ค่าไฟฟ้า NSP ทั้งปี','−3.88','ล้านบาท','dn','41.7%',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.43,'5.43',1]],'9.31 → 5.43 ล้านบาท','ปีงบ 68 เทียบปีงบ 67'],
- ['kr2','รายได้ EV เฉลี่ยต่อเดือน','6,371','บาท/เดือน','up','38%',[['ปีงบ 68',4604,'4,604'],['ปีงบ 69',6371,'6,371',1]],'จาก 4,604 บาท/เดือน','ปีงบ 69 เทียบปีงบ 68<br>รวมทั้งปีงบ 69 76,457 บาท'],
+ ['kr2','รายได้ EV เฉลี่ยต่อเดือน','6,371','บาท/เดือน','up','41%',[['ปีงบ 68',4505,'4,505'],['ปีงบ 69',6371,'6,371',1]],'จาก 4,505 บาท/เดือน','ปีงบ 69 เทียบปีงบ 68<br>รวมทั้งปีงบ 69 76,457 บาท'],
  ['kr3','การใช้ไฟฟ้า FoodFabr','−9,658','kWh','dn','17.4%',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],'55,384 → 45,726 kWh','ก.พ. ถึง เม.ย. 69 เทียบปี 68<br>ช่วง Rotation ที่โรงงาน'],
  ['kr4','งานที่รับผิดชอบต่อปี','26','งาน ปีงบ 69','up','2.9 เท่า',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',13,'13'],['69',26,'26',1]],'จาก 9 งานในปีงบ 65','ปีงบ 65 ถึง 67 จากสรุปปี 2567 · ปีงบ 68 จากสรุป JW Services 2025']
 ];
@@ -1087,7 +1087,7 @@ function bars(id,xid,rows,max,unit,dec,labelIdx,avg){
 }
 const kp=(id,a)=>$(id).innerHTML=a.map(([b,s,t])=>`<div><b class="num">${b}<small>${s}</small></b><span>${t}</span></div>`).join('');
 /* EV charger income by usage month (SCB Pre-Payment Advice) */
-const EVM=[[68,4,3210.18],[68,5,4222.68],[68,6,5143.66],[68,7,5980.94],[68,8,4465.04],[68,9,null],
+const EVM=[[68,4,3210.18],[68,5,4222.68],[68,6,5143.66],[68,7,5980.94],[68,8,4465.04],[68,9,4007.93],
  [68,10,4659.32],[68,11,4303.67],[68,12,5296.17],[69,1,4596.32],[69,2,4541.99],[69,3,4940.60],[69,4,5761.40],[69,5,5399.55],[69,6,6502.73],[69,7,9451.41],[69,8,8915.02],[69,9,12089.22]];
 const e69=EVM.filter(([y,m,v])=>fyOf(y,m)===69).map(r=>r[2]),e68=EVM.filter(([y,m,v])=>fyOf(y,m)===68&&v!=null).map(r=>r[2]);
 const sum=a=>a.reduce((s,v)=>s+v,0),E69=sum(e69),A69=E69/e69.length,A68=sum(e68)/e68.length,H1=sum(e69.slice(0,6)),H2=sum(e69.slice(6));
