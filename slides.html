@@ -197,7 +197,7 @@ body.ov .ovw{width:384px;height:216px;overflow:hidden;border-radius:6px}
     <div class="card kp rv" style="--d:2"><b class="tick">5<small>ปี</small></b><span>ทำงานที่ STeP ตั้งแต่ 1 ธ.ค. 2564</span></div>
     <div class="card kp rv" style="--d:3"><b class="tick">603.84<small>kWp</small></b><span>Solar Rooftop ที่ส่งมอบ 100% ล่าช้า 0 วัน</span></div>
     <div class="card kp rv" style="--d:4"><b>−3.88<small>ล้านบาท</small></b><span>ค่าไฟฟ้า NSP ทั้งปีลดลง 41.7% (9.31 → 5.43 ล้านบาท) ปีงบ 68 เทียบ 67</span></div>
-    <div class="card kp rv" style="--d:5"><b>+38%</b><span>รายได้ EV เฉลี่ยต่อเดือน 6,371 บาท ปีงบ 69 เทียบ 4,604 บาท ปีงบ 68</span></div>
+    <div class="card kp rv" style="--d:5"><b>+41%</b><span>รายได้ EV เฉลี่ยต่อเดือน 6,371 บาท ปีงบ 69 เทียบ 4,505 บาท ปีงบ 68</span></div>
     <div class="card kp rv" style="--d:6"><b>−17.4%</b><span>การใช้ไฟฟ้าโรงงาน FoodFabr ก.พ. ถึง เม.ย. 69 เทียบปี 68 ช่วง Rotation</span></div>
     <div class="card kp rv" style="--d:7"><b>2.9<small>เท่า</small></b><span>งานที่รับผิดชอบต่อปี จาก 9 งาน (ปีงบ 65) เป็น 26 งาน (ปีงบ 69)</span></div>
   </div>
@@ -585,11 +585,11 @@ body.ov .ovw{width:384px;height:216px;overflow:hidden;border-radius:6px}
   <div class="g4 mt2" style="gap:24px">
     <div class="kp rv" style="--d:2"><b class="num">76,457</b><span>บาท รายได้รวมปีงบ 2569</span></div>
     <div class="kp rv" style="--d:3"><b class="num">6,371</b><span>บาท เฉลี่ยต่อเดือน ปีงบ 2569</span></div>
-    <div class="kp rv" style="--d:4"><b>+38%</b><span>ค่าเฉลี่ยต่อเดือน เทียบปีงบ 2568</span></div>
+    <div class="kp rv" style="--d:4"><b>+41%</b><span>ค่าเฉลี่ยต่อเดือน เทียบปีงบ 2568</span></div>
     <div class="kp rv" style="--d:5"><b>2.6<small>เท่า</small></b><span>ก.ย. 69 เทียบ ต.ค. 68 · 12,089 บาท สูงสุดตั้งแต่เปิดบริการ</span></div>
   </div>
   <div class="rv" style="--d:6;margin-top:70px"><div class="vb" id="evm" style="height:330px"></div><div class="vbx" id="evmx"></div></div>
-  <div class="lg rv" style="--d:7"><span><i class="c3"></i>ปีงบ 2568</span><span><i class="c1"></i>ปีงบ 2569</span><span><i style="background:repeating-linear-gradient(135deg,#3a3a3a 0 4px,#2a2a2a 4px 8px)"></i>ไม่มีข้อมูล (ก.ย. 68)</span><span>อาคาร RSP ใช้ไฟ ต.ค. 68 ถึง ก.ค. 69 รวม 1,081,151 kWh · เฉลี่ย 4.58 บาท/หน่วย · Peak 702 kW (พ.ค. 69)</span></div>
+  <div class="lg rv" style="--d:7"><span><i class="c3"></i>ปีงบ 2568</span><span><i class="c1"></i>ปีงบ 2569</span><span>อาคาร RSP ใช้ไฟ ต.ค. 68 ถึง ก.ค. 69 รวม 1,081,151 kWh · เฉลี่ย 4.58 บาท/หน่วย · Peak 702 kW (พ.ค. 69)</span></div>
   <p class="src">ยอดตามเดือนที่ใช้บริการ จากใบแจ้ง Pre-Payment Advice รายเดือน · ข้อมูลไฟฟ้าจากใบแจ้งค่าไฟฟ้า PEA</p>
 </section>
 
@@ -640,7 +640,7 @@ $('ppg').innerHTML='<div></div>'+PPM.map(m=>`<div class="mh" style="font-size:15
 const EV68=[3210.18,4222.68,5143.66,5980.94,4465.04];
 $('ev68').innerHTML=EV68.map((v,i)=>`<div><i class="bar-y" style="--d:${i};height:${v/6500*100}%"></i><b class="num">${v.toLocaleString('en-US',{minimumFractionDigits:2})}</b></div>`).join('');
 
-const EVM=[[68,4,3210.18],[68,5,4222.68],[68,6,5143.66],[68,7,5980.94],[68,8,4465.04],[68,9,null],[68,10,4659.32],[68,11,4303.67],[68,12,5296.17],[69,1,4596.32],[69,2,4541.99],[69,3,4940.60],[69,4,5761.40],[69,5,5399.55],[69,6,6502.73],[69,7,9451.41],[69,8,8915.02],[69,9,12089.22]];
+const EVM=[[68,4,3210.18],[68,5,4222.68],[68,6,5143.66],[68,7,5980.94],[68,8,4465.04],[68,9,4007.93],[68,10,4659.32],[68,11,4303.67],[68,12,5296.17],[69,1,4596.32],[69,2,4541.99],[69,3,4940.60],[69,4,5761.40],[69,5,5399.55],[69,6,6502.73],[69,7,9451.41],[69,8,8915.02],[69,9,12089.22]];
 const MTH=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
 const fy=(y,m)=>m>=10?y+1:y,EMX=13000,A69=6371.37;
 $('evm').innerHTML=EVM.map(([y,m,v],i)=>`<div>${v==null?'<i class="na"></i>':`<i class="bar-y ${fy(y,m)===68?'p':''}" style="--d:${i*.5};height:${v/EMX*100}%"></i>${(i===0||i===6||i===17)?`<b class="num">${Math.round(v).toLocaleString('en-US')}</b>`:''}`}</div>`).join('')+`<div class="avg" style="bottom:${A69/EMX*100}%;position:absolute;flex:none;height:0"><span>เฉลี่ยปีงบ 69 · 6,371</span></div>`;
