@@ -156,6 +156,7 @@ mark{background:linear-gradient(transparent 58%,rgba(253,111,0,.45) 58%);color:i
 /* nav ui */
 #ui{position:fixed;right:18px;top:16px;display:flex;gap:8px;z-index:9;opacity:.35;transition:opacity .2s}
 #ui:hover{opacity:1}
+#ui a{display:grid;place-items:center;text-decoration:none;width:44px;height:44px;border-radius:50%;border:1px solid #555;background:rgba(30,30,30,.9);color:#fff;font-size:22px}#ui a:hover{border-color:var(--or);color:var(--or)}
 #ui button{width:44px;height:44px;border-radius:50%;border:1px solid #555;background:rgba(30,30,30,.9);color:#fff;font-size:20px;cursor:pointer}
 #ui button:hover{border-color:var(--or);color:var(--or)}
 #pb{position:fixed;left:0;top:0;height:4px;background:var(--or);z-index:9;transition:width .4s}
@@ -601,7 +602,7 @@ body.ov .ovw{width:384px;height:216px;overflow:hidden;border-radius:6px}
 </section>
 
 </main>
-<div id="ui"><button type="button" id="bp" aria-label="สไลด์ก่อนหน้า">‹</button><button type="button" id="bo" aria-label="ดูทุกสไลด์">▦</button><button type="button" id="bf" aria-label="เต็มจอ">⛶</button><button type="button" id="bn" aria-label="สไลด์ถัดไป">›</button></div>
+<div id="ui"><a id="bh" href="index.html" aria-label="กลับหน้าเว็บ" title="กลับหน้าเว็บ">⌂</a><button type="button" id="bp" aria-label="สไลด์ก่อนหน้า">‹</button><button type="button" id="bo" aria-label="ดูทุกสไลด์">▦</button><button type="button" id="bf" aria-label="เต็มจอ">⛶</button><button type="button" id="bn" aria-label="สไลด์ถัดไป">›</button></div>
 <script>
 const $=id=>document.getElementById(id);
 const IMG=window.IMG||null;
