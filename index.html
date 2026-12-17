@@ -591,7 +591,7 @@ section[hidden]{display:none!important}
   <div class="licw"><b>เลื่อนระดับใบอนุญาตจากภาคีวิศวกรเป็นสามัญวิศวกร ไฟฟ้ากำลัง (สฟก.7340)</b><p>ใช้โครงการ Solar Rooftop อาคารอำนวยการเป็นผลงานหลัก ครบ 4 ด้าน: วางแผนงานวิศวกรรม · ออกแบบและคำนวณ · ควบคุมการสร้าง · พิจารณาตรวจสอบและทดสอบ อ้างอิงมาตรฐาน IEC 62109, IEC 61730, IEC 62548, IEEE 1547 และข้อกำหนดการเชื่อมต่อระบบของการไฟฟ้าส่วนภูมิภาค</p></div>
   <div class="gr2">
     <div class="pcd"><h4>จำนวนงานที่รับผิดชอบในแต่ละปี</h4><div class="gc" id="gc"></div><div class="gcx"><span>2022<small>ปีงบ 65</small></span><span>2023<small>ปีงบ 66</small></span><span>2024<small>ปีงบ 67</small></span><span>2025<small>ปีงบ 68</small></span><span>2026<small>ปีงบ 69</small></span></div><div class="lg2"><span><i class="c1"></i>ดำเนินโครงการ/ควบคุมงาน</span><span><i class="c2"></i>ที่ปรึกษาโครงการ</span><span><i class="c3"></i>Operation</span></div><p class="src" id="gcsrc"></p></div>
-    <div class="pcd"><h4>สัดส่วนงานตามบทบาท ปีงบ 2569 (ล่าสุด)</h4><div class="split"><div class="c1" style="flex:50">50%</div><div class="c2" style="flex:27">27%</div><div class="c3" style="flex:23">23%</div></div><p class="src" style="margin:-6px 0 12px">คิดจากจำนวนงาน 13 : 7 : 6 จากทั้งหมด 26 งาน · ปีงบ 2567 เคยเป็น 50 : 20 : 30 (สัดส่วนเวลา)</p>
+    <div class="pcd"><h4>สัดส่วนงานตามบทบาท ปีงบ 2569 (ล่าสุด)</h4><div class="split"><div class="c1" style="flex:52">52%</div><div class="c2" style="flex:24">24%</div><div class="c3" style="flex:24">24%</div></div><p class="src" style="margin:-6px 0 12px">คิดจากจำนวนงาน 13 : 6 : 6 จากทั้งหมด 25 งาน · ปีงบ 2567 เคยเป็น 50 : 20 : 30 (สัดส่วนเวลา)</p>
       <ul class="sl"><li><i class="c1"></i><span><b>ดำเนินโครงการ/ควบคุมงาน</b><br>ควบคุมงานก่อสร้างและปรับปรุงพื้นที่ภายในและภายนอกอาคาร ให้เป็นไปตามสัญญาจ้างด้วยหลักวิศวกรรม</span></li><li><i class="c2"></i><span><b>ที่ปรึกษาโครงการ</b><br>ให้คำปรึกษาการปรับปรุงระบบไฟฟ้าและเครื่องจักร แก่ทีมที่ปรับปรุงพื้นที่ให้บริการ</span></li><li><i class="c3"></i><span><b>Operation</b><br>ตรวจสอบ เก็บข้อมูล และวิเคราะห์การใช้ไฟฟ้าในอาคาร รวมถึงหาสาเหตุปัญหาของอุปกรณ์</span></li></ul></div>
   </div>
 </div></section>
@@ -830,7 +830,7 @@ const $=id=>document.getElementById(id);
 const kpis=(el,a)=>{$(el).innerHTML=a.map(([b,s,tbd])=>`<div class="${tbd?'tbd':''}"><b class="num">${b}</b><span>${s}</span></div>`).join('')};
 
 /* hero */
-$('stats').innerHTML=[['5 ปี','ที่ STeP ตั้งแต่ 1 ธ.ค. 2564'],['603.84 kWp','โซลาร์ที่ส่งมอบ'],['16','งานในแผน KR ปี 69']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
+$('stats').innerHTML=[['5 ปี','ที่ STeP ตั้งแต่ 1 ธ.ค. 2564'],['603.84 kWp','โซลาร์ที่ส่งมอบ'],['15','งานในแผน KR ปี 69']].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join('');
 
 /* 01 roles */
 const all=[...P.map(p=>({s:p.s,rk:p.rk,op:0})),...OPS.map(o=>({s:o.s,rk:o.rk,op:1}))];
@@ -900,7 +900,6 @@ const TL=[
  ['RSP BCG-01','ออกแบบและ QS อาคาร RSP BCG','Staff ENG',15,'DONE',0,1],
  ['NEXTATE-01','Nextate Safety Application','PM',100,'WIP',0,11],
  ['RSP BCG-02','จัดซื้อจัดจ้างอาคาร RSP BCG','Staff ENG',5,'DONE',1,7],
- ['Synchotron-01','ศึกษาความเหมาะสม CMU Synchrotron Center','Staff ENG',10,'HOLD',3,3],
  ['FF-01 ถึง 03','ลดการใช้พลังงานโรงงาน FoodFabr','PM',100,'WIP',3,8],
  ['FF-04','FoodFabr CFO','PM',100,'WIP',3,8],
  ['FF-05','ติดตั้งเครื่องจักร 16.5 ล้านบาท FoodFabr','Staff ENG',50,'DONE',3,5],
@@ -956,12 +955,12 @@ $('jy').innerHTML=[
  ['2566','วิศวกรรมอาคารและงานระบบ','18','งานที่รับผิดชอบในปี 2023',['งานหลัก: Positive Pressure ลดฝุ่น PM 2.5 ติดตั้งและตรวจรับ','งานวิศวกรรมอาคาร CIMO และโรงปลูกพืชแนวตั้ง','งาน TOR และ BOQ']],
  ['2567','รับผิดชอบโครงการใหญ่','150M','บาท โครงการโรงงานรากฟันเทียม (ประมาณ)',['PV cell 24.64 ล้านบาท ตั้งแต่ TOR ถึงติดตั้ง','กรรมการจัดซื้อจัดจ้างและผู้ควบคุมงาน','ออกแบบระบบไฟฟ้า MATFABR']],
  ['2568','ส่งมอบและสร้างรายได้','3.88M','บาท ค่าไฟ NSP ที่ลดลง',['Solar และ EV Charger เสร็จ 100% ล่าช้า 0 วัน','8 โครงการสำเร็จ 3 Proposal','รายได้ใหม่จาก EV Charger']],
- ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','16 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
+ ['2569','ต่อยอดสู่โรงงาน','-17.4%','การใช้ไฟฟ้าโรงงาน FoodFabr',['Rotation ในโรงงาน 6 เดือน','15 งานในแผน KR ของทีม','ที่ปรึกษา CFO ในนาม ERDI มช.']]
 ].map(([y,h,b,s,l],i,a)=>`<li class="jn${i===a.length-1?' now':''}"><a href="#y${y.slice(2)}"><span class="yy">${y}${i===a.length-1?'<small>ปัจจุบัน</small>':''}</span><i class="dot" aria-hidden="true"></i><h3>${h}</h3><b class="big">${b}</b><span class="bs">${s}</span>${ok(l)}<span class="go">ดูปีงบ ${y} →</span></a></li>`).join('');
 /* 2022-2024 from FY67 summary (Job responsibility); 2025 estimated from FY68 summary (8 projects done; BCG NEC design, DIP contract + 3 proposals; 3 ops); 2026 counted from FY69 work on this site */
-const JR=[[5,3,1],[8,9,1],[10,12,3],[6,4,3],[13,7,6]],JEST=-1;
+const JR=[[5,3,1],[8,9,1],[10,12,3],[6,4,3],[13,6,6]],JEST=-1;
 $('gc').innerHTML=JR.map((r,j)=>`<div class="g${j===JEST?' est':''}">${r.map((v,k)=>`<i class="c${k+1}" style="height:${v/13*100}%"><span>${v}</span></i>`).join('')}</div>`).join('');
-$('gcsrc').textContent='รวม 9 → 18 → 25 → 13 → 26 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2025 นับจากสรุป JW Services 2025 (โครงการเสร็จ 7 · กำลังดำเนินการ 3 · Operation 3) · 2026 นับจากงานปีงบ 2569 ในหน้านี้';
+$('gcsrc').textContent='รวม 9 → 18 → 25 → 13 → 25 งาน · 2022 ถึง 2024 จากสรุปผลงานปี 2567 (Job responsibility) · 2025 นับจากสรุป JW Services 2025 (โครงการเสร็จ 7 · กำลังดำเนินการ 3 · Operation 3) · 2026 นับจากงานปีงบ 2569 ในหน้านี้';
 /* big-project timeline: month index 0 = ต.ค. 2564 (start of FY2565); domain 0..66 */
 const PTN=66,PTNOW=62.4,px=m=>m/PTN*100;
 const PT=[
@@ -1063,7 +1062,7 @@ const KRS=[
  ['kr1','ค่าไฟฟ้า NSP ทั้งปี','−3.88','ล้านบาท','dn','41.7%',[['ปีงบ 67',9.311,'9.31'],['ปีงบ 68',5.43,'5.43',1]],'9.31 → 5.43 ล้านบาท','ปีงบ 68 เทียบปีงบ 67'],
  ['kr2','รายได้ EV เฉลี่ยต่อเดือน','6,371','บาท/เดือน','up','41%',[['ปีงบ 68',4505,'4,505'],['ปีงบ 69',6371,'6,371',1]],'จาก 4,505 บาท/เดือน','ปีงบ 69 เทียบปีงบ 68<br>รวมทั้งปีงบ 69 76,457 บาท'],
  ['kr3','การใช้ไฟฟ้า FoodFabr','−9,658','kWh','dn','17.4%',[['ปีงบ 68',55384,'55,384'],['ปีงบ 69',45726,'45,726',1]],'55,384 → 45,726 kWh','ก.พ. ถึง เม.ย. 69 เทียบปี 68<br>ช่วง Rotation ที่โรงงาน'],
- ['kr4','งานที่รับผิดชอบต่อปี','26','งาน ปีงบ 69','up','2.9 เท่า',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',13,'13'],['69',26,'26',1]],'จาก 9 งานในปีงบ 65','ปีงบ 65 ถึง 67 จากสรุปปี 2567 · ปีงบ 68 จากสรุป JW Services 2025']
+ ['kr4','งานที่รับผิดชอบต่อปี','25','งาน ปีงบ 69','up','2.8 เท่า',[['65',9,'9'],['66',18,'18'],['67',25,'25'],['68',13,'13'],['69',25,'25',1]],'จาก 9 งานในปีงบ 65','ปีงบ 65 ถึง 67 จากสรุปปี 2567 · ปีงบ 68 จากสรุป JW Services 2025']
 ];
 KRS.forEach(([id,t,big,u,d,p,rows,sub,f])=>{const max=Math.max(...rows.map(r=>r[1]));
  const bars=rows.map(([l,v,tx,o])=>`<div class="${o?'o':''}"><i style="height:${v/max*100}%"><span>${tx}</span></i><em>${l}</em></div>`).join('');
